@@ -2,7 +2,7 @@
   "name": "hack-the-algorithms",
   "displayName": "Hack The Algorithms",
   "description": "An interactive algorithm learning and visualization companion for Visual Studio Code.",
-  "version": "0.6.4",
+  "version": "0.5.0",
   "author": "ukown812",
   "publisher": "ukown812",
   "repository": {
@@ -111,6 +111,7 @@
     "views": {
       "daa-companion": [
         {
+          "icon": "/media/icon.png",
           "id": "daa-companion.explorer",
           "name": "Algorithm Explorer"
         }
@@ -149,7 +150,7 @@
       ]
     },
     "configuration": {
-      "title": "DAA Companion — AI Assistant",
+      "title": "HACK THE ALGORITHMS — AI Assistant",
       "properties": {
         "daaCompanion.ai.provider": {
           "type": "string",

@@ -302,8 +302,14 @@ function getWebviewContent(
 export function registerCommands(context: vscode.ExtensionContext): void {
   const openDashboardCommand = vscode.commands.registerCommand(
     COMMAND_OPEN_DASHBOARD,
-    async () => {
+    async (algorithmId?: string) => {
       await openDashboard(context);
+      if (algorithmId) {
+        const algo = getAlgorithmById(algorithmId);
+        if (algo) {
+          postDashboardMessage({ type: 'ALGORITHM_DETAIL', payload: algo });
+        }
+      }
     }
   );
 
