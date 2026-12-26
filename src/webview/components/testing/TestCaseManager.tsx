@@ -54,7 +54,7 @@ export const TestCaseManager: FunctionComponent<TestCaseManagerProps> = ({
   const fieldStyle: React.CSSProperties = {
     width: '100%',
     padding: '0.4rem 0.5rem',
-    backgroundColor: '#0b1220',
+    backgroundColor: '#0e0e0e',
     border: `1px solid ${COLORS.border}`,
     borderRadius: RADIUS.sm,
     color: COLORS.textPrimary,
@@ -147,7 +147,7 @@ export const TestCaseManager: FunctionComponent<TestCaseManagerProps> = ({
                 }}
               >
                 <Flex gap={SPACING.sm} align="center" style={{ marginBottom: SPACING.xs } as React.CSSProperties}>
-                  <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+                  <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                     {testCase.name}
                   </Text>
                   <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0, fontSize: '0.72rem' }}>

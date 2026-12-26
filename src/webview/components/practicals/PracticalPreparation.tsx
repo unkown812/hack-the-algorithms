@@ -85,7 +85,7 @@ export const PracticalPreparation: FunctionComponent<PracticalPreparationProps> 
               }}
             >
               <Flex gap={SPACING.sm} align="center" style={{ flexWrap: 'wrap' } as React.CSSProperties}>
-                <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600, flex: 1 }}>
+                <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380, flex: 1 }}>
                   {exam.title}
                 </Text>
                 <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
@@ -162,7 +162,7 @@ export const PracticalPreparation: FunctionComponent<PracticalPreparationProps> 
                 cursor: 'pointer',
               }}
             >
-              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                 {practical.name}
               </Text>
               <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0, fontSize: '0.7rem' }}>
@@ -228,7 +228,7 @@ export const PracticalPreparation: FunctionComponent<PracticalPreparationProps> 
                 style={{
                   margin: 0,
                   padding: SPACING.md,
-                  backgroundColor: '#0b1220',
+                  backgroundColor: '#0e0e0e',
                   borderRadius: RADIUS.sm,
                   fontFamily: '"SF Mono", Menlo, monospace',
                   fontSize: '0.76rem',
@@ -250,7 +250,7 @@ export const PracticalPreparation: FunctionComponent<PracticalPreparationProps> 
                 style={{
                   margin: 0,
                   padding: SPACING.md,
-                  backgroundColor: '#0b1220',
+                  backgroundColor: '#0e0e0e',
                   borderRadius: RADIUS.sm,
                   fontFamily: '"SF Mono", Menlo, monospace',
                   fontSize: '0.74rem',
@@ -307,7 +307,7 @@ export const PracticalPreparation: FunctionComponent<PracticalPreparationProps> 
                       backgroundColor: COLORS.surfaceElevated,
                     }}
                   >
-                    <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 600 }}>
+                    <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 380 }}>
                       {question.question}
                     </Text>
                     <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textSecondary, margin: 0 }}>
@@ -327,7 +327,7 @@ export const PracticalPreparation: FunctionComponent<PracticalPreparationProps> 
 const codeStyle: React.CSSProperties = {
   margin: 0,
   padding: SPACING.md,
-  backgroundColor: '#0b1220',
+  backgroundColor: '#0e0e0e',
   borderRadius: RADIUS.sm,
   fontFamily: '"SF Mono", Menlo, monospace',
   fontSize: '0.74rem',

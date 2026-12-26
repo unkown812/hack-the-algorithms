@@ -47,7 +47,7 @@ export const ExecutionExplanation: FunctionComponent<Props> = ({ step }) => {
 
       <Box
         style={{
-          backgroundColor: '#0f172a',
+          backgroundColor: '#0e0e0e',
           borderLeft: `3px solid ${COLORS.accent}`,
           borderRadius: RADIUS.md,
           padding: SPACING.md,
@@ -85,7 +85,7 @@ export const ExecutionExplanation: FunctionComponent<Props> = ({ step }) => {
           </Text>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 } as React.CSSProperties}
           >
             {step.operation}
           </Text>
@@ -106,7 +106,7 @@ export const ExecutionExplanation: FunctionComponent<Props> = ({ step }) => {
           </Text>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 } as React.CSSProperties}
           >
             {step.lineNumber !== null && step.lineNumber !== undefined ? `Line ${step.lineNumber}` : '—'}
           </Text>
@@ -117,7 +117,7 @@ export const ExecutionExplanation: FunctionComponent<Props> = ({ step }) => {
         <Box style={{ marginTop: SPACING.md } as React.CSSProperties}>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.5rem 0', fontWeight: 600 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.5rem 0', fontWeight: 380 } as React.CSSProperties}
           >
             Comparing:
           </Text>
@@ -133,7 +133,7 @@ export const ExecutionExplanation: FunctionComponent<Props> = ({ step }) => {
         <Box style={{ marginTop: SPACING.md } as React.CSSProperties}>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.5rem 0', fontWeight: 600 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.5rem 0', fontWeight: 380 } as React.CSSProperties}
           >
             Swapping:
           </Text>

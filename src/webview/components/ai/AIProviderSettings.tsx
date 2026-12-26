@@ -23,7 +23,7 @@ export const AIModeSelector: FunctionComponent<{
         style={{
           cursor: 'pointer',
           backgroundColor: entry.id === mode ? COLORS.accent : COLORS.surface,
-          color: entry.id === mode ? '#ffffff' : COLORS.textSecondary,
+          color: entry.id === mode ? COLORS.onPrimary : COLORS.textSecondary,
           border: `1px solid ${entry.id === mode ? COLORS.accent : COLORS.border}`,
           borderRadius: RADIUS.xl,
           padding: '0.25rem 0.7rem',
@@ -325,7 +325,7 @@ export const AIQuickActions: FunctionComponent<{
             padding: SPACING.md,
           } as React.CSSProperties}
         >
-          <Text as="p" style={{ ...TYPOGRAPHY.h4, fontSize: '0.9rem', color: COLORS.textPrimary, margin: `0 0 ${SPACING.xs} 0`, fontWeight: 600 } as React.CSSProperties}>
+          <Text as="p" style={{ ...TYPOGRAPHY.h4, fontSize: '0.9rem', color: COLORS.textPrimary, margin: `0 0 ${SPACING.xs} 0`, fontWeight: 380 } as React.CSSProperties}>
             {action.title}
           </Text>
           <Text as="p" style={{ ...TYPOGRAPHY.small, fontSize: '0.78rem', color: COLORS.textMuted, margin: 0 } as React.CSSProperties}>

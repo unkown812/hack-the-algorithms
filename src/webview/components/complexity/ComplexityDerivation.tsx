@@ -42,7 +42,7 @@ export const ComplexityDerivationView: FunctionComponent<ComplexityDerivationVie
             border: `1px solid ${COLORS.accent}`,
             padding: '0.2rem 0.65rem',
             borderRadius: RADIUS.md,
-            fontWeight: 600,
+            fontWeight: 380,
             fontSize: '0.95rem',
           }}
         >
@@ -77,7 +77,7 @@ export const ComplexityDerivationView: FunctionComponent<ComplexityDerivationVie
           </Text>
           <Box
             style={{
-              backgroundColor: '#0f172a',
+              backgroundColor: '#0e0e0e',
               borderRadius: RADIUS.md,
               padding: SPACING.md,
               fontFamily: '"SF Mono", Menlo, monospace',

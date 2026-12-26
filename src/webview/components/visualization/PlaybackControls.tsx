@@ -103,7 +103,7 @@ export const PlaybackControls: FunctionComponent<Props> = ({
           </Text>
           <Text
             as="span"
-            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, fontSize: '0.875rem' } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, fontSize: '0.875rem' } as React.CSSProperties}
           >
             {isPlaying ? 'Playing' : 'Paused'}
           </Text>

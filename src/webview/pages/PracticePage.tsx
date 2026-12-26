@@ -155,7 +155,7 @@ export const PracticePage: FunctionComponent<PracticePageProps> = ({
                       Bookmark
                     </Button>
                   </Flex>
-                  <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+                  <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                     {question.title}
                   </Text>
                   <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textSecondary, margin: '0.25rem 0 0 0' }}>

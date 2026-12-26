@@ -4,7 +4,7 @@ import { SearchBox } from '../components/SearchBox';
 import { CategoryCard } from '../components/CategoryCard';
 import { AlgorithmCard } from '../components/AlgorithmCard';
 import { StatCard } from '../components/StatCard';
-import { COLORS, SPACING, TYPOGRAPHY } from '../components/Theme';
+import { COLORS, FONT_FAMILY, SPACING, TYPOGRAPHY } from '../components/Theme';
 import type { Algorithm } from '../../core/algorithms';
 
 type Props = {
@@ -51,19 +51,19 @@ export const Dashboard = ({
   return (
     <Box
       style={{
-        padding: SPACING['2xl'],
-        maxWidth: 1200,
+        padding: SPACING.xl,
+        maxWidth: 1209,
         margin: '0 auto',
-        fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-        color: COLORS.textPrimary,
+        fontFamily: FONT_FAMILY,
+        color: COLORS.ink,
       } as React.CSSProperties}
     >
       <Box>
-        <Flex justify="between" align="end" style={{ marginBottom: SPACING['2xl'] }}>
+        <Flex justify="between" align="end" gap={SPACING.md} style={{ marginBottom: SPACING.xl, flexWrap: 'wrap' }}>
           <Box>
             <Text
               as="h1"
-              style={{ ...TYPOGRAPHY.h1, color: COLORS.textPrimary, margin: 0 } as React.CSSProperties}
+              style={{ ...TYPOGRAPHY.h1, color: COLORS.ink, margin: 0 } as React.CSSProperties}
             >
               DAA Learning Companion
             </Text>
@@ -71,15 +71,16 @@ export const Dashboard = ({
               as="p"
               style={{
                 ...TYPOGRAPHY.body,
-                color: COLORS.textSecondary,
-                margin: '0.5rem 0 0 0',
+                color: COLORS.inkMuted,
+                margin: '12px 0 0 0',
                 fontSize: '1.125rem',
+                maxWidth: '65ch',
               } as React.CSSProperties}
             >
               Understand Algorithms. Visualize Logic. Master Complexity.
             </Text>
           </Box>
-          <Button variant="ghost" size="lg" onClick={onOpenLibrary}>
+          <Button variant="secondary" onClick={onOpenLibrary}>
             Browse Library
           </Button>
         </Flex>
@@ -91,10 +92,10 @@ export const Dashboard = ({
         placeholder="Search algorithms..."
       />
 
-      <Box style={{ marginTop: SPACING.xl }}>
+      <Box style={{ marginTop: SPACING.xl, borderTop: `1px solid ${COLORS.hairlineStrong}`, paddingTop: SPACING.xl }}>
         <Text
           as="h2"
-          style={{ ...TYPOGRAPHY.h2, color: COLORS.textPrimary, margin: '0 0 1.5rem 0' } as React.CSSProperties}
+          style={{ ...TYPOGRAPHY.h2, color: COLORS.ink, margin: '0 0 1.5rem 0' } as React.CSSProperties}
         >
           Quick Actions
         </Text>
@@ -117,11 +118,11 @@ export const Dashboard = ({
         </Flex>
       </Box>
 
-      <Box style={{ marginTop: SPACING.xl }}>
+      <Box style={{ marginTop: SPACING.xl, borderTop: `1px solid ${COLORS.hairlineStrong}`, paddingTop: SPACING.xl }}>
         <Flex justify="between" align="center" style={{ marginBottom: SPACING.lg }}>
           <Text
             as="h2"
-            style={{ ...TYPOGRAPHY.h2, color: COLORS.textPrimary, margin: 0 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.h2, color: COLORS.ink, margin: 0 } as React.CSSProperties}
           >
             Algorithm Categories
           </Text>
@@ -140,10 +141,10 @@ export const Dashboard = ({
         </Flex>
       </Box>
 
-      <Box style={{ marginTop: SPACING.xl }}>
+      <Box style={{ marginTop: SPACING.xl, borderTop: `1px solid ${COLORS.hairlineStrong}`, paddingTop: SPACING.xl }}>
         <Text
           as="h2"
-          style={{ ...TYPOGRAPHY.h2, color: COLORS.textPrimary, margin: '0 0 1.5rem 0' } as React.CSSProperties}
+          style={{ ...TYPOGRAPHY.h2, color: COLORS.ink, margin: '0 0 1.5rem 0' } as React.CSSProperties}
         >
           Learning Statistics
         </Text>
@@ -155,10 +156,10 @@ export const Dashboard = ({
         </Flex>
       </Box>
 
-      <Box style={{ marginTop: SPACING.xl }}>
+      <Box style={{ marginTop: SPACING.xl, borderTop: `1px solid ${COLORS.hairlineStrong}`, paddingTop: SPACING.xl }}>
         <Text
           as="h2"
-          style={{ ...TYPOGRAPHY.h2, color: COLORS.textPrimary, margin: '0 0 1.5rem 0' } as React.CSSProperties}
+          style={{ ...TYPOGRAPHY.h2, color: COLORS.ink, margin: '0 0 1.5rem 0' } as React.CSSProperties}
         >
           Featured Algorithms
         </Text>

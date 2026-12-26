@@ -33,12 +33,12 @@ export const AIMessageView: FunctionComponent<{
             flexShrink: 0,
             borderRadius: RADIUS.md,
             backgroundColor: COLORS.accent,
-            color: '#ffffff',
+            color: COLORS.onPrimary,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             fontSize: '0.8rem',
-            fontWeight: 700,
+            fontWeight: 380,
           } as React.CSSProperties}
           title="DAA Learning Assistant"
         >
@@ -58,7 +58,7 @@ export const AIMessageView: FunctionComponent<{
         {isUser ? (
           <Text
             as="p"
-            style={{ margin: 0, color: '#ffffff', lineHeight: 1.6, whiteSpace: 'pre-wrap' } as React.CSSProperties}
+            style={{ margin: 0, color: COLORS.onPrimary, lineHeight: 1.6, whiteSpace: 'pre-wrap' } as React.CSSProperties}
           >
             {message.content}
           </Text>
@@ -180,7 +180,7 @@ export const AIConversationList: FunctionComponent<{
     <Flex justify="between" align="center" style={{ marginBottom: SPACING.xs }}>
       <Text
         as="span"
-        style={{ ...TYPOGRAPHY.small, fontWeight: 700, color: COLORS.textMuted, textTransform: 'uppercase', fontSize: '0.7rem', letterSpacing: '0.05em' } as React.CSSProperties}
+        style={{ ...TYPOGRAPHY.small, fontWeight: 380, color: COLORS.textMuted, textTransform: 'uppercase', fontSize: '0.7rem', letterSpacing: '0.05em' } as React.CSSProperties}
       >
         Conversations
       </Text>

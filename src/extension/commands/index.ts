@@ -281,14 +281,14 @@ function getWebviewContent(
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'nonce-${nonce}'; img-src 'self' data:;">
   <title>DAA Learning Companion</title>
   <style>
     html, body {
       margin: 0;
       padding: 0;
-      background-color: var(--vscode-editor-background, #0f172a);
+      background-color: #151515;
     }
   </style>
 </head>

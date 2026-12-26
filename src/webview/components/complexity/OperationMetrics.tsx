@@ -102,7 +102,7 @@ export const OperationMetricsDisplay: FunctionComponent<OperationMetricsProps> =
               style={{
                 ...TYPOGRAPHY.body,
                 color: item.key === 'totalOperations' ? COLORS.accent : COLORS.textPrimary,
-                fontWeight: 600,
+                fontWeight: 380,
                 margin: 0,
               }}
             >

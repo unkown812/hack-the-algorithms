@@ -51,7 +51,7 @@ export const ComplexityIndicator: FunctionComponent<Props> = ({
           </Text>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 } as React.CSSProperties}
           >
             {counters.operations}
           </Text>
@@ -70,7 +70,7 @@ export const ComplexityIndicator: FunctionComponent<Props> = ({
           </Text>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 } as React.CSSProperties}
           >
             {counters.comparisons}
           </Text>
@@ -89,7 +89,7 @@ export const ComplexityIndicator: FunctionComponent<Props> = ({
           </Text>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 } as React.CSSProperties}
           >
             {counters.swaps}
           </Text>
@@ -108,7 +108,7 @@ export const ComplexityIndicator: FunctionComponent<Props> = ({
           </Text>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 } as React.CSSProperties}
           >
             {counters.iterations}
           </Text>
@@ -119,7 +119,7 @@ export const ComplexityIndicator: FunctionComponent<Props> = ({
         <Box style={{ marginTop: SPACING.lg } as React.CSSProperties}>
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.5rem 0', fontWeight: 600 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.5rem 0', fontWeight: 380 } as React.CSSProperties}
           >
             Theoretical Complexity
           </Text>

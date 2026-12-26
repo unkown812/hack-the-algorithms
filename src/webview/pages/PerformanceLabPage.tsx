@@ -271,7 +271,7 @@ export const PerformanceLabPage: FunctionComponent<PerformanceLabProps> = ({ alg
       </Flex>
 
       {datasetLabel && (
-        <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.accent, margin: `0 0 ${SPACING.md} 0`, fontWeight: 600 }}>
+        <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.accent, margin: `0 0 ${SPACING.md} 0`, fontWeight: 380 }}>
           Active dataset — {datasetLabel}
         </Text>
       )}

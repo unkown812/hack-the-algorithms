@@ -61,7 +61,7 @@ export const LearningModuleView: FunctionComponent<LearningModuleViewProps> = ({
           <thead>
             <tr>
               {['Class', 'Meaning', 'Typical example'].map((h) => (
-                <th key={h} style={{ textAlign: 'left', padding: `${SPACING.sm} ${SPACING.md}`, color: COLORS.textMuted, fontWeight: 500, borderBottom: `1px solid ${COLORS.border}` }}>
+                <th key={h} style={{ textAlign: 'left', padding: `${SPACING.sm} ${SPACING.md}`, color: COLORS.textMuted, fontWeight: 380, borderBottom: `1px solid ${COLORS.border}` }}>
                   {h}
                 </th>
               ))}
@@ -70,7 +70,7 @@ export const LearningModuleView: FunctionComponent<LearningModuleViewProps> = ({
           <tbody>
             {NOTATION_EXPLANATIONS.map((row) => (
               <tr key={row.notation}>
-                <td style={{ padding: `${SPACING.sm} ${SPACING.md}`, fontFamily: '"SF Mono", Menlo, monospace', color: COLORS.accent, fontWeight: 600, whiteSpace: 'nowrap' }}>
+                <td style={{ padding: `${SPACING.sm} ${SPACING.md}`, fontFamily: '"SF Mono", Menlo, monospace', color: COLORS.accent, fontWeight: 380, whiteSpace: 'nowrap' }}>
                   {row.notation}
                 </td>
                 <td style={{ padding: `${SPACING.sm} ${SPACING.md}`, color: COLORS.textSecondary, lineHeight: 1.5 }}>
@@ -118,7 +118,7 @@ const TopicCard: FunctionComponent<{ topic: ComplexityTopic; isOpen: boolean; on
         color: COLORS.textPrimary,
       }}
     >
-      <Text as="p" style={{ ...TYPOGRAPHY.body, margin: 0, fontWeight: 600 }}>
+      <Text as="p" style={{ ...TYPOGRAPHY.body, margin: 0, fontWeight: 380 }}>
         {topic.title}
       </Text>
       <span style={{ color: COLORS.textMuted }}>{isOpen ? '−' : '+'}</span>
@@ -132,12 +132,12 @@ const TopicCard: FunctionComponent<{ topic: ComplexityTopic; isOpen: boolean; on
 
         {topic.example && (
           <Box style={{ marginTop: SPACING.md }}>
-            <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.accent, margin: '0 0 0.35rem 0', fontWeight: 600 }}>
+            <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.accent, margin: '0 0 0.35rem 0', fontWeight: 380 }}>
               {topic.example.title}
             </Text>
             <Box
               style={{
-                backgroundColor: '#0f172a',
+                backgroundColor: '#0e0e0e',
                 borderRadius: RADIUS.md,
                 padding: SPACING.md,
                 fontFamily: '"SF Mono", Menlo, monospace',
@@ -166,7 +166,7 @@ const TopicCard: FunctionComponent<{ topic: ComplexityTopic; isOpen: boolean; on
                 marginTop: SPACING.sm,
               }}
             >
-              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                 Result: {topic.example.result}
               </Text>
             </Box>

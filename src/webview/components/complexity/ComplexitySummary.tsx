@@ -49,7 +49,7 @@ export const ComplexitySummary: FunctionComponent<ComplexitySummaryProps> = ({
       <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.25rem 0' }}>
         {label}
       </Text>
-      <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.accent, fontWeight: 600, margin: 0 }}>
+      <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.accent, fontWeight: 380, margin: 0 }}>
         {value}
       </Text>
     </Box>

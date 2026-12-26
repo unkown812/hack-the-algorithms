@@ -1,7 +1,7 @@
 import type { FunctionComponent } from 'react';
 import type { Algorithm } from '../../core/algorithms';
 import { Box, Flex, Text } from './primitives';
-import { COLORS, SPACING, RADIUS, STATUS_COLORS } from './Theme';
+import { COLORS, FONT_FAMILY, FONT_LABEL, RADIUS, SPACING, STATUS_COLORS } from './Theme';
 
 type Props = {
   algorithm: Algorithm;
@@ -17,27 +17,34 @@ export const AlgorithmCard: FunctionComponent<Props> = ({
     Intermediate: STATUS_COLORS.warning,
     Advanced: STATUS_COLORS.error,
   };
-  const diffColor = difficultyColors[algorithm.difficulty] || COLORS.textMuted;
+  const diffColor = difficultyColors[algorithm.difficulty] || COLORS.inkFaint;
 
   return (
     <Box
       style={{
-        backgroundColor: COLORS.surface,
-        border: `1px solid ${COLORS.border}`,
-        borderRadius: RADIUS.lg,
-        padding: SPACING.lg,
+        backgroundColor: COLORS.surfaceRaised,
+        border: `1px solid ${COLORS.hairlineStrong}`,
+        borderRadius: RADIUS.none,
+        padding: '40px 40px 32px',
         cursor: 'pointer',
-        ':hover': {
-          borderColor: COLORS.accent,
-        },
-      } as unknown as React.CSSProperties}
+        height: '100%',
+        boxSizing: 'border-box',
+      } as React.CSSProperties}
       onClick={() => onSelect(algorithm.id)}
     >
-      <Flex direction="column" gap={SPACING.sm}>
-        <Flex justify="between" align="start">
+      <Flex direction="column" gap={SPACING.sm} align="start">
+        <Flex justify="between" align="start" gap={SPACING.md} style={{ width: '100%' }}>
           <Text
             as="h3"
-            style={{ ...{ fontSize: '1.5rem', fontWeight: 600, lineHeight: '1.33' }, color: COLORS.textPrimary, margin: 0 } as React.CSSProperties}
+            style={{
+              fontFamily: FONT_FAMILY,
+              fontSize: '1.375rem',
+              fontWeight: 380,
+              letterSpacing: '-0.01em',
+              lineHeight: 1.2,
+              color: COLORS.ink,
+              margin: 0,
+            } as React.CSSProperties}
           >
             {algorithm.name}
           </Text>
@@ -45,12 +52,14 @@ export const AlgorithmCard: FunctionComponent<Props> = ({
             style={{
               backgroundColor: diffColor + '20',
               color: diffColor,
-              padding: '0.25rem 0.625rem',
-              borderRadius: RADIUS.sm,
+              padding: '4px 8px',
+              borderRadius: RADIUS.full,
+              fontFamily: FONT_LABEL,
               fontSize: '0.75rem',
-              fontWeight: 600,
+              fontWeight: 400,
               textTransform: 'uppercase',
-              letterSpacing: '0.05em',
+              letterSpacing: '0.01em',
+              whiteSpace: 'nowrap',
             } as React.CSSProperties}
           >
             {algorithm.difficulty}
@@ -60,8 +69,10 @@ export const AlgorithmCard: FunctionComponent<Props> = ({
           as="p"
           style={{
             fontSize: '0.875rem',
-            lineHeight: '1.5',
-            color: COLORS.textSecondary,
+            fontWeight: 300,
+            lineHeight: 1.5,
+            letterSpacing: '0.01em',
+            color: COLORS.inkMuted,
             margin: 0,
             display: '-webkit-box',
             WebkitLineClamp: 2,
@@ -74,20 +85,22 @@ export const AlgorithmCard: FunctionComponent<Props> = ({
         <Box
           style={{
             display: 'flex',
-            gap: SPACING.sm,
+            gap: SPACING.xs,
             marginTop: SPACING.md,
+            flexWrap: 'wrap',
           } as React.CSSProperties}
         >
           {algorithm.tags.slice(0, 3).map((tag: string) => (
             <Box
               key={tag}
               style={{
-                backgroundColor: COLORS.surfaceElevated,
-                color: COLORS.textMuted,
-                padding: '0.25rem 0.625rem',
-                borderRadius: RADIUS.sm,
+                border: `1px solid ${COLORS.hairlineStrong}`,
+                color: COLORS.inkFaint,
+                padding: '4px 8px',
+                borderRadius: RADIUS.full,
+                fontFamily: FONT_LABEL,
                 fontSize: '0.75rem',
-                fontWeight: 500,
+                fontWeight: 400,
               } as React.CSSProperties}
             >
               {tag}

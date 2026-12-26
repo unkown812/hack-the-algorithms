@@ -35,10 +35,10 @@ export const DiagnosticsPanel: FunctionComponent<DiagnosticsPanelProps> = ({
   return (
     <Box>
       <Flex gap={SPACING.sm} align="center" style={{ marginBottom: SPACING.sm } as React.CSSProperties}>
-        <Text as="p" style={{ ...TYPOGRAPHY.small, color: errorCount > 0 ? COLORS.error : COLORS.success, margin: 0, fontWeight: 600 }}>
+        <Text as="p" style={{ ...TYPOGRAPHY.small, color: errorCount > 0 ? COLORS.error : COLORS.success, margin: 0, fontWeight: 380 }}>
           {errorCount} error{errorCount === 1 ? '' : 's'}
         </Text>
-        <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.warning, margin: 0, fontWeight: 600 }}>
+        <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.warning, margin: 0, fontWeight: 380 }}>
           {warningCount} warning{warningCount === 1 ? '' : 's'}
         </Text>
       </Flex>
@@ -65,11 +65,11 @@ export const DiagnosticsPanel: FunctionComponent<DiagnosticsPanelProps> = ({
                 <span
                   style={{
                     fontSize: '0.65rem',
-                    fontWeight: 700,
+                    fontWeight: 380,
                     letterSpacing: '0.04em',
                     padding: '0.1rem 0.4rem',
                     borderRadius: RADIUS.sm,
-                    color: '#0b1220',
+                    color: '#0e0e0e',
                     backgroundColor: isError ? COLORS.error : COLORS.warning,
                   }}
                 >
@@ -114,7 +114,7 @@ export const DiagnosticsPanel: FunctionComponent<DiagnosticsPanelProps> = ({
                   style={{
                     marginTop: SPACING.xs,
                     padding: `${SPACING.xs} ${SPACING.sm}`,
-                    backgroundColor: '#0b1220',
+                    backgroundColor: '#0e0e0e',
                     borderRadius: RADIUS.sm,
                     fontFamily: '"SF Mono", Menlo, monospace',
                     fontSize: '0.73rem',

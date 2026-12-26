@@ -69,7 +69,7 @@ export const ConsolePanel: FunctionComponent<ConsolePanelProps> = ({
   return (
     <Box
       style={{
-        backgroundColor: '#0b1220',
+        backgroundColor: '#0e0e0e',
         border: `1px solid ${COLORS.border}`,
         borderRadius: RADIUS.md,
         overflow: 'hidden',

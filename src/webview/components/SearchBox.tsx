@@ -1,48 +1,66 @@
-import type { FunctionComponent } from 'react';
+import { useState, type FunctionComponent } from 'react';
+import { Search } from 'lucide-react';
 import { Box } from './primitives';
-import { COLORS, RADIUS } from './Theme';
+import { COLORS, FONT_FAMILY, RADIUS } from './Theme';
 
 type Props = {
   value: string;
   onChange: (value: string) => void;
   placeholder?: string;
+  /** Light fields sit on the sky library header; dark fields on charcoal. */
+  tone?: 'dark' | 'light';
 };
 
 export const SearchBox: FunctionComponent<Props> = ({
   value,
   onChange,
   placeholder = 'Search algorithms...',
+  tone = 'dark',
 }) => {
+  const [focused, setFocused] = useState(false);
+  const light = tone === 'light';
+
   return (
     <Box
       style={{
         position: 'relative',
         width: '100%',
-        maxWidth: 400,
+        maxWidth: light ? 480 : 400,
       } as React.CSSProperties}
     >
+      <Search
+        size={16}
+        color={COLORS.inkPlaceholder}
+        style={{
+          position: 'absolute',
+          left: 12,
+          top: '50%',
+          transform: 'translateY(-50%)',
+          pointerEvents: 'none',
+        }}
+      />
       <input
         type="text"
         value={value}
         onChange={(e: React.ChangeEvent<HTMLInputElement>) => onChange((e.target as HTMLInputElement).value)}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
         placeholder={placeholder}
         style={{
           width: '100%',
-          padding: '0.75rem 1rem 0.75rem 2.75rem',
-          backgroundColor: COLORS.surface,
-          border: `1px solid ${COLORS.border}`,
-          borderRadius: RADIUS.md,
-          color: COLORS.textPrimary,
-          fontSize: '0.9375rem',
-          fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+          boxSizing: 'border-box',
+          height: light ? 64 : 40,
+          padding: light ? '0 44px 0 40px' : '7px 12px 7px 36px',
+          backgroundColor: light ? COLORS.surfaceSearch : COLORS.surfaceField,
+          border: `1px solid ${focused ? (light ? COLORS.onPrimary : COLORS.ink) : light ? 'transparent' : COLORS.hairlineStrong}`,
+          borderRadius: light ? RADIUS.xs : RADIUS.sm,
+          color: light ? COLORS.onPrimary : COLORS.ink,
+          fontSize: light ? '1.125rem' : '1rem',
+          fontWeight: light ? 380 : 300,
+          fontFamily: FONT_FAMILY,
           outline: 'none',
-          ':focus': {
-            borderColor: COLORS.accent,
-          },
-          '::placeholder': {
-            color: COLORS.textMuted,
-          },
-        } as unknown as React.CSSProperties}
+          caretColor: light ? COLORS.onPrimary : COLORS.ink,
+        } as React.CSSProperties}
       />
     </Box>
   );

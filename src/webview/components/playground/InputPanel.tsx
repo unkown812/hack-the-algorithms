@@ -49,7 +49,7 @@ export const InputPanel: FunctionComponent<InputPanelProps> = ({
         width: '100%',
         minHeight: 90,
         padding: SPACING.sm,
-        backgroundColor: '#0b1220',
+        backgroundColor: '#0e0e0e',
         border: `1px solid ${COLORS.border}`,
         borderRadius: RADIUS.sm,
         color: COLORS.textPrimary,

@@ -185,7 +185,7 @@ export const InputEditor: FunctionComponent<Props> = ({
             marginTop: SPACING.md,
             padding: SPACING.md,
             backgroundColor: '#fef3c720',
-            border: '1px solid #f59e0b',
+            border: '1px solid #e6c98f',
             borderRadius: RADIUS.md,
           } as React.CSSProperties}
         >
@@ -195,7 +195,7 @@ export const InputEditor: FunctionComponent<Props> = ({
               ...TYPOGRAPHY.small,
               color: '#92400e',
               margin: 0,
-              fontWeight: 500,
+              fontWeight: 380,
             } as React.CSSProperties}
           >
             ⚠ Binary Search requires a sorted array. Examples are pre-sorted.
@@ -226,13 +226,13 @@ export const InputEditor: FunctionComponent<Props> = ({
             marginTop: SPACING.md,
             padding: SPACING.md,
             backgroundColor: '#fee2e2',
-            border: '1px solid #ef4444',
+            border: '1px solid #e2a48f',
             borderRadius: RADIUS.md,
           } as React.CSSProperties}
         >
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.small, color: '#991b1b', margin: 0, fontWeight: 500 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.small, color: '#991b1b', margin: 0, fontWeight: 380 } as React.CSSProperties}
           >
             {validationError}
           </Text>
@@ -244,13 +244,13 @@ export const InputEditor: FunctionComponent<Props> = ({
             marginTop: SPACING.md,
             padding: SPACING.md,
             backgroundColor: '#fee2e2',
-            border: '1px solid #ef4444',
+            border: '1px solid #e2a48f',
             borderRadius: RADIUS.md,
           } as React.CSSProperties}
         >
           <Text
             as="p"
-            style={{ ...TYPOGRAPHY.small, color: '#991b1b', margin: 0, fontWeight: 500 } as React.CSSProperties}
+            style={{ ...TYPOGRAPHY.small, color: '#991b1b', margin: 0, fontWeight: 380 } as React.CSSProperties}
           >
             {error}
           </Text>

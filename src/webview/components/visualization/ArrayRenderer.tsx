@@ -11,15 +11,15 @@ type Props = {
 };
 
 const STATE_COLORS: Record<VisualStateType, string> = {
-  default: '#334155',
-  active: '#3b82f6',
-  comparing: '#f59e0b',
-  selected: '#3b82f6',
-  swapping: '#ef4444',
-  updated: '#22c55e',
-  sorted: '#22c55e',
-  found: '#22c55e',
-  eliminated: '#94a3b8',
+  default: '#3f3f3d',
+  active: '#e9ebdf',
+  comparing: '#ced0c6',
+  selected: '#d8e6f3',
+  swapping: '#e2a48f',
+  updated: '#a8c3a0',
+  sorted: '#a8c3a0',
+  found: '#a8c3a0',
+  eliminated: '#666a68',
 };
 
 export const ArrayRenderer: FunctionComponent<Props> = ({
@@ -42,16 +42,16 @@ export const ArrayRenderer: FunctionComponent<Props> = ({
         alignItems: 'center',
         gap: 12,
         padding: 16,
-        backgroundColor: '#1e293b',
-        border: '1px solid #334155',
-        borderRadius: 8,
+        backgroundColor: '#242424',
+        border: '1px solid #3f3f3d',
+        borderRadius: 0,
         minHeight: maxHeight + 120,
       }}
     >
       <svg
         width={containerWidth}
         height={maxHeight + 60}
-        style={{ display: 'block', backgroundColor: '#0f172a', borderRadius: 6 }}
+        style={{ display: 'block', backgroundColor: '#0e0e0e', borderRadius: 4 }}
       >
         {values.map((value, index) => {
           const style = array.elementStyles[index];
@@ -77,10 +77,10 @@ export const ArrayRenderer: FunctionComponent<Props> = ({
                   x={x + barWidth / 2}
                   y={y - 6}
                   textAnchor="middle"
-                  fill="#f8fafc"
+                  fill="#e9ebdf"
                   fontSize={10}
                   fontFamily="monospace"
-                  fontWeight={600}
+                  fontWeight={400}
                 >
                   {value}
                 </text>
@@ -90,7 +90,7 @@ export const ArrayRenderer: FunctionComponent<Props> = ({
                   x={x + barWidth / 2}
                   y={maxHeight + 55}
                   textAnchor="middle"
-                  fill="#94a3b8"
+                  fill="#b6b8af"
                   fontSize={11}
                   fontFamily="monospace"
                 >

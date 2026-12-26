@@ -73,7 +73,7 @@ export const BenchmarkResults: FunctionComponent<BenchmarkResultsProps> = ({
           <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
             Input Size
           </Text>
-          <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+          <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
             {result.inputSize}
           </Text>
         </Box>
@@ -81,7 +81,7 @@ export const BenchmarkResults: FunctionComponent<BenchmarkResultsProps> = ({
           <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
             Scenario
           </Text>
-          <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+          <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
             {result.scenario}
           </Text>
         </Box>
@@ -89,7 +89,7 @@ export const BenchmarkResults: FunctionComponent<BenchmarkResultsProps> = ({
           <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
             Trials
           </Text>
-          <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+          <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
             {result.trials} (+{result.warmupRuns} warmup)
           </Text>
         </Box>
@@ -111,7 +111,7 @@ export const BenchmarkResults: FunctionComponent<BenchmarkResultsProps> = ({
             <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: '0 0 0.25rem 0' }}>
               {stat.label}
             </Text>
-            <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 }}>
+            <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 }}>
               {stat.value.toFixed(3)} ms
             </Text>
           </Box>

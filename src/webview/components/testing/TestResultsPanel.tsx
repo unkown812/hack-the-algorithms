@@ -49,10 +49,10 @@ export const TestResultsPanel: FunctionComponent<TestResultsPanelProps> = ({ sum
             }}
           >
             <Flex gap={SPACING.sm} align="center">
-              <Text as="p" style={{ ...TYPOGRAPHY.small, color: STATUS_COLORS[result.status], margin: 0, fontWeight: 700, textTransform: 'uppercase', fontSize: '0.68rem' }}>
+              <Text as="p" style={{ ...TYPOGRAPHY.small, color: STATUS_COLORS[result.status], margin: 0, fontWeight: 380, textTransform: 'uppercase', fontSize: '0.68rem' }}>
                 {result.status}
               </Text>
-              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                 {result.name}
               </Text>
               <span style={{ flex: 1 }} />
@@ -72,7 +72,7 @@ export const TestResultsPanel: FunctionComponent<TestResultsPanelProps> = ({ sum
                 style={{
                   marginTop: SPACING.xs,
                   padding: SPACING.sm,
-                  backgroundColor: '#0b1220',
+                  backgroundColor: '#0e0e0e',
                   borderRadius: RADIUS.sm,
                   fontFamily: '"SF Mono", Menlo, monospace',
                   fontSize: '0.72rem',
@@ -107,7 +107,7 @@ const SummaryTile: FunctionComponent<{ label: string; value: number | string; co
       minWidth: 92,
     }}
   >
-    <div style={{ fontSize: '1.25rem', fontWeight: 700, color }}>{value}</div>
+    <div style={{ fontSize: '1.25rem', fontWeight: 380, color }}>{value}</div>
     <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
       {label}
     </Text>

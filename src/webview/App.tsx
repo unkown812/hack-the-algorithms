@@ -271,11 +271,10 @@ export const App: FunctionComponent = () => {
             alignItems: 'center',
             justifyContent: 'center',
             minHeight: '100vh',
-            color: '#94a3b8',
-            fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+            color: '#b6b8af',
+            fontFamily: '"Saans", "Figtree", "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
           }}
         >
-          <div style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>⟳</div>
           <div>Loading DAA Learning Companion...</div>
         </div>
       </Layout>
