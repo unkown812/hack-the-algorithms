@@ -36,6 +36,7 @@
   "main": "./dist/extension.js",
   "activationEvents": [
     "onCommand:daa-companion.openDashboard",
+    "onCommand:daa-companion.openAlgorithmLibrary",
     "onCommand:daa-companion.openPractice",
     "onCommand:daa-companion.openAIAssistant",
     "onCommand:daa-companion.openOnboarding",
@@ -52,12 +53,20 @@
         "title": "DAA Companion: Algorithm Library"
       },
       {
+        "command": "daa-companion.openCodePlayground",
+        "title": "DAA Companion: Code Playground"
+      },
+      {
         "command": "daa-companion.openPractice",
         "title": "DAA Companion: Practice Centre"
       },
       {
         "command": "daa-companion.openAIAssistant",
         "title": "DAA Companion: AI Learning Assistant"
+      },
+      {
+        "command": "daa-companion.openProgress",
+        "title": "DAA Companion: My Progress"
       },
       {
         "command": "daa-companion.openOnboarding",
@@ -117,6 +126,12 @@
         }
       ]
     },
+    "viewsWelcome": [
+      {
+        "view": "daa-companion.explorer",
+        "contents": "Welcome to Hack the Algorithms!\n\n[Open Dashboard](command:daa-companion.openDashboard)\n[Take the Onboarding Tour](command:daa-companion.openOnboarding)"
+      }
+    ],
     "menus": {
       "editor/context": [
         {
