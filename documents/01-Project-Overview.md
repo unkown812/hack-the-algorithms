@@ -29,7 +29,7 @@ service, database or cloud account is required at runtime.
 | Attribute | Value |
 |---|---|
 | Repository | `github.com/ukown812/hack-the-algorithms` |
-| Extension id | `daa-companion` |
+| Extension id | `hack-the-algorithm` |
 | Display name | Hack The Algorithms |
 | Version | `0.6.4` |
 | Publisher | `ukown812` |
@@ -108,20 +108,20 @@ Activation events and contributed commands (`src/extension/commands/index.ts`,
 
 | Command ID | Title |
 |---|---|
-| `daa-companion.openDashboard` | DAA Companion: Open Dashboard |
-| `daa-companion.openAlgorithmLibrary` | DAA Companion: Algorithm Library |
-| `daa-companion.openPractice` | DAA Companion: Practice Centre |
-| `daa-companion.openAIAssistant` | DAA Companion: AI Learning Assistant |
-| `daa-companion.openOnboarding` | DAA Companion: Onboarding |
-| `daa-companion.ai.explainSelection` | DAA AI: Explain Selected Code |
-| `daa-companion.ai.explainFunction` | DAA AI: Explain This Function |
-| `daa-companion.ai.generatePseudocode` | DAA AI: Generate Pseudocode |
-| `daa-companion.ai.findBugs` | DAA AI: Find Potential Bugs |
-| `daa-companion.ai.suggestImprovements` | DAA AI: Suggest Improvements |
-| `daa-companion.ai.explainComplexity` | DAA AI: Explain Complexity |
-| `daa-companion.ai.generateDocumentation` | DAA AI: Generate Documentation |
+| `hack-the-algorithm.openDashboard` | Hack the Algorithm: Open Dashboard |
+| `hack-the-algorithm.openAlgorithmLibrary` | Hack the Algorithm: Algorithm Library |
+| `hack-the-algorithm.openPractice` | Hack the Algorithm: Practice Centre |
+| `hack-the-algorithm.openAIAssistant` | Hack the Algorithm: AI Learning Assistant |
+| `hack-the-algorithm.openOnboarding` | Hack the Algorithm: Onboarding |
+| `hack-the-algorithm.ai.explainSelection` | Algoswine: Explain Selected Code |
+| `hack-the-algorithm.ai.explainFunction` | Algoswine: Explain This Function |
+| `hack-the-algorithm.ai.generatePseudocode` | Algoswine: Generate Pseudocode |
+| `hack-the-algorithm.ai.findBugs` | Algoswine: Find Potential Bugs |
+| `hack-the-algorithm.ai.suggestImprovements` | Algoswine: Suggest Improvements |
+| `hack-the-algorithm.ai.explainComplexity` | Algoswine: Explain Complexity |
+| `hack-the-algorithm.ai.generateDocumentation` | Algoswine: Generate Documentation |
 
-Views: activity bar container `daa-companion`, view `daa-companion.explorer`
+Views: activity bar container `hack-the-algorithm`, view `hack-the-algorithm.explorer`
 (**Algorithm Explorer**).
 
 ### 1.5 Build and quality commands

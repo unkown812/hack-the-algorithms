@@ -35,131 +35,131 @@
   ],
   "main": "./dist/extension.js",
   "activationEvents": [
-    "onCommand:daa-companion.openDashboard",
-    "onCommand:daa-companion.openAlgorithmLibrary",
-    "onCommand:daa-companion.openPractice",
-    "onCommand:daa-companion.openAIAssistant",
-    "onCommand:daa-companion.openOnboarding",
-    "onView:daa-companion.explorer"
+    "onCommand:hack-the-algorithm.openDashboard",
+    "onCommand:hack-the-algorithm.openAlgorithmLibrary",
+    "onCommand:hack-the-algorithm.openPractice",
+    "onCommand:hack-the-algorithm.openAIAssistant",
+    "onCommand:hack-the-algorithm.openOnboarding",
+    "onView:hack-the-algorithm.explorer"
   ],
   "contributes": {
     "commands": [
       {
-        "command": "daa-companion.openDashboard",
-        "title": "DAA Companion: Open Dashboard"
+        "command": "hack-the-algorithm.openDashboard",
+        "title": "Hack the Algorithm: Open Dashboard"
       },
       {
-        "command": "daa-companion.openAlgorithmLibrary",
-        "title": "DAA Companion: Algorithm Library"
+        "command": "hack-the-algorithm.openAlgorithmLibrary",
+        "title": "Hack the Algorithm: Algorithm Library"
       },
       {
-        "command": "daa-companion.openCodePlayground",
-        "title": "DAA Companion: Code Playground"
+        "command": "hack-the-algorithm.openCodePlayground",
+        "title": "Hack the Algorithm: Code Playground"
       },
       {
-        "command": "daa-companion.openPractice",
-        "title": "DAA Companion: Practice Centre"
+        "command": "hack-the-algorithm.openPractice",
+        "title": "Hack the Algorithm: Practice Centre"
       },
       {
-        "command": "daa-companion.openAIAssistant",
-        "title": "DAA Companion: AI Learning Assistant"
+        "command": "hack-the-algorithm.openAIAssistant",
+        "title": "Hack the Algorithm: AI Learning Assistant"
       },
       {
-        "command": "daa-companion.openProgress",
-        "title": "DAA Companion: My Progress"
+        "command": "hack-the-algorithm.openProgress",
+        "title": "Hack the Algorithm: My Progress"
       },
       {
-        "command": "daa-companion.openOnboarding",
-        "title": "DAA Companion: Onboarding"
+        "command": "hack-the-algorithm.openOnboarding",
+        "title": "Hack the Algorithm: Onboarding"
       },
       {
-        "command": "daa-companion.ai.explainSelection",
-        "title": "DAA AI: Explain Selected Code",
-        "category": "DAA AI Assistant"
+        "command": "hack-the-algorithm.ai.explainSelection",
+        "title": "Algoswine: Explain Selected Code",
+        "category": "Algoswine Assistant"
       },
       {
-        "command": "daa-companion.ai.explainFunction",
-        "title": "DAA AI: Explain This Function",
-        "category": "DAA AI Assistant"
+        "command": "hack-the-algorithm.ai.explainFunction",
+        "title": "Algoswine: Explain This Function",
+        "category": "Algoswine Assistant"
       },
       {
-        "command": "daa-companion.ai.generatePseudocode",
-        "title": "DAA AI: Generate Pseudocode",
-        "category": "DAA AI Assistant"
+        "command": "hack-the-algorithm.ai.generatePseudocode",
+        "title": "Algoswine: Generate Pseudocode",
+        "category": "Algoswine Assistant"
       },
       {
-        "command": "daa-companion.ai.findBugs",
-        "title": "DAA AI: Find Potential Bugs",
-        "category": "DAA AI Assistant"
+        "command": "hack-the-algorithm.ai.findBugs",
+        "title": "Algoswine: Find Potential Bugs",
+        "category": "Algoswine Assistant"
       },
       {
-        "command": "daa-companion.ai.suggestImprovements",
-        "title": "DAA AI: Suggest Improvements",
-        "category": "DAA AI Assistant"
+        "command": "hack-the-algorithm.ai.suggestImprovements",
+        "title": "Algoswine: Suggest Improvements",
+        "category": "Algoswine Assistant"
       },
       {
-        "command": "daa-companion.ai.explainComplexity",
-        "title": "DAA AI: Explain Complexity",
-        "category": "DAA AI Assistant"
+        "command": "hack-the-algorithm.ai.explainComplexity",
+        "title": "Algoswine: Explain Complexity",
+        "category": "Algoswine Assistant"
       },
       {
-        "command": "daa-companion.ai.generateDocumentation",
-        "title": "DAA AI: Generate Documentation",
-        "category": "DAA AI Assistant"
+        "command": "hack-the-algorithm.ai.generateDocumentation",
+        "title": "Algoswine: Generate Documentation",
+        "category": "Algoswine Assistant"
       }
     ],
     "viewsContainers": {
       "activitybar": [
         {
-          "id": "daa-companion",
-          "title": "DAA Companion",
+          "id": "hack-the-algorithm",
+          "title": "Hack the Algorithm",
           "icon": "media/icon.png"
         }
       ]
     },
     "views": {
-      "daa-companion": [
+      "hack-the-algorithm": [
         {
           "icon": "/media/icon.png",
-          "id": "daa-companion.explorer",
+          "id": "hack-the-algorithm.explorer",
           "name": "Algorithm Explorer"
         }
       ]
     },
     "viewsWelcome": [
       {
-        "view": "daa-companion.explorer",
-        "contents": "Welcome to Hack the Algorithms!\n\n[Open Dashboard](command:daa-companion.openDashboard)\n[Take the Onboarding Tour](command:daa-companion.openOnboarding)"
+        "view": "hack-the-algorithm.explorer",
+        "contents": "Welcome to Hack the Algorithms!\n\n[Open Dashboard](command:hack-the-algorithm.openDashboard)\n[Take the Onboarding Tour](command:hack-the-algorithm.openOnboarding)"
       }
     ],
     "menus": {
       "editor/context": [
         {
-          "command": "daa-companion.ai.explainSelection",
+          "command": "hack-the-algorithm.ai.explainSelection",
           "group": "daa-ai@1"
         },
         {
-          "command": "daa-companion.ai.explainFunction",
+          "command": "hack-the-algorithm.ai.explainFunction",
           "group": "daa-ai@2"
         },
         {
-          "command": "daa-companion.ai.generatePseudocode",
+          "command": "hack-the-algorithm.ai.generatePseudocode",
           "group": "daa-ai@3"
         },
         {
-          "command": "daa-companion.ai.findBugs",
+          "command": "hack-the-algorithm.ai.findBugs",
           "group": "daa-ai@4"
         },
         {
-          "command": "daa-companion.ai.suggestImprovements",
+          "command": "hack-the-algorithm.ai.suggestImprovements",
           "group": "daa-ai@5"
         },
         {
-          "command": "daa-companion.ai.explainComplexity",
+          "command": "hack-the-algorithm.ai.explainComplexity",
           "group": "daa-ai@6"
         },
         {
-          "command": "daa-companion.ai.generateDocumentation",
+          "command": "hack-the-algorithm.ai.generateDocumentation",
           "group": "daa-ai@7"
         }
       ]

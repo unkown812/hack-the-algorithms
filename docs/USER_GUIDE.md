@@ -5,8 +5,8 @@ This guide describes what the extension actually implements today.
 ## 1. Getting started
 
 1. Install the extension from the Marketplace (or the packaged VSIX).
-2. Open the **DAA Companion** view from the Activity Bar (the first icon of the
-   container) or run the **DAA Companion: Open Dashboard** command.
+2. Open the **Hack the Algorithm** view from the Activity Bar (the first icon of the
+   container) or run the **Hack the Algorithm: Open Dashboard** command.
 3. The **Onboarding** entry point — via the command palette or the dashboard quick
    actions — walks through the seven modules of the learning loop.
 

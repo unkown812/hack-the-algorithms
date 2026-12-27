@@ -13,7 +13,7 @@ practice, AI and onboarding views.
 
 ### 16.1 First-run onboarding flow
 
-1. User runs `DAA Companion: Onboarding` or uses dashboard quick action.
+1. User runs `Hack the Algorithm: Onboarding` or uses dashboard quick action.
 2. Seven-module learning path (`OnboardingStepId`) is presented.
 3. Navigation via `onNavigate` to module-specific pages (library/visualizer/playground/practice/AI/progress).
 
@@ -49,7 +49,7 @@ practice, AI and onboarding views.
 
 ### 16.6 AI assistant flow
 
-1. Open assistant (`daa-companion.openAIAssistant`).
+1. Open assistant (`hack-the-algorithm.openAIAssistant`).
 2. `GET_AI_STATUS` → provider info, config validation issues.
 3. Attach context explicitly (consent-gated for external providers).
 4. `ASK_ASSISTANT` → context builder (budget + privacy filter) → provider → validator → answer.

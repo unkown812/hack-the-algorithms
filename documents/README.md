@@ -2,7 +2,7 @@
 
 This folder contains the complete, generated documentation suite for the
 **Hack The Algorithms** Visual Studio Code extension
-(**DAA Learning Companion**, extension id `daa-companion`,
+(**DAA Learning Companion**, extension id `hack-the-algorithm`,
 publisher `ukown812`, version `0.6.4`).
 
 The suite is generated from a full reverse engineering of the repository and is

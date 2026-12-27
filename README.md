@@ -162,7 +162,7 @@ flowchart LR
 <p align="center">
   <img src="./marketing-assets/screenshots/desktop/dashboard.png" alt="Main Dashboard" width="82%" />
 </p>
-<p align="center"><em>Main DAA Companion Dashboard inside Visual Studio Code</em></p>
+<p align="center"><em>Main Hack the Algorithm Dashboard inside Visual Studio Code</em></p>
 
 <p align="center">
   <img src="./marketing-assets/screenshots/desktop/algorithm-library.png" alt="Algorithm Library" width="82%" />
@@ -247,11 +247,11 @@ npm test
 
 Press `F5` in VS Code to launch the **Extension Development Host**, then open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and run:
 
-- `DAA Companion: Open Dashboard`
-- `DAA Companion: Algorithm Library`
-- `DAA Companion: Code Playground`
-- `DAA Companion: Practice Centre`
-- `DAA Companion: AI Learning Assistant`
+- `Hack the Algorithm: Open Dashboard`
+- `Hack the Algorithm: Algorithm Library`
+- `Hack the Algorithm: Code Playground`
+- `Hack the Algorithm: Practice Centre`
+- `Hack the Algorithm: AI Learning Assistant`
 
 ---
 

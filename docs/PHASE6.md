@@ -14,8 +14,8 @@ data stays on the machine.
 ## 1. The Practice Centre
 
 The practice centre is reachable from the dashboard, from the Activity Bar
-(*DAA Companion → Practice Centre*) and from the command palette
-(*DAA Companion: Practice Centre*).
+(*Hack the Algorithm → Practice Centre*) and from the command palette
+(*Hack the Algorithm: Practice Centre*).
 
 | Section | What it offers |
 |---------|----------------|

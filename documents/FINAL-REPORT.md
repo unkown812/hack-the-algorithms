@@ -16,7 +16,7 @@ documentation suite in this folder.
 ### 1. Repository overview
 
 - Product: interactive algorithm learning and visualization VS Code extension
-  (`daa-companion`).
+  (`hack-the-algorithm`).
 - Stack: TypeScript 5.7, React 18.3, esbuild, VS Code API ^1.85.0, Vitest.
 - Architecture: extension host + webview + core + shared.
 
