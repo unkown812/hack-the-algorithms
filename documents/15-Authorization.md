@@ -14,7 +14,7 @@ Authorization concerns in the repository are expressed as:
   `daaCompanion.ai.allowExternalContext` (default `false`). The local provider
   never applies the consent gate.
 - **Editor command scoping:** AI editor commands appear under the editor context
-  menu (`editor/context`, groups `daa-ai@1` … `daa-ai@7`) and only run when the
+  menu (`editor/context`, groups `algoswine@1` … `algoswine@7`) and only run when the
   AI assistant view is ready (post-`DAA_WEBVIEW_READY` queueing, Phase 8 fix).
 - **Feature availability:** AI features degrade gracefully; the extension remains
   fully usable without any AI configuration.

@@ -136,31 +136,31 @@
       "editor/context": [
         {
           "command": "hack-the-algorithm.ai.explainSelection",
-          "group": "daa-ai@1"
+          "group": "algoswine@1"
         },
         {
           "command": "hack-the-algorithm.ai.explainFunction",
-          "group": "daa-ai@2"
+          "group": "algoswine@2"
         },
         {
           "command": "hack-the-algorithm.ai.generatePseudocode",
-          "group": "daa-ai@3"
+          "group": "algoswine@3"
         },
         {
           "command": "hack-the-algorithm.ai.findBugs",
-          "group": "daa-ai@4"
+          "group": "algoswine@4"
         },
         {
           "command": "hack-the-algorithm.ai.suggestImprovements",
-          "group": "daa-ai@5"
+          "group": "algoswine@5"
         },
         {
           "command": "hack-the-algorithm.ai.explainComplexity",
-          "group": "daa-ai@6"
+          "group": "algoswine@6"
         },
         {
           "command": "hack-the-algorithm.ai.generateDocumentation",
-          "group": "daa-ai@7"
+          "group": "algoswine@7"
         }
       ]
     },

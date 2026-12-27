@@ -649,7 +649,7 @@ export const AIAssistant: FunctionComponent<AIAssistantProps> = ({
             )}
             {busy && !streamingText && (
               <Flex align="center" gap={SPACING.sm} style={{ marginBottom: SPACING.md, paddingLeft: 40 }}>
-                <Text as="span" style={{ color: COLORS.accent }} className="daa-ai-typing">
+                <Text as="span" style={{ color: COLORS.accent }} className="algoswine-typing">
                   ●
                 </Text>
                 <Text as="span" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted } as React.CSSProperties}>
