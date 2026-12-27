@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <a href="#-getting-started"><strong>Get Started</strong></a> •
-  <a href="#-screenshot-gallery"><strong>Screenshots</strong></a> •
-  <a href="#-architecture"><strong>Architecture</strong></a> •
+  <a href="#getting-started"><strong>Get Started</strong></a> •
+  <a href="#screenshot-gallery"><strong>Screenshots</strong></a> •
+  <a href="#architecture"><strong>Architecture</strong></a> •
   <a href="./docs/USER_GUIDE.md"><strong>Documentation</strong></a> •
   <a href="https://github.com/unkown812/hack-the-algorithms/issues"><strong>Report Bug</strong></a>
 </p>
@@ -35,7 +35,7 @@
 
 ---
 
-<h2 align="center">✨ Interactive Product Demo</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/sparkles.svg?color=%2358a6ff" width="22" height="22" alt="" /> Interactive Product Demo</h2>
 
 <p align="center">
   <em>Step-by-step algorithm execution with live telemetry, complexity tracking, and state transitions.</em>
@@ -47,7 +47,7 @@
 
 ---
 
-<h2 align="center">🚀 Core Features</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" width="22" height="22" alt="" /> Core Features</h2>
 
 <table>
   <tr>
@@ -83,7 +83,7 @@
 
 ---
 
-<h2 align="center">🛠️ Technology Stack</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/wrench.svg?color=%2358a6ff" width="22" height="22" alt="" /> Technology Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,react,tailwind,d3,nodejs,vscode,vitest,c,git,github" alt="Technology Stack" />
@@ -99,7 +99,7 @@
 
 ---
 
-<h2 align="center">📊 Project Statistics &amp; Module Status</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%2358a6ff" width="22" height="22" alt="" /> Project Statistics &amp; Module Status</h2>
 
 <p align="center">
   <em>Verified metrics from the repository test suite (<code>npx vitest run</code>: 38 test files, 556 passed, 1 skipped).</em>
@@ -114,16 +114,16 @@ pie showData
 
 | Module | Status | Key Capabilities |
 | :--- | :--- | :--- |
-| **Algorithm Library &amp; Visualizer** | ✅ Complete | Interactive step-by-step playback, state inspection, complexity HUD |
-| **Code Playground &amp; Compiler** | ✅ Complete | C compilation, execution runner, input/output streaming |
-| **Complexity Analyzer** | ✅ Complete | Operation counters, empirical benchmarking, comparison charts |
-| **Practice Centre &amp; Quizzes** | ✅ Complete | Practicals, challenge evaluator, question bank, progress persistence |
-| **AI Learning Assistant** | ✅ Complete | Streaming responses, context registry, local Ollama &amp; external providers |
-| **GDB Debugger &amp; Tracer** | ✅ Complete | Breakpoints, variable inspection, execution trace capture |
+| **Algorithm Library &amp; Visualizer** | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%233fb950" width="16" height="16" alt="Complete" /> Complete | Interactive step-by-step playback, state inspection, complexity HUD |
+| **Code Playground &amp; Compiler** | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%233fb950" width="16" height="16" alt="Complete" /> Complete | C compilation, execution runner, input/output streaming |
+| **Complexity Analyzer** | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%233fb950" width="16" height="16" alt="Complete" /> Complete | Operation counters, empirical benchmarking, comparison charts |
+| **Practice Centre &amp; Quizzes** | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%233fb950" width="16" height="16" alt="Complete" /> Complete | Practicals, challenge evaluator, question bank, progress persistence |
+| **AI Learning Assistant** | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%233fb950" width="16" height="16" alt="Complete" /> Complete | Streaming responses, context registry, local Ollama &amp; external providers |
+| **GDB Debugger &amp; Tracer** | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%233fb950" width="16" height="16" alt="Complete" /> Complete | Breakpoints, variable inspection, execution trace capture |
 
 ---
 
-<h2 align="center">🏗️ Architecture</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/layers.svg?color=%2358a6ff" width="22" height="22" alt="" /> Architecture</h2>
 
 <p align="center">
   <img src="./assets/diagrams/architecture-animated.svg" alt="System Architecture Flow" width="88%" />
@@ -155,7 +155,7 @@ flowchart LR
 
 ---
 
-<h2 align="center">📸 Screenshot Gallery</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/camera.svg?color=%2358a6ff" width="22" height="22" alt="" /> Screenshot Gallery</h2>
 
 <h3 align="center">Desktop Workspace</h3>
 
@@ -170,7 +170,7 @@ flowchart LR
 <p align="center"><em>Categorized Algorithm Library with complexity metadata</em></p>
 
 <details>
-<summary><strong>📂 View All Feature &amp; Mobile Screenshots</strong></summary>
+<summary><strong><img src="https://api.iconify.design/lucide/folder-open.svg?color=%2358a6ff" width="16" height="16" alt="" /> View All Feature &amp; Mobile Screenshots</strong></summary>
 
 <br />
 
@@ -219,7 +219,7 @@ flowchart LR
 
 ---
 
-<h2 align="center">⚡ Getting Started</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/zap.svg?color=%2358a6ff" width="22" height="22" alt="" /> Getting Started</h2>
 
 ### Prerequisites
 
@@ -255,7 +255,7 @@ Press `F5` in VS Code to launch the **Extension Development Host**, then open th
 
 ---
 
-<h2 align="center">📈 GitHub Repository</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/trending-up.svg?color=%2358a6ff" width="22" height="22" alt="" /> GitHub Repository</h2>
 
 <p align="center">
   <a href="https://github.com/unkown812/hack-the-algorithms/stargazers"><img src="https://img.shields.io/github/stars/unkown812/hack-the-algorithms?style=social" alt="GitHub Stars" /></a>
@@ -266,5 +266,5 @@ Press `F5` in VS Code to launch the **Extension Development Host**, then open th
 ---
 
 <p align="center">
-  Built with ❤️ by <a href="https://github.com/unkown812">ukown812</a> • Licensed under the <a href="./LICENSE">MIT License</a>
+  Built with <img src="https://api.iconify.design/lucide/heart.svg?color=%23f85149" width="14" height="14" alt="love" /> by <a href="https://github.com/unkown812">ukown812</a> • Licensed under the <a href="./LICENSE">MIT License</a>
 </p>
