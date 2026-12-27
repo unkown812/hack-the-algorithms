@@ -7,7 +7,7 @@
 - The playground detects GCC on Windows (MSYS2, MinGW-w64, TDM, Strawberry, Xcode CLT),
   macOS (Xcode CLT) and Linux (build-essential).
 - Install a GCC toolchain and restart VS Code; the status is shown in the playground.
-- Run **DAA Companion: Refresh Compiler Status** if the status is stale.
+- Run **Hack the Algorithm: Refresh Compiler Status** if the status is stale.
 
 ### Compilation errors
 
@@ -45,7 +45,7 @@
 ## General
 
 - If the webview shows stale content, reload the window (`Developer: Reload Window`).
-- If the extension fails to activate, check the `DAA Companion` output channel and
+- If the extension fails to activate, check the `Hack the Algorithm` output channel and
   reinstall/update the extension.
 
 ## Known limitations

@@ -1,27 +1,27 @@
 import { Difficulty } from '../types';
 import type { AlgorithmCategory } from '../types';
 
-export const EXTENSION_ID = 'daa-companion';
-export const COMMAND_OPEN_DASHBOARD = 'daa-companion.openDashboard';
-export const COMMAND_OPEN_ALGORITHM_LIBRARY = 'daa-companion.openAlgorithmLibrary';
-export const COMMAND_OPEN_PRACTICE = 'daa-companion.openPractice';
-export const COMMAND_OPEN_AI_ASSISTANT = 'daa-companion.openAIAssistant';
-export const COMMAND_OPEN_ONBOARDING = 'daa-companion.openOnboarding';
+export const EXTENSION_ID = 'hack-the-algorithm';
+export const COMMAND_OPEN_DASHBOARD = 'hack-the-algorithm.openDashboard';
+export const COMMAND_OPEN_ALGORITHM_LIBRARY = 'hack-the-algorithm.openAlgorithmLibrary';
+export const COMMAND_OPEN_PRACTICE = 'hack-the-algorithm.openPractice';
+export const COMMAND_OPEN_AI_ASSISTANT = 'hack-the-algorithm.openAIAssistant';
+export const COMMAND_OPEN_ONBOARDING = 'hack-the-algorithm.openOnboarding';
 
 /** Phase 7 — editor commands of the AI code explainer. */
 export const AI_EDITOR_COMMANDS = {
-  EXPLAIN_SELECTION: 'daa-companion.ai.explainSelection',
-  EXPLAIN_FUNCTION: 'daa-companion.ai.explainFunction',
-  GENERATE_PSEUDOCODE: 'daa-companion.ai.generatePseudocode',
-  FIND_BUGS: 'daa-companion.ai.findBugs',
-  SUGGEST_IMPROVEMENTS: 'daa-companion.ai.suggestImprovements',
-  EXPLAIN_COMPLEXITY: 'daa-companion.ai.explainComplexity',
-  GENERATE_DOCUMENTATION: 'daa-companion.ai.generateDocumentation',
+  EXPLAIN_SELECTION: 'hack-the-algorithm.ai.explainSelection',
+  EXPLAIN_FUNCTION: 'hack-the-algorithm.ai.explainFunction',
+  GENERATE_PSEUDOCODE: 'hack-the-algorithm.ai.generatePseudocode',
+  FIND_BUGS: 'hack-the-algorithm.ai.findBugs',
+  SUGGEST_IMPROVEMENTS: 'hack-the-algorithm.ai.suggestImprovements',
+  EXPLAIN_COMPLEXITY: 'hack-the-algorithm.ai.explainComplexity',
+  GENERATE_DOCUMENTATION: 'hack-the-algorithm.ai.generateDocumentation',
 } as const;
-export const VIEW_EXPLORER_ID = 'daa-companion.explorer';
-export const VIEW_CONTAINER_ID = 'daa-companion';
+export const VIEW_EXPLORER_ID = 'hack-the-algorithm.explorer';
+export const VIEW_CONTAINER_ID = 'hack-the-algorithm';
 
-export const WEBVIEW_VIEW_TYPE = 'daa-companion.webview';
+export const WEBVIEW_VIEW_TYPE = 'hack-the-algorithm.webview';
 
 export const ALGORITHM_CATEGORIES: AlgorithmCategory[] = [
   {

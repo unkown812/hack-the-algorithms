@@ -1,6 +1,6 @@
 # Hack The Algorithms — Marketing & Promotional Assets
 
-Production-grade promotional assets, authentic application screenshots, social media graphics, feature cards, and device mockups for **Hack The Algorithms** (`daa-companion` v1.0.0), a Visual Studio Code extension for interactive algorithm learning, step-by-step visualization, C code execution, complexity analysis, and AI-assisted tutoring.
+Production-grade promotional assets, authentic application screenshots, social media graphics, feature cards, and device mockups for **Hack The Algorithms** (`hack-the-algorithm` v1.0.0), a Visual Studio Code extension for interactive algorithm learning, step-by-step visualization, C code execution, complexity analysis, and AI-assisted tutoring.
 
 ---
 

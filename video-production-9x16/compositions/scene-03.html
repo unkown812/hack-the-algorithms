@@ -1,0 +1,75 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      perspective: 1400px;
+      font-family: "Inter", sans-serif;
+    }
+    .v3-wrap {
+      position: absolute;
+      inset: 0;
+      padding: 140px 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 36px;
+    }
+    .v3-pill {
+      padding: 12px 24px;
+      border-radius: 9999px;
+      background: #242424;
+      border: 1px solid #3f3f3d;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      letter-spacing: 0.14em;
+      color: #e9ebdf;
+      text-transform: uppercase;
+    }
+    .v3-h {
+      font-size: 56px;
+      font-weight: 300;
+      color: #e9ebdf;
+      text-align: center;
+      line-height: 1.12;
+    }
+    .v3-phone {
+      width: 560px;
+      height: 1120px;
+      border-radius: 44px;
+      border: 2px solid #3f3f3d;
+      background: #0e0e0e;
+      padding: 18px;
+      box-shadow: 0 36px 80px rgba(0, 0, 0, 0.7);
+      overflow: hidden;
+    }
+    .v3-phone img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 28px;
+    }
+  </style>
+  <div id="root" data-composition-id="scene03" data-width="1080" data-height="1920">
+    <div id="v3-wrap" class="v3-wrap">
+      <div id="v3-pill" class="v3-pill" data-layout-ignore>Learn &bull; Visualize &bull; Analyze &bull; Practice</div>
+      <h2 id="v3-h" class="v3-h">Your DAA Companion<br />Inside VS Code</h2>
+      <div id="v3-phone" class="v3-phone">
+        <img src="assets/images/dashboard-mobile.png" alt="Hack The Algorithms UI" />
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v3-phone", { opacity: 0, rotationY: -14, y: 50, scale: 0.9 }, { opacity: 1, rotationY: 0, y: 0, scale: 1, duration: 1.0, ease: "power3.out" }, 0)
+      .fromTo("#v3-pill", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5 }, 0.2)
+      .fromTo("#v3-h", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.55 }, 0.35)
+      .to("#v3-phone", { rotationY: 6, duration: 4.5, ease: "sine.inOut" }, 1.2)
+      .to("#v3-wrap", { opacity: 0, scale: 1.04, duration: 0.45, ease: "power2.in" }, 6.0);
+    window.__timelines["scene03"] = tl;
+  </script>
+</template>

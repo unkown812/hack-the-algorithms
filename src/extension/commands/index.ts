@@ -350,7 +350,7 @@ export function registerCommands(context: vscode.ExtensionContext): void {
   );
 
   const openCodePlaygroundCommand = vscode.commands.registerCommand(
-    'daa-companion.openCodePlayground',
+    'hack-the-algorithm.openCodePlayground',
     async () => {
       await openDashboard(context, 'playground');
     }
@@ -371,7 +371,7 @@ export function registerCommands(context: vscode.ExtensionContext): void {
   );
 
   const openProgressCommand = vscode.commands.registerCommand(
-    'daa-companion.openProgress',
+    'hack-the-algorithm.openProgress',
     async () => {
       await openDashboard(context, 'progress');
     }

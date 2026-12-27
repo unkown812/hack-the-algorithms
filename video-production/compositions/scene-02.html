@@ -1,0 +1,119 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      perspective: 1400px;
+      font-family: "Inter", sans-serif;
+    }
+    .s2-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d;
+    }
+    .s2-cards {
+      display: flex;
+      gap: 36px;
+      margin-bottom: 56px;
+      transform-style: preserve-3d;
+    }
+    .s2-card {
+      width: 390px;
+      padding: 32px;
+      background: #242424;
+      border: 1px solid #3f3f3d;
+      border-radius: 14px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
+    }
+    .s2-card-tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e6c98f;
+      margin-bottom: 14px;
+    }
+    .s2-card-tag.err {
+      color: #e2a48f;
+    }
+    .s2-card-title {
+      font-size: 32px;
+      font-weight: 300;
+      color: #e9ebdf;
+      margin-bottom: 10px;
+    }
+    .s2-card-code {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 15px;
+      line-height: 1.5;
+      color: #b6b8af;
+      background: #0e0e0e;
+      padding: 14px 16px;
+      border-radius: 8px;
+      border: 1px solid #2e2f2d;
+    }
+    .s2-headline {
+      font-size: 66px;
+      font-weight: 300;
+      letter-spacing: -0.02em;
+      color: #e9ebdf;
+      text-align: center;
+    }
+    .s2-headline span {
+      color: #518dd2;
+    }
+    .s2-sub {
+      margin-top: 16px;
+      font-size: 24px;
+      font-weight: 300;
+      color: #b6b8af;
+      letter-spacing: 0.01em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene02" data-width="1920" data-height="1080">
+    <div id="s2-wrap" class="s2-wrap">
+      <div class="s2-cards" data-layout-ignore>
+        <div id="s2-c1" class="s2-card">
+          <div class="s2-card-tag">Static Theory</div>
+          <div class="s2-card-title">O(n log n) vs O(n²)</div>
+          <div class="s2-card-code">Memorized for exams.<br />Never seen in motion.</div>
+        </div>
+        <div id="s2-c2" class="s2-card">
+          <div class="s2-card-tag err">Cryptic GCC Output</div>
+          <div class="s2-card-title">error: expected ';'</div>
+          <div class="s2-card-code">main.c:14:9: note: in<br />expansion of macro...</div>
+        </div>
+        <div id="s2-c3" class="s2-card">
+          <div class="s2-card-tag">Disconnected Tools</div>
+          <div class="s2-card-title">5 Tabs Open</div>
+          <div class="s2-card-code">Textbooks, online IDEs,<br />scattered quiz PDFs.</div>
+        </div>
+      </div>
+
+      <h2 id="s2-h" class="s2-headline">Memorized Big-O <span>≠</span> Understood Logic.</h2>
+      <p id="s2-sub" class="s2-sub">What if your editor showed every step—live?</p>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s2-c1", { opacity: 0, y: 60, rotationY: -18, z: -120 }, { opacity: 1, y: 0, rotationY: -8, z: 0, duration: 0.7, ease: "power3.out" }, 0.15)
+      .fromTo("#s2-c2", { opacity: 0, y: 70, z: -80 }, { opacity: 1, y: -12, z: 30, duration: 0.7, ease: "power3.out" }, 0.35)
+      .fromTo("#s2-c3", { opacity: 0, y: 60, rotationY: 18, z: -120 }, { opacity: 1, y: 0, rotationY: 8, z: 0, duration: 0.7, ease: "power3.out" }, 0.55)
+      .fromTo("#s2-h", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "power4.out" }, 1.1)
+      .fromTo("#s2-sub", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 3.4)
+      .to("#s2-c1", { x: 220, opacity: 0, scale: 0.85, duration: 0.5, ease: "power3.in" }, 6.85)
+      .to("#s2-c2", { opacity: 0, scale: 0.85, duration: 0.5, ease: "power3.in" }, 6.85)
+      .to("#s2-c3", { x: -220, opacity: 0, scale: 0.85, duration: 0.5, ease: "power3.in" }, 6.85)
+      .to(["#s2-h", "#s2-sub"], { opacity: 0, y: -18, duration: 0.4, ease: "power2.in" }, 6.95);
+
+    window.__timelines["scene02"] = tl;
+  </script>
+</template>

@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+    }
+    .v5-stage {
+      position: absolute;
+      inset: 0;
+      padding: 130px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 36px;
+    }
+    .v5-card {
+      background: #242424;
+      border: 1px solid #3f3f3d;
+      border-radius: 16px;
+      padding: 36px;
+    }
+    .v5-tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #518dd2;
+      margin-bottom: 10px;
+    }
+    .v5-h {
+      font-size: 42px;
+      font-weight: 300;
+      color: #e9ebdf;
+      margin-bottom: 18px;
+    }
+    .v5-diag {
+      padding: 18px 22px;
+      border-radius: 10px;
+      background: #0e352c;
+      border: 1px solid #a8c3a0;
+      color: #e9ebdf;
+      font-size: 22px;
+    }
+    .v5-svg {
+      width: 100%;
+      height: 320px;
+    }
+    .v5-curve {
+      fill: none;
+      stroke-width: 5;
+      stroke-linecap: round;
+      stroke-dasharray: 100 120;
+      stroke-dashoffset: 110;
+    }
+  </style>
+  <div id="root" data-composition-id="scene05" data-width="1080" data-height="1920">
+    <div id="v5-stage" class="v5-stage">
+      <div id="v5-c1" class="v5-card">
+        <div class="v5-tag">C Code Playground</div>
+        <h3 class="v5-h">Real GCC Compilation</h3>
+        <div id="v5-diag" class="v5-diag" data-layout-ignore>Compiled cleanly &bull; 0 errors</div>
+      </div>
+      <div id="v5-c2" class="v5-card">
+        <div class="v5-tag">Complexity Analyzer</div>
+        <h3 class="v5-h">Empirical Counts vs. Big-O</h3>
+        <svg class="v5-svg" viewBox="0 0 600 280">
+          <line x1="30" y1="250" x2="570" y2="250" stroke="#2e2f2d" stroke-width="2" />
+          <line x1="30" y1="20" x2="30" y2="250" stroke="#2e2f2d" stroke-width="2" />
+          <path id="vc-n2" class="v5-curve" pathLength="100" d="M 35 245 Q 240 230 520 30" stroke="#e6c98f" />
+          <path id="vc-nlogn" class="v5-curve" pathLength="100" d="M 35 245 Q 290 215 550 110" stroke="#518dd2" />
+          <path id="vc-n" class="v5-curve" pathLength="100" d="M 35 245 L 550 185" stroke="#a8c3a0" />
+        </svg>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v5-c1", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0)
+      .fromTo("#v5-c2", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.35)
+      .to("#vc-n2", { strokeDashoffset: 0, duration: 1.2, ease: "power2.out", autoRound: false }, 2.2)
+      .to("#vc-nlogn", { strokeDashoffset: 0, duration: 1.2, ease: "power2.out", autoRound: false }, 2.6)
+      .to("#vc-n", { strokeDashoffset: 0, duration: 1.2, ease: "power2.out", autoRound: false }, 3.0)
+      .to("#v5-c2", { y: -8, duration: 3.0, ease: "sine.inOut" }, 4.5)
+      .to("#v5-stage", { opacity: 0, scale: 0.95, duration: 0.45, ease: "power2.in" }, 9.5);
+    window.__timelines["scene05"] = tl;
+  </script>
+</template>

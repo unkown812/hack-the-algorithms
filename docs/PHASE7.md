@@ -137,11 +137,11 @@ instruction to the system prompt.
   tokens / timeout fields, connection test.
 - `AIContextPanel`: shows the attached context items before sending.
 - The assistant is reachable from the dashboard, the command palette
-  (`DAA Companion: AI Learning Assistant`) and the editor context menu.
+  (`Hack the Algorithm: AI Learning Assistant`) and the editor context menu.
 
 ### 8. Editor integration
 
-Seven context-menu commands (`DAA AI: …`) read the active selection and hand
+Seven context-menu commands (`Algoswine: …`) read the active selection and hand
 it to the assistant: Explain Selected Code, Explain This Function, Generate
 Pseudocode, Find Potential Bugs, Suggest Improvements, Explain Complexity,
 Generate Documentation. They never read other files and never modify the
@@ -324,7 +324,7 @@ architecture of Phase 7/7.1.
 
 | Area | Change |
 |---|---|
-| Activity Bar | The AI Learning Assistant is now the first entry of the DAA Companion view, next to the Practice Centre. |
+| Activity Bar | The AI Learning Assistant is now the first entry of the Hack the Algorithm view, next to the Practice Centre. |
 | Practice tools | A panel in the assistant exposes the question generator (topic, difficulty, type, count), viva preparation, mock-exam entry points and the personalised learning plan. |
 | Learning plan | `GET_LEARNING_ADVICE` computes recommendations and the prerequisite roadmap **locally** from the Phase 6 learning data and returns them to the webview. No provider is contacted. |
 | Answer actions | Every newest answer can be regenerated; the student's question is not duplicated. Copy and stop-generation were already present. |

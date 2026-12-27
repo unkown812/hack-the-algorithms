@@ -1,0 +1,739 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 8
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 3,
+    "findings": [
+      {
+        "selector": "#v2-h",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-02.html",
+        "bbox": {
+          "x": 257.53,
+          "y": 1168.11,
+          "width": 564.92,
+          "height": 147.39
+        },
+        "time": 10,
+        "rect": {
+          "left": 257.53,
+          "top": 1168.11,
+          "right": 822.45,
+          "bottom": 1315.5,
+          "width": 564.92,
+          "height": 147.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Memorized Big-O ≠ Understood Logic.",
+        "message": "<h2> \"Memorized Big-O ≠ Understood Logic.\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "selector": "h2.v4-h",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-04.html",
+        "bbox": {
+          "x": 64,
+          "y": 128,
+          "width": 323.02,
+          "height": 122.8
+        },
+        "time": 23.333,
+        "rect": {
+          "left": 64,
+          "top": 128,
+          "right": 387.02,
+          "bottom": 250.8,
+          "width": 323.02,
+          "height": 122.8
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Step-by-Step Visualizer",
+        "message": "<h2> \"Step-by-Step Visualizer\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.333,
+        "lastSeen": 23.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.333
+        ]
+      },
+      {
+        "selector": "#v5-c1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-05.html",
+        "bbox": {
+          "x": 101,
+          "y": 611,
+          "width": 201.28,
+          "height": 21
+        },
+        "time": 30,
+        "rect": {
+          "left": 101,
+          "top": 611,
+          "right": 302.28,
+          "bottom": 632,
+          "width": 201.28,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "C Code Playground",
+        "message": "<div> \"C Code Playground\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30,
+        "lastSeen": 36.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          30,
+          36.667
+        ]
+      },
+      {
+        "selector": "#v5-c1 > h3:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-05.html",
+        "bbox": {
+          "x": 101,
+          "y": 642,
+          "width": 431.77,
+          "height": 51
+        },
+        "time": 30,
+        "rect": {
+          "left": 101,
+          "top": 642,
+          "right": 532.77,
+          "bottom": 693,
+          "width": 431.77,
+          "height": 51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Real GCC Compilation",
+        "message": "<h3> \"Real GCC Compilation\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30,
+        "lastSeen": 36.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          30,
+          36.667
+        ]
+      },
+      {
+        "selector": "#v5-c2 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-05.html",
+        "bbox": {
+          "x": 101,
+          "y": 885,
+          "width": 224.97,
+          "height": 21
+        },
+        "time": 30,
+        "rect": {
+          "left": 101,
+          "top": 885,
+          "right": 325.97,
+          "bottom": 906,
+          "width": 224.97,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Complexity Analyzer",
+        "message": "<div> \"Complexity Analyzer\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30,
+        "lastSeen": 36.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          30,
+          36.667
+        ]
+      },
+      {
+        "selector": "#v5-c2 > h3:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-05.html",
+        "bbox": {
+          "x": 101,
+          "y": 916,
+          "width": 522.98,
+          "height": 51
+        },
+        "time": 30,
+        "rect": {
+          "left": 101,
+          "top": 916,
+          "right": 623.98,
+          "bottom": 967,
+          "width": 522.98,
+          "height": 51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Empirical Counts vs. Big-O",
+        "message": "<h3> \"Empirical Counts vs. Big-O\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30,
+        "lastSeen": 36.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          30,
+          36.667
+        ]
+      },
+      {
+        "selector": "#v6-c1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-06.html",
+        "bbox": {
+          "x": 101,
+          "y": 709.91,
+          "width": 177.61,
+          "height": 21
+        },
+        "time": 43.333,
+        "rect": {
+          "left": 101,
+          "top": 709.91,
+          "right": 278.61,
+          "bottom": 730.91,
+          "width": 177.61,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Practice Centre",
+        "message": "<div> \"Practice Centre\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 43.333,
+        "lastSeen": 43.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          43.333
+        ]
+      },
+      {
+        "selector": "#v6-c1 > h3:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-06.html",
+        "bbox": {
+          "x": 101,
+          "y": 740.91,
+          "width": 398.78,
+          "height": 49
+        },
+        "time": 43.333,
+        "rect": {
+          "left": 101,
+          "top": 740.91,
+          "right": 499.78,
+          "bottom": 789.91,
+          "width": 398.78,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Exam-Ready Practice",
+        "message": "<h3> \"Exam-Ready Practice\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 43.333,
+        "lastSeen": 43.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          43.333
+        ]
+      },
+      {
+        "selector": "#v6-c2 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-06.html",
+        "bbox": {
+          "x": 101,
+          "y": 1026.34,
+          "width": 142.09,
+          "height": 21
+        },
+        "time": 43.333,
+        "rect": {
+          "left": 101,
+          "top": 1026.34,
+          "right": 243.09,
+          "bottom": 1047.34,
+          "width": 142.09,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Algoswine AI",
+        "message": "<div> \"Algoswine AI\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 43.333,
+        "lastSeen": 43.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          43.333
+        ]
+      },
+      {
+        "selector": "#v6-c2 > h3:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-06.html",
+        "bbox": {
+          "x": 101,
+          "y": 1057.34,
+          "width": 480.7,
+          "height": 49
+        },
+        "time": 43.333,
+        "rect": {
+          "left": 101,
+          "top": 1057.34,
+          "right": 581.7,
+          "bottom": 1106.34,
+          "width": 480.7,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Offline-First Verified Tutor",
+        "message": "<h3> \"Offline-First Verified Tutor\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 43.333,
+        "lastSeen": 43.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          43.333
+        ]
+      },
+      {
+        "selector": "#v6-c2 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-06.html",
+        "bbox": {
+          "x": 101,
+          "y": 1129.34,
+          "width": 836.91,
+          "height": 74.59
+        },
+        "time": 43.333,
+        "rect": {
+          "left": 101,
+          "top": 1129.34,
+          "right": 937.91,
+          "bottom": 1203.93,
+          "width": 836.91,
+          "height": 74.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Bundled corpus explanations—plus optional Ollama",
+        "message": "<p> \"Bundled corpus explanations—plus optional Ollama\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 43.333,
+        "lastSeen": 43.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          43.333
+        ]
+      },
+      {
+        "selector": "#v7-cta",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-07.html",
+        "bbox": {
+          "x": 249.52,
+          "y": 1084.7,
+          "width": 580.95,
+          "height": 71.84
+        },
+        "time": 56.667,
+        "rect": {
+          "left": 249.52,
+          "top": 1084.7,
+          "right": 830.47,
+          "bottom": 1156.54,
+          "width": 580.95,
+          "height": 71.84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Explore on GitHub github.com/ukown812/hack-the-a",
+        "message": "<div> \"Explore on GitHub github.com/ukown812/hack-the-a\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 56.667,
+        "lastSeen": 59.967,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          56.667,
+          59.967
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.333,
+        "selector": "#v1-grid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -120,
+          "top": -120,
+          "right": 1200,
+          "bottom": 2040,
+          "width": 1320,
+          "height": 2160
+        },
+        "containerSelector": "#scene01 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 120,
+          "right": 120,
+          "top": 120,
+          "bottom": 120
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-01.html",
+        "bbox": {
+          "x": -120,
+          "y": -120,
+          "width": 1320,
+          "height": 2160
+        },
+        "firstSeen": 3.333,
+        "lastSeen": 3.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.333
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.333,
+        "selector": "#v1-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1.55,
+          "top": -0.13,
+          "right": 1081.55,
+          "bottom": 1922.75,
+          "width": 1083.1,
+          "height": 1922.88
+        },
+        "containerSelector": "#scene01 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 2.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-01.html",
+        "bbox": {
+          "x": -1.55,
+          "y": -0.13,
+          "width": 1083.1,
+          "height": 1922.88
+        },
+        "firstSeen": 3.333,
+        "lastSeen": 3.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.333
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 50,
+        "selector": "#v7-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -21.6,
+          "top": -38.4,
+          "right": 1101.6,
+          "bottom": 1958.4,
+          "width": 1123.2,
+          "height": 1996.8
+        },
+        "containerSelector": "#scene07 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 21.6,
+          "right": 21.6,
+          "top": 38.4,
+          "bottom": 38.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-07.html",
+        "bbox": {
+          "x": -21.6,
+          "y": -38.4,
+          "width": 1123.2,
+          "height": 1996.8
+        },
+        "firstSeen": 50,
+        "lastSeen": 50,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          50
+        ]
+      }
+    ],
+    "duration": 60,
+    "samples": [
+      3.333,
+      10,
+      16.667,
+      23.333,
+      30,
+      36.667,
+      43.333,
+      50,
+      56.667,
+      59.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 15,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.333,
+      16.667,
+      30,
+      43.333,
+      56.667
+    ],
+    "checked": 13,
+    "passed": 13
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.13 s (6.75–11.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 6.75,
+        "seconds": 5.125,
+        "floorSeconds": 3,
+        "until": 11.875
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.38 s (25.13–28.50 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 25.125,
+        "seconds": 3.375,
+        "floorSeconds": 3,
+        "until": 28.5
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements in 2 files stay under it for 0.5 s or more, all at about 16 px (e.g. \"Practice Centre\" in compositions/scene-06.html): set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Practice Centre",
+        "selector": "#v6-c1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-06.html",
+        "bbox": {
+          "x": 101,
+          "y": 727.08,
+          "width": 177.61,
+          "height": 21
+        },
+        "time": 39.25,
+        "times": [
+          29.25,
+          29.5,
+          39.25,
+          39.75
+        ],
+        "fontPx": 15.87,
+        "floorPx": 28,
+        "seconds": 10.625,
+        "elements": [
+          {
+            "selector": "#v6-c1 > div:nth-of-type(1)",
+            "text": "Practice Centre",
+            "fontPx": 15.87,
+            "time": 39.25,
+            "seconds": 10.625,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "#v6-c2 > div:nth-of-type(1)",
+            "text": "Algoswine AI",
+            "fontPx": 15.87,
+            "time": 39.75,
+            "seconds": 10.125,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "#v5-c1 > div:nth-of-type(1)",
+            "text": "C Code Playground",
+            "fontPx": 15.89,
+            "time": 29.25,
+            "seconds": 9.625,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "#v5-c2 > div:nth-of-type(1)",
+            "text": "Complexity Analyzer",
+            "fontPx": 15.89,
+            "time": 29.5,
+            "seconds": 9.375,
+            "sourceFile": "compositions/scene-05.html"
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 480
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

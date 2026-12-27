@@ -15,7 +15,7 @@ complexity analysis and an AI-assisted tutor.
 
 **Core philosophy:** *Learn → Understand → Visualize → Implement → Analyze → Practice.*
 
-The product is delivered as one installable VS Code extension (`daa-companion`,
+The product is delivered as one installable VS Code extension (`hack-the-algorithm`,
 v`0.6.4`) that contains:
 
 1. An interactive dashboard and algorithm library.

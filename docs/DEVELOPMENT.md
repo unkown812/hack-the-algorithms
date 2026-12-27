@@ -6,7 +6,7 @@
 2. Install dependencies: `npm install`
 3. Compile the extension: `npm run compile`
 4. Open in VS Code: Press `F5` to launch Extension Development Host
-5. Run the command: `DAA Companion: Open Dashboard` from the Command Palette
+5. Run the command: `Hack the Algorithm: Open Dashboard` from the Command Palette
 
 ## Available Scripts
 

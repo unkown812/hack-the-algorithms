@@ -1,0 +1,230 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      perspective: 1400px;
+      font-family: "Inter", sans-serif;
+    }
+    .s4-stage {
+      position: absolute;
+      inset: 0;
+      padding: 64px 90px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s4-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #2e2f2d;
+      padding-bottom: 22px;
+    }
+    .s4-title-group h2 {
+      font-size: 46px;
+      font-weight: 300;
+      color: #e9ebdf;
+      letter-spacing: -0.015em;
+    }
+    .s4-title-group p {
+      font-size: 18px;
+      color: #b6b8af;
+      margin-top: 6px;
+    }
+    .s4-controls {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .s4-chip {
+      padding: 9px 18px;
+      border-radius: 9999px;
+      border: 1px solid #3f3f3d;
+      background: #242424;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 14px;
+      color: #e9ebdf;
+    }
+    .s4-chip.active {
+      background: #e9ebdf;
+      color: #151515;
+      border-color: #e9ebdf;
+    }
+    .s4-main {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 36px;
+      flex: 1;
+      margin-top: 32px;
+      align-items: stretch;
+    }
+    .s4-panel {
+      background: #242424;
+      border: 1px solid #3f3f3d;
+      border-radius: 14px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s4-panel-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #b6b8af;
+    }
+    .s4-bars {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 22px;
+      height: 430px;
+      padding: 20px 10px 0;
+    }
+    .s4-bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: 64px;
+    }
+    .s4-bar {
+      width: 56px;
+      border-radius: 8px 8px 4px 4px;
+      background: #518dd2;
+      border: 1px solid rgba(233, 235, 223, 0.15);
+    }
+    .s4-bar-val {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      color: #e9ebdf;
+    }
+    .s4-side {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .s4-pseudo {
+      background: #0e0e0e;
+      border: 1px solid #2e2f2d;
+      border-radius: 10px;
+      padding: 20px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      line-height: 1.85;
+      color: #b6b8af;
+    }
+    .s4-line {
+      padding: 4px 12px;
+      border-radius: 6px;
+    }
+    .s4-vars {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .s4-var-box {
+      background: #0e0e0e;
+      border: 1px solid #2e2f2d;
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .s4-var-k {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      color: #b6b8af;
+    }
+    .s4-var-v {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: #e9ebdf;
+      margin-top: 4px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene04" data-width="1920" data-height="1080">
+    <div id="s4-stage" class="s4-stage">
+      <div class="s4-header">
+        <div class="s4-title-group">
+          <h2>Step-by-Step Visualizer — Bubble Sort</h2>
+          <p data-layout-ignore>Deterministic trace playback with pseudocode sync &amp; variable inspection</p>
+        </div>
+        <div class="s4-controls" data-layout-ignore>
+          <div class="s4-chip">Step 12 / 28</div>
+          <div class="s4-chip active">Playing &bull; 2.0&times;</div>
+          <div class="s4-chip">Custom Input</div>
+        </div>
+      </div>
+
+      <div class="s4-main">
+        <div id="s4-left" class="s4-panel">
+          <div class="s4-panel-label">Array State</div>
+          <div class="s4-bars">
+            <div class="s4-bar-col"><div id="b0" class="s4-bar" style="height: 280px"></div><span class="s4-bar-val">64</span></div>
+            <div class="s4-bar-col"><div id="b1" class="s4-bar" style="height: 160px"></div><span class="s4-bar-val">34</span></div>
+            <div class="s4-bar-col"><div id="b2" class="s4-bar" style="height: 120px"></div><span class="s4-bar-val">25</span></div>
+            <div class="s4-bar-col"><div id="b3" class="s4-bar" style="height: 68px"></div><span class="s4-bar-val">12</span></div>
+            <div class="s4-bar-col"><div id="b4" class="s4-bar" style="height: 105px"></div><span class="s4-bar-val">22</span></div>
+            <div class="s4-bar-col"><div id="b5" class="s4-bar" style="height: 55px"></div><span class="s4-bar-val">11</span></div>
+            <div class="s4-bar-col"><div id="b6" class="s4-bar" style="height: 360px"></div><span class="s4-bar-val">90</span></div>
+            <div class="s4-bar-col"><div id="b7" class="s4-bar" style="height: 210px"></div><span class="s4-bar-val">45</span></div>
+          </div>
+        </div>
+
+        <div id="s4-right" class="s4-side">
+          <div class="s4-panel" style="flex: 1" data-layout-ignore>
+            <div class="s4-panel-label" style="margin-bottom: 14px">Pseudocode Sync</div>
+            <div class="s4-pseudo">
+              <div id="pl1" class="s4-line">1  for i = 0 to n - 2:</div>
+              <div id="pl2" class="s4-line">2    for j = 0 to n - i - 2:</div>
+              <div id="pl3" class="s4-line">3      if arr[j] &gt; arr[j + 1]:</div>
+              <div id="pl4" class="s4-line">4        swap(arr[j], arr[j + 1])</div>
+              <div id="pl5" class="s4-line">5  return arr // sorted</div>
+            </div>
+          </div>
+
+          <div class="s4-panel">
+            <div class="s4-panel-label" style="margin-bottom: 14px">Live Variable Inspector</div>
+            <div class="s4-vars">
+              <div class="s4-var-box"><div class="s4-var-k">i (pass)</div><div class="s4-var-v">2</div></div>
+              <div class="s4-var-box"><div class="s4-var-k">j (index)</div><div class="s4-var-v">3</div></div>
+              <div class="s4-var-box"><div class="s4-var-k">comparisons</div><div class="s4-var-v">14</div></div>
+              <div class="s4-var-box"><div class="s4-var-k">swaps</div><div class="s4-var-v">9</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s4-stage", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0)
+      .to("#b0", { backgroundColor: "#e6c98f", duration: 0.25 }, 0.8)
+      .to("#b1", { backgroundColor: "#e6c98f", duration: 0.25 }, 0.8)
+      .to("#pl3", { backgroundColor: "rgba(81, 141, 210, 0.22)", color: "#e9ebdf", duration: 0.2 }, 0.8)
+      .to("#b0", { x: 86, duration: 0.55, ease: "power2.inOut" }, 1.5)
+      .to("#b1", { x: -86, duration: 0.55, ease: "power2.inOut" }, 1.5)
+      .to("#pl3", { backgroundColor: "transparent", color: "#b6b8af", duration: 0.2 }, 1.5)
+      .to("#pl4", { backgroundColor: "rgba(230, 201, 143, 0.22)", color: "#e9ebdf", duration: 0.2 }, 1.5)
+      .to(["#b0", "#b1"], { backgroundColor: "#518dd2", duration: 0.3 }, 2.3)
+      .to("#b2", { backgroundColor: "#e6c98f", duration: 0.25 }, 2.8)
+      .to("#b3", { backgroundColor: "#e6c98f", duration: 0.25 }, 2.8)
+      .to("#pl4", { backgroundColor: "transparent", color: "#b6b8af", duration: 0.2 }, 2.8)
+      .to("#pl3", { backgroundColor: "rgba(81, 141, 210, 0.22)", color: "#e9ebdf", duration: 0.2 }, 2.8)
+      .to("#b2", { x: 86, duration: 0.55, ease: "power2.inOut" }, 3.5)
+      .to("#b3", { x: -86, duration: 0.55, ease: "power2.inOut" }, 3.5)
+      .to(["#b2", "#b3"], { backgroundColor: "#518dd2", duration: 0.3 }, 4.2)
+      .to(["#b6", "#b7"], { backgroundColor: "#a8c3a0", duration: 0.4, stagger: 0.15 }, 5.0)
+      .to(["#b4", "#b5"], { backgroundColor: "#a8c3a0", duration: 0.4, stagger: 0.15 }, 5.8)
+      .to(["#b0", "#b1", "#b2", "#b3"], { backgroundColor: "#a8c3a0", duration: 0.45, stagger: 0.1 }, 6.6)
+      .to("#pl5", { backgroundColor: "rgba(168, 195, 160, 0.2)", color: "#a8c3a0", duration: 0.3 }, 7.0)
+      .to("#s4-stage", { opacity: 0, x: -60, duration: 0.45, ease: "power2.in" }, 9.5);
+
+    window.__timelines["scene04"] = tl;
+  </script>
+</template>

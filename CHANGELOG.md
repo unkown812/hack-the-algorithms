@@ -23,7 +23,7 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ### Added
 
-- **Phase 8 — onboarding experience** — first-run onboarding page with the seven module steps of the learning loop, deep-linkable through a new `DAA Companion: Onboarding` command and a dashboard quick action
+- **Phase 8 — onboarding experience** — first-run onboarding page with the seven module steps of the learning loop, deep-linkable through a new `Hack the Algorithm: Onboarding` command and a dashboard quick action
 
 ## [0.6.2] - 2026-11-22
 
@@ -31,7 +31,7 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 - **Phase 8 — release readiness (P0)**
   - Webview deep links (Activity Bar practice/AI/library entries and the editor AI commands) are now queued until the webview signals readiness (`DAA_WEBVIEW_READY`) instead of racing the panel startup
-  - The `DAA Companion: Algorithm Library` command now opens the library view instead of the dashboard
+  - The `Hack the Algorithm: Algorithm Library` command now opens the library view instead of the dashboard
   - The dashboard theme now follows the VS Code light/dark theme through the `--vscode-*` tokens, with a webview style reset and `color-scheme`
   - The AI/code-explainer editor actions post their `AI_EDITOR_REQUEST` only after the assistant view is ready
   - The webview content security policy now uses a per-load random nonce and allows the local resource roots

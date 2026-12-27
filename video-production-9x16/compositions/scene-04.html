@@ -1,0 +1,93 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+    }
+    .v4-stage {
+      position: absolute;
+      inset: 0;
+      padding: 130px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .v4-h {
+      font-size: 52px;
+      font-weight: 300;
+      color: #e9ebdf;
+      line-height: 1.15;
+    }
+    .v4-panel {
+      background: #242424;
+      border: 1px solid #3f3f3d;
+      border-radius: 16px;
+      padding: 36px;
+    }
+    .v4-bars {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 20px;
+      height: 460px;
+    }
+    .v4-bar {
+      width: 68px;
+      border-radius: 8px 8px 4px 4px;
+      background: #518dd2;
+    }
+    .v4-pseudo {
+      background: #0e0e0e;
+      border: 1px solid #2e2f2d;
+      border-radius: 12px;
+      padding: 26px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      line-height: 1.9;
+      color: #b6b8af;
+    }
+    .v4-line {
+      padding: 4px 12px;
+      border-radius: 6px;
+    }
+  </style>
+  <div id="root" data-composition-id="scene04" data-width="1080" data-height="1920">
+    <div id="v4-stage" class="v4-stage">
+      <div>
+        <h2 class="v4-h">Step-by-Step<br />Visualizer</h2>
+      </div>
+      <div class="v4-panel">
+        <div class="v4-bars">
+          <div id="vb0" class="v4-bar" style="height: 310px"></div>
+          <div id="vb1" class="v4-bar" style="height: 170px"></div>
+          <div id="vb2" class="v4-bar" style="height: 130px"></div>
+          <div id="vb3" class="v4-bar" style="height: 75px"></div>
+          <div id="vb4" class="v4-bar" style="height: 230px"></div>
+          <div id="vb5" class="v4-bar" style="height: 380px"></div>
+        </div>
+      </div>
+      <div class="v4-pseudo" data-layout-ignore>
+        <div id="vpl1" class="v4-line">for i = 0 to n - 2:</div>
+        <div id="vpl2" class="v4-line">  if arr[j] &gt; arr[j + 1]:</div>
+        <div id="vpl3" class="v4-line">    swap(arr[j], arr[j + 1])</div>
+        <div id="vpl4" class="v4-line">return arr // sorted</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v4-stage", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0)
+      .to(["#vb0", "#vb1"], { backgroundColor: "#e6c98f", duration: 0.25 }, 0.8)
+      .to("#vpl2", { backgroundColor: "rgba(81, 141, 210, 0.22)", color: "#e9ebdf", duration: 0.2 }, 0.8)
+      .to("#vb0", { x: 88, duration: 0.55, ease: "power2.inOut" }, 1.6)
+      .to("#vb1", { x: -88, duration: 0.55, ease: "power2.inOut" }, 1.6)
+      .to("#vpl3", { backgroundColor: "rgba(230, 201, 143, 0.22)", color: "#e9ebdf", duration: 0.2 }, 1.6)
+      .to(["#vb0", "#vb1", "#vb2", "#vb3", "#vb4", "#vb5"], { backgroundColor: "#a8c3a0", duration: 0.45, stagger: 0.12 }, 4.5)
+      .to("#vpl4", { backgroundColor: "rgba(168, 195, 160, 0.2)", color: "#a8c3a0", duration: 0.3 }, 5.6)
+      .to("#v4-stage", { opacity: 0, y: -40, duration: 0.45, ease: "power2.in" }, 9.5);
+    window.__timelines["scene04"] = tl;
+  </script>
+</template>

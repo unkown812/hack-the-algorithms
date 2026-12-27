@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+    }
+    .v7-stage {
+      position: absolute;
+      inset: 0;
+      padding: 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .v7-icon {
+      width: 140px;
+      height: 140px;
+      object-fit: contain;
+      margin-bottom: 32px;
+      filter: drop-shadow(0 0 24px rgba(81, 141, 210, 0.35));
+    }
+    .v7-title {
+      font-size: 74px;
+      font-weight: 300;
+      letter-spacing: -0.025em;
+      color: #e9ebdf;
+      line-height: 1.08;
+      margin-bottom: 20px;
+    }
+    .v7-cta {
+      padding: 24px 36px;
+      border-radius: 24px;
+      background: #e9ebdf;
+      color: #151515;
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.35;
+      margin-top: 24px;
+    }
+    .v7-meta {
+      margin-top: 32px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      color: #666a68;
+    }
+  </style>
+  <div id="root" data-composition-id="scene07" data-width="1080" data-height="1920">
+    <div id="v7-stage" class="v7-stage">
+      <img id="v7-icon" class="v7-icon" src="assets/images/icon.png" alt="Hack The Algorithms Logo" />
+      <h2 id="v7-title" class="v7-title">Hack The<br />Algorithms</h2>
+      <div id="v7-cta" class="v7-cta">Explore on GitHub<br />github.com/ukown812/hack-the-algorithms</div>
+      <div id="v7-meta" class="v7-meta" data-layout-ignore>MIT LICENSE &bull; VS CODE ^1.85.0</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#v7-stage", { scale: 1.04 }, { scale: 1.0, duration: 9.0, ease: "power2.out" }, 0)
+      .fromTo("#v7-icon", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.15)
+      .fromTo("#v7-title", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.65, ease: "power4.out" }, 0.35)
+      .fromTo("#v7-cta", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0.85)
+      .fromTo("#v7-meta", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.2);
+    window.__timelines["scene07"] = tl;
+  </script>
+</template>

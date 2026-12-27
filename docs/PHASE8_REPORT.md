@@ -25,7 +25,7 @@ remaining release-gate items.
 - Webview deep links now wait for the `DAA_WEBVIEW_READY` handshake and are queued
   (`OPEN_VIEW`, `AI_EDITOR_REQUEST`) until the panel is live; the editor AI commands
   post their request only after the assistant view resolved.
-- `DAA Companion: Algorithm Library` now opens the library view; the webview accepts
+- `Hack the Algorithm: Algorithm Library` now opens the library view; the webview accepts
   `library` as a navigable view.
 - Theme follows VS Code light/dark via `--vscode-*` tokens with fallbacks, webview
   style reset and `color-scheme`.

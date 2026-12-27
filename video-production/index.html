@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="icon" type="image/png" href="assets/images/icon.png" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #151515;
+        --surface: #242424;
+        --surface-inset: #0e0e0e;
+        --ink: #e9ebdf;
+        --ink-muted: #cbccc4;
+        --ink-faint: #b6b8af;
+        --hairline: #2e2f2d;
+        --hairline-strong: #3f3f3d;
+        --blue: #518dd2;
+        --sage: #a8c3a0;
+        --amber: #e6c98f;
+        --font-display: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+        color: var(--ink);
+        font-family: var(--font-display);
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="60"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="scene01"
+        class="clip"
+        data-composition-id="scene01"
+        data-composition-src="compositions/scene-01.html"
+        data-start="0"
+        data-duration="5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene02"
+        class="clip"
+        data-composition-id="scene02"
+        data-composition-src="compositions/scene-02.html"
+        data-start="5"
+        data-duration="7.5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene03"
+        class="clip"
+        data-composition-id="scene03"
+        data-composition-src="compositions/scene-03.html"
+        data-start="12.5"
+        data-duration="6.5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene04"
+        class="clip"
+        data-composition-id="scene04"
+        data-composition-src="compositions/scene-04.html"
+        data-start="19"
+        data-duration="10"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene05"
+        class="clip"
+        data-composition-id="scene05"
+        data-composition-src="compositions/scene-05.html"
+        data-start="29"
+        data-duration="10"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene06"
+        class="clip"
+        data-composition-id="scene06"
+        data-composition-src="compositions/scene-06.html"
+        data-start="39"
+        data-duration="11"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene07"
+        class="clip"
+        data-composition-id="scene07"
+        data-composition-src="compositions/scene-07.html"
+        data-start="50"
+        data-duration="10"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <!-- Audio: Background Music -->
+      <audio id="bgm" class="clip" src="assets/audio/bgm-60s.wav" data-start="0" data-duration="60" data-track-index="2" volume="0.45"></audio>
+
+      <!-- Audio: Young Female Voiceover -->
+      <audio id="vo01" class="clip" src="assets/audio/vo-01.mp3" data-start="0.8" data-duration="3.2" data-track-index="3" volume="1.0"></audio>
+      <audio id="vo02" class="clip" src="assets/audio/vo-02.mp3" data-start="5.3" data-duration="7.0" data-track-index="3" volume="1.0"></audio>
+      <audio id="vo03" class="clip" src="assets/audio/vo-03.mp3" data-start="12.9" data-duration="6.0" data-track-index="3" volume="1.0"></audio>
+      <audio id="vo04" class="clip" src="assets/audio/vo-04.mp3" data-start="19.4" data-duration="8.4" data-track-index="3" volume="1.0"></audio>
+      <audio id="vo05" class="clip" src="assets/audio/vo-05.mp3" data-start="29.4" data-duration="7.8" data-track-index="3" volume="1.0"></audio>
+      <audio id="vo06" class="clip" src="assets/audio/vo-06.mp3" data-start="39.4" data-duration="8.8" data-track-index="3" volume="1.0"></audio>
+      <audio id="vo07" class="clip" src="assets/audio/vo-07.mp3" data-start="50.6" data-duration="6.2" data-track-index="3" volume="1.0"></audio>
+
+      <!-- Audio: UI & Transition SFX -->
+      <audio id="sfx01" class="clip" src="assets/audio/sfx-chime.wav" data-start="0.5" data-duration="0.8" data-track-index="4" volume="0.4"></audio>
+      <audio id="sfx02" class="clip" src="assets/audio/sfx-whoosh.wav" data-start="12.2" data-duration="0.45" data-track-index="4" volume="0.45"></audio>
+      <audio id="sfx03" class="clip" src="assets/audio/sfx-click.wav" data-start="17.8" data-duration="0.08" data-track-index="4" volume="0.6"></audio>
+      <audio id="sfx04" class="clip" src="assets/audio/sfx-ticks.wav" data-start="19.5" data-duration="9.0" data-track-index="4" volume="0.4"></audio>
+      <audio id="sfx05" class="clip" src="assets/audio/sfx-chime.wav" data-start="33.4" data-duration="0.8" data-track-index="4" volume="0.35"></audio>
+      <audio id="sfx06" class="clip" src="assets/audio/sfx-whoosh.wav" data-start="49.7" data-duration="0.45" data-track-index="4" volume="0.4"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

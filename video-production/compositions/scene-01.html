@@ -1,0 +1,110 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      perspective: 1400px;
+      font-family: "Inter", sans-serif;
+    }
+    .s1-grid {
+      position: absolute;
+      inset: -120px;
+      background-image:
+        linear-gradient(to right, rgba(46, 47, 45, 0.45) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(46, 47, 45, 0.45) 1px, transparent 1px);
+      background-size: 96px 96px;
+    }
+    .s1-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d;
+    }
+    .s1-logo-wrap {
+      position: relative;
+      width: 170px;
+      height: 170px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+    .s1-svg {
+      position: absolute;
+      inset: 0;
+      width: 170px;
+      height: 170px;
+    }
+    .s1-edge {
+      stroke: #518dd2;
+      stroke-width: 8;
+      stroke-linecap: round;
+      fill: none;
+      stroke-dasharray: 100 120;
+      stroke-dashoffset: 110;
+    }
+    .s1-icon-img {
+      width: 136px;
+      height: 136px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 28px rgba(81, 141, 210, 0.35));
+    }
+    .s1-title {
+      font-size: 84px;
+      font-weight: 300;
+      letter-spacing: -0.025em;
+      color: #e9ebdf;
+      line-height: 1.05;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+    .s1-badge {
+      padding: 10px 24px;
+      border: 1px solid #3f3f3d;
+      background: #242424;
+      border-radius: 9999px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #b6b8af;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene01" data-width="1920" data-height="1080">
+    <div id="s1-grid" class="s1-grid"></div>
+    <div id="s1-stage" class="s1-stage">
+      <div id="s1-logo-wrap" class="s1-logo-wrap">
+        <svg class="s1-svg" viewBox="0 0 170 170">
+          <line id="s1-e1" class="s1-edge" pathLength="100" x1="42" y1="45" x2="128" y2="45" />
+          <line id="s1-e2" class="s1-edge" pathLength="100" x1="128" y1="45" x2="85" y2="126" />
+          <line id="s1-e3" class="s1-edge" pathLength="100" x1="85" y1="126" x2="42" y2="45" />
+        </svg>
+        <img id="s1-icon" class="s1-icon-img" src="assets/images/icon.png" alt="Hack The Algorithms Logo" />
+      </div>
+      <h1 id="s1-title" class="s1-title">Hack The Algorithms</h1>
+      <div id="s1-badge" class="s1-badge" data-layout-ignore>Visual Studio Code Extension</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s1-stage", { scale: 1.09, rotationX: 8 }, { scale: 1.0, rotationX: 0, duration: 4.5, ease: "power2.out" }, 0)
+      .fromTo("#s1-grid", { opacity: 0, scale: 1.05 }, { opacity: 0.75, scale: 1.0, duration: 1.2, ease: "power2.out" }, 0)
+      .to("#s1-e1", { strokeDashoffset: 0, duration: 0.45, ease: "power3.out", autoRound: false }, 0.2)
+      .to("#s1-e2", { strokeDashoffset: 0, duration: 0.45, ease: "power3.out", autoRound: false }, 0.38)
+      .to("#s1-e3", { strokeDashoffset: 0, duration: 0.45, ease: "power3.out", autoRound: false }, 0.56)
+      .fromTo("#s1-icon", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0.85)
+      .to(".s1-edge", { opacity: 0, duration: 0.4 }, 1.0)
+      .fromTo("#s1-title", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.65, ease: "power4.out" }, 1.1)
+      .fromTo("#s1-badge", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.45)
+      .to("#s1-stage", { opacity: 0, scale: 0.96, duration: 0.35, ease: "power2.in" }, 4.65);
+
+    window.__timelines["scene01"] = tl;
+  </script>
+</template>
