@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" role="img" aria-label="Hack The Algorithms Interactive Visualizer Demo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="barDefault" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#1f6feb"/>
+    </linearGradient>
+    <linearGradient id="barActive" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f78166"/>
+      <stop offset="100%" stop-color="#da3633"/>
+    </linearGradient>
+    <linearGradient id="barSorted" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#238636"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="860" height="320" rx="12" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Top Window Bar -->
+  <rect width="860" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="860" height="12" fill="#161b22"/>
+  <line x1="0" y1="38" x2="860" y2="38" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>
+  <text x="430" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">DAA Companion — Algorithm Visualizer (QuickSort · O(n log n))</text>
+
+  <!-- Grid lines -->
+  <g stroke="#21262d" stroke-width="1" stroke-dasharray="4,4">
+    <line x1="40" y1="90" x2="600" y2="90"/>
+    <line x1="40" y1="140" x2="600" y2="140"/>
+    <line x1="40" y1="190" x2="600" y2="190"/>
+    <line x1="40" y1="240" x2="600" y2="240"/>
+  </g>
+
+  <!-- Animated Array Bars -->
+  <g transform="translate(55, 250)">
+    <!-- Bar 1 -->
+    <rect x="0" y="-110" width="42" height="110" rx="5" fill="url(#barDefault)">
+      <animate attributeName="height" values="110;110;55;55;110" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-110;-110;-55;-55;-110" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bar 2 (Pivot / Active) -->
+    <rect x="58" y="-165" width="42" height="165" rx="5" fill="url(#barActive)">
+      <animate attributeName="height" values="165;90;90;165;165" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-165;-90;-90;-165;-165" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bar 3 -->
+    <rect x="116" y="-70" width="42" height="70" rx="5" fill="url(#barDefault)">
+      <animate attributeName="height" values="70;140;140;70;70" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-70;-140;-140;-70;-70" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bar 4 -->
+    <rect x="174" y="-135" width="42" height="135" rx="5" fill="url(#barDefault)">
+      <animate attributeName="height" values="135;135;180;135;135" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-135;-135;-180;-135;-135" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bar 5 (Sorted) -->
+    <rect x="232" y="-50" width="42" height="50" rx="5" fill="url(#barSorted)">
+      <animate attributeName="height" values="50;75;75;50;50" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-50;-75;-75;-50;-50" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bar 6 -->
+    <rect x="290" y="-185" width="42" height="185" rx="5" fill="url(#barDefault)">
+      <animate attributeName="height" values="185;120;120;185;185" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-185;-120;-120;-185;-185" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bar 7 (Active) -->
+    <rect x="348" y="-95" width="42" height="95" rx="5" fill="url(#barActive)">
+      <animate attributeName="height" values="95;160;160;95;95" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-95;-160;-160;-95;-95" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bar 8 (Sorted) -->
+    <rect x="406" y="-150" width="42" height="150" rx="5" fill="url(#barSorted)"/>
+    <!-- Bar 9 -->
+    <rect x="464" y="-120" width="42" height="120" rx="5" fill="url(#barDefault)">
+      <animate attributeName="height" values="120;85;85;120;120" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="-120;-85;-85;-120;-120" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Right Telemetry Panel -->
+  <rect x="625" y="58" width="210" height="236" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="642" y="84" fill="#c9d1d9" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Execution Telemetry</text>
+  <line x1="642" y1="95" x2="818" y2="95" stroke="#21262d" stroke-width="1"/>
+
+  <text x="642" y="120" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Time Complexity</text>
+  <text x="642" y="138" fill="#58a6ff" font-family="ui-monospace, monospace" font-size="14" font-weight="700">O(n log n)</text>
+
+  <text x="642" y="170" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Space Complexity</text>
+  <text x="642" y="188" fill="#3fb950" font-family="ui-monospace, monospace" font-size="14" font-weight="700">O(log n)</text>
+
+  <text x="642" y="220" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Status</text>
+  <circle cx="648" cy="238" r="4" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="660" y="242" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12">Partitioning...</text>
+
+  <!-- Step Progress Bar -->
+  <rect x="642" y="264" width="176" height="6" rx="3" fill="#21262d"/>
+  <rect x="642" y="264" width="40" height="6" rx="3" fill="#58a6ff">
+    <animate attributeName="width" values="20;176;20" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Bottom Legend -->
+  <g transform="translate(55, 282)" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#8b949e">
+    <rect x="0" y="-8" width="10" height="10" rx="2" fill="#58a6ff"/>
+    <text x="16" y="1">Unsorted</text>
+    <rect x="90" y="-8" width="10" height="10" rx="2" fill="#f78166"/>
+    <text x="106" y="1">Comparing / Pivot</text>
+    <rect x="230" y="-8" width="10" height="10" rx="2" fill="#3fb950"/>
+    <text x="246" y="1">Sorted</text>
+  </g>
+</svg>
