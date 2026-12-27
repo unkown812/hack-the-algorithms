@@ -2,7 +2,7 @@
   "name": "hack-the-algorithms",
   "displayName": "Hack The Algorithms",
   "description": "An interactive algorithm learning and visualization companion for Visual Studio Code.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "ukown812",
   "publisher": "ukown812",
   "repository": {

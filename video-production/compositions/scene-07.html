@@ -1,0 +1,81 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+    }
+    .s7-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .s7-icon {
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+      margin-bottom: 28px;
+      filter: drop-shadow(0 0 24px rgba(81, 141, 210, 0.35));
+    }
+    .s7-title {
+      font-size: 76px;
+      font-weight: 300;
+      letter-spacing: -0.025em;
+      color: #e9ebdf;
+      margin-bottom: 14px;
+    }
+    .s7-sub {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 18px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #b6b8af;
+      margin-bottom: 42px;
+    }
+    .s7-cta {
+      padding: 20px 42px;
+      border-radius: 9999px;
+      background: #e9ebdf;
+      color: #151515;
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    .s7-meta {
+      margin-top: 30px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 15px;
+      color: #666a68;
+      letter-spacing: 0.08em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene07" data-width="1920" data-height="1080">
+    <div id="s7-stage" class="s7-stage">
+      <img id="s7-icon" class="s7-icon" src="assets/images/icon.png" alt="Hack The Algorithms Logo" />
+      <h2 id="s7-title" class="s7-title">Hack The Algorithms</h2>
+      <div id="s7-sub" class="s7-sub" data-layout-ignore>Learn &bull; Visualize &bull; Analyze &bull; Practice</div>
+      <div id="s7-cta" class="s7-cta">Explore on GitHub &rarr; github.com/ukown812/hack-the-algorithms</div>
+      <div id="s7-meta" class="s7-meta" data-layout-ignore>MIT LICENSE &bull; VS CODE ^1.85.0 &bull; FREE &amp; OPEN SOURCE</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s7-stage", { scale: 1.04 }, { scale: 1.0, duration: 9.0, ease: "power2.out" }, 0)
+      .fromTo("#s7-icon", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.15)
+      .fromTo("#s7-title", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.65, ease: "power4.out" }, 0.35)
+      .fromTo("#s7-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.65)
+      .fromTo("#s7-cta", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, 1.0)
+      .fromTo("#s7-meta", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.4);
+
+    window.__timelines["scene07"] = tl;
+  </script>
+</template>

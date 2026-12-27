@@ -1,0 +1,1283 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 7,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#s1-stage\" for scale between 4.65s and 4.80s.",
+        "selector": "#s1-stage",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: cascadia code. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: cascadia code. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: cascadia code. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: cascadia code. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: cascadia code. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: cascadia code. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: cascadia code. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Jay\\Downloads\\hack-the-algorithms-edit\\video-production\\compositions\\scene-07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      }
+    ],
+    "filesScanned": 8
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo01\" is 2.76s but its slot (data-duration) is 3.20s — the slot is shortened to the media length when rendered. Set data-duration to ~2.76s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "60",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo02\" is 6.60s but its slot (data-duration) is 7.00s — the slot is shortened to the media length when rendered. Set data-duration to ~6.60s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "60",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo03\" is 5.62s but its slot (data-duration) is 6.00s — the slot is shortened to the media length when rendered. Set data-duration to ~5.62s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "60",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo04\" is 7.90s but its slot (data-duration) is 8.40s — the slot is shortened to the media length when rendered. Set data-duration to ~7.90s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "60",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo05\" is 7.15s but its slot (data-duration) is 7.80s — the slot is shortened to the media length when rendered. Set data-duration to ~7.15s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "60",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo06\" is 8.28s but its slot (data-duration) is 8.80s — the slot is shortened to the media length when rendered. Set data-duration to ~8.28s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "60",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo07\" is 5.62s but its slot (data-duration) is 6.20s — the slot is shortened to the media length when rendered. Set data-duration to ~5.62s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "60",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 3,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.333,
+        "selector": "#s1-grid",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -120,
+          "top": -120,
+          "right": 2040,
+          "bottom": 1200,
+          "width": 2160,
+          "height": 1320
+        },
+        "containerSelector": "#scene01 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 120,
+          "right": 120,
+          "top": 120,
+          "bottom": 120
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-01.html",
+        "bbox": {
+          "x": -120,
+          "y": -120,
+          "width": 2160,
+          "height": 1320
+        },
+        "firstSeen": 3.333,
+        "lastSeen": 3.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.333
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.333,
+        "selector": "#s1-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -4.18,
+          "top": -0.56,
+          "right": 1924.18,
+          "bottom": 1082.35,
+          "width": 1928.36,
+          "height": 1082.91
+        },
+        "containerSelector": "#scene01 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 4.18,
+          "right": 4.18,
+          "bottom": 2.35
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-01.html",
+        "bbox": {
+          "x": -4.18,
+          "y": -0.56,
+          "width": 1928.36,
+          "height": 1082.91
+        },
+        "firstSeen": 3.333,
+        "lastSeen": 3.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.333
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 50,
+        "selector": "#s7-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -38.4,
+          "top": -21.6,
+          "right": 1958.4,
+          "bottom": 1101.6,
+          "width": 1996.8,
+          "height": 1123.2
+        },
+        "containerSelector": "#scene07 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 38.4,
+          "right": 38.4,
+          "top": 21.6,
+          "bottom": 21.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-07.html",
+        "bbox": {
+          "x": -38.4,
+          "y": -21.6,
+          "width": 1996.8,
+          "height": 1123.2
+        },
+        "firstSeen": 50,
+        "lastSeen": 50,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          50
+        ]
+      }
+    ],
+    "duration": 60,
+    "samples": [
+      3.333,
+      10,
+      16.667,
+      23.333,
+      30,
+      36.667,
+      43.333,
+      50,
+      56.667,
+      59.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.25:1; WCAG AA requires 4.5:1.",
+        "text": "MIT LICENSE • VS CODE ^1.85.0 • FREE & OPEN SOURCE",
+        "fg": "rgb(102,106,104)",
+        "bg": "rgb(21,24,27)",
+        "ratio": 3.25,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(125,129,127)",
+        "large": false,
+        "selector": "#s7-meta",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-07.html",
+        "bbox": {
+          "x": 710.0908203125,
+          "y": 737.1378784179688,
+          "width": 499.802734375,
+          "height": 18.01263427734375
+        },
+        "time": 56.667,
+        "times": [
+          56.667
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      3.333,
+      16.667,
+      30,
+      43.333,
+      56.667
+    ],
+    "checked": 35,
+    "passed": 34
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements in 2 files stay under it for 0.5 s or more, all at about 12 px (e.g. \"Static Theory\" in compositions/scene-02.html): set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Static Theory",
+        "selector": "#s2-c1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-02.html",
+        "bbox": {
+          "x": 397.18,
+          "y": 390.79,
+          "width": 109.25,
+          "height": 16.67
+        },
+        "time": 5.375,
+        "times": [
+          5.375,
+          5.5,
+          5.75,
+          12.75
+        ],
+        "fontPx": 12.27,
+        "floorPx": 28,
+        "seconds": 7,
+        "elements": [
+          {
+            "selector": "#s2-c1 > div:nth-of-type(1)",
+            "text": "Static Theory",
+            "fontPx": 12.27,
+            "time": 5.375,
+            "seconds": 7,
+            "sourceFile": "compositions/scene-02.html"
+          },
+          {
+            "selector": "#s2-c3 > div:nth-of-type(1)",
+            "text": "Disconnected Tools",
+            "fontPx": 12.27,
+            "time": 5.75,
+            "seconds": 6.625,
+            "sourceFile": "compositions/scene-02.html"
+          },
+          {
+            "selector": "div.s2-card-tag.err",
+            "text": "Cryptic GCC Output",
+            "fontPx": 12.33,
+            "time": 5.5,
+            "seconds": 6.875,
+            "sourceFile": "compositions/scene-02.html"
+          },
+          {
+            "selector": "span.s3-titlebar-text",
+            "text": "Visual Studio Code — Hack The Algorithms",
+            "fontPx": 12.46,
+            "time": 12.75,
+            "seconds": 6.125,
+            "sourceFile": "compositions/scene-03.html"
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"What if your editor showed every step—live?\" renders at 24 px for 3.88 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "What if your editor showed every step—live?",
+        "selector": "#s2-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-02.html",
+        "bbox": {
+          "x": 725.95,
+          "y": 717.05,
+          "width": 468.08,
+          "height": 29
+        },
+        "time": 8.5,
+        "times": [
+          8.5
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 3.875,
+        "elements": [
+          {
+            "selector": "#s2-sub",
+            "text": "What if your editor showed every step—live?",
+            "fontPx": 24,
+            "time": 8.5,
+            "seconds": 3.875,
+            "sourceFile": "compositions/scene-02.html"
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 16 text elements in 3 files stay under it for 0.5 s or more, all at about 13 px (e.g. \"Array State\" in compositions/scene-04.html): set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Array State",
+        "selector": "#s4-left > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-04.html",
+        "bbox": {
+          "x": 139.15,
+          "y": 241.87,
+          "width": 101.81,
+          "height": 14.71
+        },
+        "time": 19.125,
+        "times": [
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          29.25,
+          29.375,
+          29.375,
+          29.375,
+          39.25,
+          39.25,
+          39.25,
+          39.25,
+          39.625
+        ],
+        "fontPx": 12.75,
+        "floorPx": 28,
+        "seconds": 9.75,
+        "elements": [
+          {
+            "selector": "#s4-left > div:nth-of-type(1)",
+            "text": "Array State",
+            "fontPx": 12.75,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#s4-right > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Pseudocode Sync",
+            "fontPx": 12.75,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#s4-right > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Live Variable Inspector",
+            "fontPx": 12.75,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-vars > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "i (pass)",
+            "fontPx": 12.75,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-vars > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "j (index)",
+            "fontPx": 12.75,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-vars > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "comparisons",
+            "fontPx": 12.75,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-vars > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "swaps",
+            "fontPx": 12.75,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#s6-c1 > div:nth-of-type(1)",
+            "text": "Practice Centre",
+            "fontPx": 12.89,
+            "time": 39.25,
+            "seconds": 10.625,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "div.s6-stats > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "QUESTIONS",
+            "fontPx": 12.89,
+            "time": 39.25,
+            "seconds": 10.625,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "div.s6-stats > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "CHALLENGES",
+            "fontPx": 12.89,
+            "time": 39.25,
+            "seconds": 10.625,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "div.s6-stats > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "VIVA PROMPTS",
+            "fontPx": 12.89,
+            "time": 39.25,
+            "seconds": 10.625,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "#s6-c2 > div:nth-of-type(1)",
+            "text": "Algoswine AI Assistant",
+            "fontPx": 12.89,
+            "time": 39.625,
+            "seconds": 10.25,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "#s5-left > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "C Code Playground",
+            "fontPx": 12.9,
+            "time": 29.25,
+            "seconds": 9.625,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "#s5-right > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Complexity Analyzer",
+            "fontPx": 12.9,
+            "time": 29.375,
+            "seconds": 9.5,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "div.s5-metrics > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "INSTRUMENTED COMPARISONS",
+            "fontPx": 12.9,
+            "time": 29.375,
+            "seconds": 9.5,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "div.s5-metrics > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "AUXILIARY SPACE",
+            "fontPx": 12.9,
+            "time": 29.375,
+            "seconds": 9.5,
+            "sourceFile": "compositions/scene-05.html"
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 15 text elements in 5 files stay under it for 0.5 s or more, all at about 14 px (e.g. \"Step 12 / 28\" in compositions/scene-04.html): set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Step 12 / 28",
+        "selector": "div.s4-controls > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-04.html",
+        "bbox": {
+          "x": 1390.8,
+          "y": 106.53,
+          "width": 96.54,
+          "height": 15.69
+        },
+        "time": 19.125,
+        "times": [
+          5.375,
+          5.5,
+          5.75,
+          12.875,
+          19.125,
+          19.125,
+          19.125,
+          29.375,
+          29.375,
+          29.375,
+          30.75,
+          39.625,
+          39.625,
+          39.625,
+          39.625
+        ],
+        "fontPx": 13.73,
+        "floorPx": 28,
+        "seconds": 9.75,
+        "elements": [
+          {
+            "selector": "div.s4-controls > div:nth-of-type(1)",
+            "text": "Step 12 / 28",
+            "fontPx": 13.73,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-chip.active",
+            "text": "Playing • 2.0×",
+            "fontPx": 13.73,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-controls > div:nth-of-type(3)",
+            "text": "Custom Input",
+            "fontPx": 13.73,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s6-chip.blue",
+            "text": "Offline Corpus",
+            "fontPx": 13.88,
+            "time": 39.625,
+            "seconds": 10.25,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "div.s6-chips > div:nth-of-type(2)",
+            "text": "Explain Selection",
+            "fontPx": 13.88,
+            "time": 39.625,
+            "seconds": 10.25,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "div.s6-chips > div:nth-of-type(3)",
+            "text": "Find Bugs",
+            "fontPx": 13.88,
+            "time": 39.625,
+            "seconds": 10.25,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "div.s6-chips > div:nth-of-type(4)",
+            "text": "Complexity Check",
+            "fontPx": 13.88,
+            "time": 39.625,
+            "seconds": 10.25,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "div.s5-legend > span:nth-of-type(1)",
+            "text": "● O(n²)",
+            "fontPx": 13.89,
+            "time": 29.375,
+            "seconds": 9.5,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "div.s5-legend > span:nth-of-type(2)",
+            "text": "● O(n log n)",
+            "fontPx": 13.89,
+            "time": 29.375,
+            "seconds": 9.5,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "div.s5-legend > span:nth-of-type(3)",
+            "text": "● O(n)",
+            "fontPx": 13.89,
+            "time": 29.375,
+            "seconds": 9.5,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "#s5-diag > span:nth-of-type(1)",
+            "text": "GCC • NO-SHELL SANDBOX",
+            "fontPx": 13.89,
+            "time": 30.75,
+            "seconds": 8.125,
+            "sourceFile": "compositions/scene-05.html"
+          },
+          {
+            "selector": "#s3-pill",
+            "text": "Learn • Visualize • Analyze • Practice",
+            "fontPx": 14,
+            "time": 12.875,
+            "seconds": 5.75,
+            "sourceFile": "compositions/scene-03.html"
+          },
+          {
+            "selector": "#s2-c1 > div:nth-of-type(3)",
+            "text": "Memorized for exams. Never seen in motion.",
+            "fontPx": 14.15,
+            "time": 5.375,
+            "seconds": 7,
+            "sourceFile": "compositions/scene-02.html"
+          },
+          {
+            "selector": "#s2-c3 > div:nth-of-type(3)",
+            "text": "Textbooks, online IDEs, scattered quiz PDFs.",
+            "fontPx": 14.15,
+            "time": 5.75,
+            "seconds": 6.625,
+            "sourceFile": "compositions/scene-02.html"
+          },
+          {
+            "selector": "#s2-c2 > div:nth-of-type(3)",
+            "text": "main.c:14:9: note: in expansion of macro...",
+            "fontPx": 14.22,
+            "time": 5.5,
+            "seconds": 6.875,
+            "sourceFile": "compositions/scene-02.html"
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 15 text elements in 3 files stay under it for 0.5 s or more, all at about 16 px (e.g. \"64\" in compositions/scene-04.html): set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "64",
+        "selector": "div.s4-bars > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-04.html",
+        "bbox": {
+          "x": 292.83,
+          "y": 955.82,
+          "width": 18.39,
+          "height": 18.63
+        },
+        "time": 19.125,
+        "times": [
+          1.625,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          19.125,
+          29.25
+        ],
+        "fontPx": 15.69,
+        "floorPx": 28,
+        "seconds": 9.75,
+        "elements": [
+          {
+            "selector": "div.s4-bars > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "64",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-bars > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "34",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-bars > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "25",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-bars > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "12",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-bars > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "22",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-bars > div:nth-of-type(6) > span:nth-of-type(1)",
+            "text": "11",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-bars > div:nth-of-type(7) > span:nth-of-type(1)",
+            "text": "90",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "div.s4-bars > div:nth-of-type(8) > span:nth-of-type(1)",
+            "text": "45",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#pl1",
+            "text": "1 for i = 0 to n - 2:",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#pl2",
+            "text": "2 for j = 0 to n - i - 2:",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#pl3",
+            "text": "3 if arr[j] > arr[j + 1]:",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#pl4",
+            "text": "4 swap(arr[j], arr[j + 1])",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#pl5",
+            "text": "5 return arr // sorted",
+            "fontPx": 15.69,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#s1-badge",
+            "text": "Visual Studio Code Extension",
+            "fontPx": 15.85,
+            "time": 1.625,
+            "seconds": 3.375,
+            "sourceFile": "compositions/scene-01.html"
+          },
+          {
+            "selector": "div.s5-code",
+            "text": "void bubbleSort(int arr[], int n) { for (int i = 0; i < n - 1; i++) { for (int j = 0; j < n - i - 1; j++) { if (arr[j] > arr[j + 1]) swap(&arr[j], &arr[j + 1]); } } }",
+            "fontPx": 15.88,
+            "time": 29.25,
+            "seconds": 9.625,
+            "sourceFile": "compositions/scene-05.html"
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements in 3 files stay under it for 0.5 s or more, all at about 18 px (e.g. \"Deterministic trace playback with pse...\" in compositions/scene-04.html): set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Deterministic trace playback with pseudocode sync & variable inspection",
+        "selector": "div.s4-title-group > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-04.html",
+        "bbox": {
+          "x": 106.79,
+          "y": 133.99,
+          "width": 568.94,
+          "height": 21.58
+        },
+        "time": 19.125,
+        "times": [
+          19.125,
+          39.625,
+          50.75
+        ],
+        "fontPx": 17.65,
+        "floorPx": 28,
+        "seconds": 9.75,
+        "elements": [
+          {
+            "selector": "div.s4-title-group > p:nth-of-type(1)",
+            "text": "Deterministic trace playback with pseudocode sync & variable inspection",
+            "fontPx": 17.65,
+            "time": 19.125,
+            "seconds": 9.75,
+            "sourceFile": "compositions/scene-04.html"
+          },
+          {
+            "selector": "#s6-c2 > p:nth-of-type(1)",
+            "text": "Answers from a verified bundled corpus—or connect Ollama, OpenAI, or Gemini with explicit context chips.",
+            "fontPx": 17.85,
+            "time": 39.625,
+            "seconds": 10.25,
+            "sourceFile": "compositions/scene-06.html"
+          },
+          {
+            "selector": "#s7-sub",
+            "text": "Learn • Visualize • Analyze • Practice",
+            "fontPx": 18,
+            "time": 50.75,
+            "seconds": 9.25,
+            "sourceFile": "compositions/scene-07.html"
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Compiled cleanly — 0 errors, 0 warnings\" renders at 17 px for 8.13 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Compiled cleanly — 0 errors, 0 warnings",
+        "selector": "#s5-diag > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-05.html",
+        "bbox": {
+          "x": 139.3,
+          "y": 879.46,
+          "width": 309.13,
+          "height": 24.13
+        },
+        "time": 30.75,
+        "times": [
+          30.75
+        ],
+        "fontPx": 16.87,
+        "floorPx": 28,
+        "seconds": 8.125,
+        "elements": [
+          {
+            "selector": "#s5-diag > div:nth-of-type(1)",
+            "text": "Compiled cleanly — 0 errors, 0 warnings",
+            "fontPx": 16.87,
+            "time": 30.75,
+            "seconds": 8.125,
+            "sourceFile": "compositions/scene-05.html"
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.13 s (33.38–38.50 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 33.375,
+        "seconds": 5.125,
+        "floorSeconds": 3,
+        "until": 38.5
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Explore on GitHub → github.com/ukown812/hack-...\" renders at 22 px for 8.88 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Explore on GitHub → github.com/ukown812/hack-the-algorithms",
+        "selector": "#s7-cta",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-07.html",
+        "bbox": {
+          "x": 645.67,
+          "y": 674.46,
+          "width": 628.66,
+          "height": 27.2
+        },
+        "time": 51.125,
+        "times": [
+          51.125
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 8.875,
+        "elements": [
+          {
+            "selector": "#s7-cta",
+            "text": "Explore on GitHub → github.com/ukown812/hack-the-algorithms",
+            "fontPx": 22,
+            "time": 51.125,
+            "seconds": 8.875,
+            "sourceFile": "compositions/scene-07.html"
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"MIT LICENSE • VS CODE ^1.85.0 • FREE & OPEN S...\" renders at 15 px for 8.38 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "MIT LICENSE • VS CODE ^1.85.0 • FREE & OPEN SOURCE",
+        "selector": "#s7-meta",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-07.html",
+        "bbox": {
+          "x": 704.72,
+          "y": 741.37,
+          "width": 510.54,
+          "height": 18.4
+        },
+        "time": 51.625,
+        "times": [
+          51.625
+        ],
+        "fontPx": 15,
+        "floorPx": 28,
+        "seconds": 8.375,
+        "elements": [
+          {
+            "selector": "#s7-meta",
+            "text": "MIT LICENSE • VS CODE ^1.85.0 • FREE & OPEN SOURCE",
+            "fontPx": 15,
+            "time": 51.625,
+            "seconds": 8.375,
+            "sourceFile": "compositions/scene-07.html"
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 480
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

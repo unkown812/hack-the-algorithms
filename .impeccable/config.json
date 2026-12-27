@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "inter",
+        "createdAt": "2026-12-27T19:20:44.275Z",
+        "reason": "HyperFrames deterministic mapped sans font for headless video rendering"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "jetbrains mono",
+        "createdAt": "2026-12-27T19:20:44.366Z",
+        "reason": "HyperFrames deterministic mapped monospace font for headless video rendering"
+      }
+    ]
+  }
+}

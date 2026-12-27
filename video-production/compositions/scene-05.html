@@ -1,0 +1,196 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #151515;
+      overflow: hidden;
+      perspective: 1400px;
+      font-family: "Inter", sans-serif;
+    }
+    .s5-stage {
+      position: absolute;
+      inset: 0;
+      padding: 64px 90px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      transform-style: preserve-3d;
+    }
+    .s5-card {
+      background: #242424;
+      border: 1px solid #3f3f3d;
+      border-radius: 16px;
+      padding: 36px;
+      height: 820px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+    }
+    .s5-tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #518dd2;
+      margin-bottom: 10px;
+    }
+    .s5-h {
+      font-size: 38px;
+      font-weight: 300;
+      color: #e9ebdf;
+      margin-bottom: 18px;
+    }
+    .s5-code {
+      background: #0e0e0e;
+      border: 1px solid #2e2f2d;
+      border-radius: 10px;
+      padding: 24px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      line-height: 1.75;
+      color: #cbccc4;
+    }
+    .s5-diag {
+      padding: 18px 22px;
+      border-radius: 10px;
+      background: #0e352c;
+      border: 1px solid #a8c3a0;
+      color: #e9ebdf;
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .s5-diag span {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 14px;
+      color: #a8c3a0;
+    }
+    .s5-chart-box {
+      background: #0e0e0e;
+      border: 1px solid #2e2f2d;
+      border-radius: 10px;
+      padding: 24px;
+      height: 410px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .s5-svg {
+      width: 100%;
+      height: 300px;
+    }
+    .s5-curve {
+      fill: none;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-dasharray: 100 120;
+      stroke-dashoffset: 110;
+    }
+    .s5-legend {
+      display: flex;
+      gap: 24px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 14px;
+      color: #b6b8af;
+    }
+    .s5-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .s5-metric {
+      background: #0e0e0e;
+      border: 1px solid #2e2f2d;
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .s5-metric-k {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      color: #b6b8af;
+    }
+    .s5-metric-v {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      color: #e9ebdf;
+      margin-top: 6px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene05" data-width="1920" data-height="1080">
+    <div id="s5-stage" class="s5-stage">
+      <div id="s5-left" class="s5-card">
+        <div>
+          <div class="s5-tag">C Code Playground</div>
+          <h3 class="s5-h">Real GCC Compilation &amp; Diagnostics</h3>
+          <div class="s5-code" data-layout-ignore>
+            void bubbleSort(int arr[], int n) {<br />
+            &nbsp;&nbsp;for (int i = 0; i &lt; n - 1; i++) {<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;for (int j = 0; j &lt; n - i - 1; j++) {<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[j] &gt; arr[j + 1])<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;swap(&amp;arr[j], &amp;arr[j + 1]);<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br />
+            &nbsp;&nbsp;}<br />
+            }
+          </div>
+        </div>
+        <div id="s5-diag" class="s5-diag" data-layout-ignore>
+          <div>Compiled cleanly — 0 errors, 0 warnings</div>
+          <span>GCC &bull; NO-SHELL SANDBOX</span>
+        </div>
+      </div>
+
+      <div id="s5-right" class="s5-card">
+        <div>
+          <div class="s5-tag">Complexity Analyzer</div>
+          <h3 class="s5-h">Empirical Counts vs. Big-O</h3>
+          <div class="s5-chart-box">
+            <svg class="s5-svg" viewBox="0 0 600 280">
+              <line x1="30" y1="250" x2="570" y2="250" stroke="#2e2f2d" stroke-width="2" />
+              <line x1="30" y1="20" x2="30" y2="250" stroke="#2e2f2d" stroke-width="2" />
+              <path id="c-n2" class="s5-curve" pathLength="100" d="M 35 245 Q 240 230 520 30" stroke="#e6c98f" />
+              <path id="c-nlogn" class="s5-curve" pathLength="100" d="M 35 245 Q 290 215 550 110" stroke="#518dd2" />
+              <path id="c-n" class="s5-curve" pathLength="100" d="M 35 245 L 550 185" stroke="#a8c3a0" />
+            </svg>
+            <div class="s5-legend">
+              <span style="color: #e6c98f">&#9679; O(n&sup2;)</span>
+              <span style="color: #518dd2">&#9679; O(n log n)</span>
+              <span style="color: #a8c3a0">&#9679; O(n)</span>
+            </div>
+          </div>
+        </div>
+        <div class="s5-metrics">
+          <div id="s5-m1" class="s5-metric">
+            <div class="s5-metric-k">INSTRUMENTED COMPARISONS</div>
+            <div class="s5-metric-v">45 ops</div>
+          </div>
+          <div id="s5-m2" class="s5-metric">
+            <div class="s5-metric-k">AUXILIARY SPACE</div>
+            <div class="s5-metric-v">O(1)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s5-left", { opacity: 0, x: -50, rotationY: 10 }, { opacity: 1, x: 0, rotationY: 3, duration: 0.75, ease: "power3.out" }, 0)
+      .fromTo("#s5-right", { opacity: 0, x: 50, rotationY: -10 }, { opacity: 1, x: 0, rotationY: -3, duration: 0.75, ease: "power3.out" }, 0.2)
+      .fromTo("#s5-diag", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.6)
+      .to("#c-n2", { strokeDashoffset: 0, duration: 1.1, ease: "power2.out", autoRound: false }, 2.6)
+      .to("#c-nlogn", { strokeDashoffset: 0, duration: 1.1, ease: "power2.out", autoRound: false }, 2.9)
+      .to("#c-n", { strokeDashoffset: 0, duration: 1.1, ease: "power2.out", autoRound: false }, 3.2)
+      .fromTo("#s5-m1", { opacity: 0.4, y: 12 }, { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }, 4.6)
+      .fromTo("#s5-m2", { opacity: 0.4, y: 12 }, { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }, 5.4)
+      .to("#s5-left", { rotationY: 1, duration: 2.5, ease: "sine.inOut" }, 6.4)
+      .to("#s5-right", { rotationY: -1, duration: 2.5, ease: "sine.inOut" }, 6.4)
+      .to("#s5-stage", { opacity: 0, scale: 0.95, duration: 0.45, ease: "power2.in" }, 9.5);
+
+    window.__timelines["scene05"] = tl;
+  </script>
+</template>
