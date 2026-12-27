@@ -79,7 +79,7 @@ export const ComplexityReportPreview: FunctionComponent<ComplexityReportPreviewP
       {preview && (
         <Box
           style={{
-            backgroundColor: '#0f172a',
+            backgroundColor: '#0e0e0e',
             borderRadius: RADIUS.md,
             padding: SPACING.lg,
             fontFamily: '"SF Mono", Menlo, monospace',

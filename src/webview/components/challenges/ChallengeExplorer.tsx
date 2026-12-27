@@ -83,7 +83,7 @@ export const ChallengeExplorer: FunctionComponent<ChallengeExplorerProps> = ({
               backgroundColor: selected?.id === challenge.id ? 'rgba(59,130,246,0.12)' : 'transparent',
             }}
           >
-            <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+            <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
               {challenge.title}
             </Text>
             <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0, fontSize: '0.7rem' }}>
@@ -142,7 +142,7 @@ export const ChallengeExplorer: FunctionComponent<ChallengeExplorerProps> = ({
                   <Box
                     style={{
                       padding: SPACING.sm,
-                      backgroundColor: '#0b1220',
+                      backgroundColor: '#0e0e0e',
                       borderRadius: RADIUS.sm,
                       fontFamily: '"SF Mono", Menlo, monospace',
                       fontSize: '0.74rem',
@@ -200,7 +200,7 @@ export const ChallengeExplorer: FunctionComponent<ChallengeExplorerProps> = ({
                       : 'rgba(245, 158, 11, 0.1)',
                 }}
               >
-                <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+                <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                   {feedback}
                 </Text>
                 {submission && (
@@ -223,7 +223,7 @@ export const ChallengeExplorer: FunctionComponent<ChallengeExplorerProps> = ({
                   backgroundColor: COLORS.surface,
                 }}
               >
-                <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.5rem 0', fontWeight: 600 }}>
+                <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.5rem 0', fontWeight: 380 }}>
                   Test results
                 </Text>
                 <Box style={{ display: 'grid', gap: SPACING.xs }}>

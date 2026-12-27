@@ -97,7 +97,7 @@ export const AIQuestionReview: FunctionComponent<{
           <Flex justify="between" align="start" gap={SPACING.sm}>
             <Box style={{ flex: 1, minWidth: 0 }}>
               <Flex align="center" gap={SPACING.xs} wrap="wrap">
-                <Text as="span" style={{ ...TYPOGRAPHY.small, fontWeight: 700, color: COLORS.textPrimary, fontSize: '0.85rem' } as React.CSSProperties}>
+                <Text as="span" style={{ ...TYPOGRAPHY.small, fontWeight: 380, color: COLORS.textPrimary, fontSize: '0.85rem' } as React.CSSProperties}>
                   {draft.title}
                 </Text>
                 <Text as="span" style={{ ...TYPOGRAPHY.small, fontSize: '0.7rem', color: COLORS.textMuted } as React.CSSProperties}>

@@ -145,7 +145,7 @@ export const AlgorithmVisualizer: FunctionComponent<Props> = ({
                   padding: '0.25rem 0.75rem',
                   borderRadius: RADIUS.md,
                   fontSize: '0.875rem',
-                  fontWeight: 500,
+                  fontWeight: 380,
                 } as React.CSSProperties}
               >
                 {algorithm.category}
@@ -157,7 +157,7 @@ export const AlgorithmVisualizer: FunctionComponent<Props> = ({
                   padding: '0.25rem 0.75rem',
                   borderRadius: RADIUS.md,
                   fontSize: '0.875rem',
-                  fontWeight: 600,
+                  fontWeight: 380,
                   textTransform: 'uppercase',
                   letterSpacing: '0.05em',
                 } as React.CSSProperties}
@@ -171,7 +171,7 @@ export const AlgorithmVisualizer: FunctionComponent<Props> = ({
                   padding: '0.25rem 0.75rem',
                   borderRadius: RADIUS.md,
                   fontSize: '0.875rem',
-                  fontWeight: 500,
+                  fontWeight: 380,
                 } as React.CSSProperties}
               >
                 {trace ? trace.status : 'Idle'}
@@ -191,7 +191,7 @@ export const AlgorithmVisualizer: FunctionComponent<Props> = ({
             <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 } as React.CSSProperties}>
               Worst Time
             </Text>
-            <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: '0.25rem 0 0 0' } as React.CSSProperties}>
+            <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: '0.25rem 0 0 0' } as React.CSSProperties}>
               {algorithm.timeComplexity.worst}
             </Text>
           </Box>
@@ -216,7 +216,7 @@ export const AlgorithmVisualizer: FunctionComponent<Props> = ({
           </Text>
           <Box
             style={{
-              backgroundColor: '#0f172a',
+              backgroundColor: '#0e0e0e',
               borderRadius: RADIUS.lg,
               padding: SPACING.lg,
               minHeight: 300,
@@ -305,7 +305,7 @@ export const AlgorithmVisualizer: FunctionComponent<Props> = ({
           </Text>
           <Box
             style={{
-              backgroundColor: '#0f172a',
+              backgroundColor: '#0e0e0e',
               borderRadius: RADIUS.md,
               padding: SPACING.lg,
               overflowX: 'auto',

@@ -80,7 +80,7 @@ export const QuestionCard: FunctionComponent<QuestionCardProps> = ({
       {question.code && (
         <Box
           style={{
-            backgroundColor: '#0b1220',
+            backgroundColor: '#0e0e0e',
             borderRadius: RADIUS.sm,
             padding: SPACING.md,
             marginBottom: SPACING.md,
@@ -165,7 +165,7 @@ export const QuestionCard: FunctionComponent<QuestionCardProps> = ({
               width: '100%',
               minHeight: 90,
               padding: SPACING.sm,
-              backgroundColor: '#0b1220',
+              backgroundColor: '#0e0e0e',
               border: `1px solid ${COLORS.border}`,
               borderRadius: RADIUS.sm,
               color: COLORS.textPrimary,
@@ -205,7 +205,7 @@ export const QuestionCard: FunctionComponent<QuestionCardProps> = ({
             backgroundColor: entry.correct ? 'rgba(34, 197, 94, 0.1)' : 'rgba(245, 158, 11, 0.1)',
           }}
         >
-          <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 600 }}>
+          <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 380 }}>
             {entry.correct ? 'Correct' : 'Not correct'}
           </Text>
           <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textSecondary, margin: 0 }}>
@@ -245,7 +245,7 @@ export const QuizTimer: FunctionComponent<QuizTimerProps> = ({ remainingSeconds,
         color: low ? COLORS.error : COLORS.textPrimary,
         margin: 0,
         fontFamily: '"SF Mono", Menlo, monospace',
-        fontWeight: 600,
+        fontWeight: 380,
       }}
     >
       {String(minutes).padStart(2, '0')}:{String(seconds).padStart(2, '0')}
@@ -273,7 +273,7 @@ export const QuestionNavigator: FunctionComponent<QuestionNavigatorProps> = ({
         : entry.answered
           ? COLORS.success
           : COLORS.surfaceElevated;
-      const color = entry.marked || entry.answered ? '#0b1220' : COLORS.textSecondary;
+      const color = entry.marked || entry.answered ? '#0e0e0e' : COLORS.textSecondary;
 
       return (
         <button
@@ -289,7 +289,7 @@ export const QuestionNavigator: FunctionComponent<QuestionNavigatorProps> = ({
             color,
             cursor: 'pointer',
             fontSize: '0.75rem',
-            fontWeight: 600,
+            fontWeight: 380,
           }}
         >
           {index + 1}

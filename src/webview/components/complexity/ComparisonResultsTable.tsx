@@ -70,7 +70,7 @@ export const ComparisonResultsTable: FunctionComponent<ComparisonResultsTablePro
       <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
         <thead>
           <tr>
-            <th style={{ textAlign: 'left', color: COLORS.textMuted, fontWeight: 500, padding: `${SPACING.sm} 0`, borderBottom: `1px solid ${COLORS.border}`, minWidth: 220 }}>
+            <th style={{ textAlign: 'left', color: COLORS.textMuted, fontWeight: 380, padding: `${SPACING.sm} 0`, borderBottom: `1px solid ${COLORS.border}`, minWidth: 220 }}>
               Metric
             </th>
             {rows.map((row) => (
@@ -81,7 +81,7 @@ export const ComparisonResultsTable: FunctionComponent<ComparisonResultsTablePro
                   padding: `${SPACING.sm} ${SPACING.sm}`,
                   borderBottom: `1px solid ${COLORS.border}`,
                   color: row.primary ? COLORS.accent : COLORS.textPrimary,
-                  fontWeight: 600,
+                  fontWeight: 380,
                   minWidth: 130,
                 }}
               >
@@ -118,7 +118,7 @@ export const ComparisonResultsTable: FunctionComponent<ComparisonResultsTablePro
           <tr>
             <td style={{ color: COLORS.textSecondary, padding: '0.75rem 0 0 0' }}>Output validation</td>
             {rows.map((row) => (
-              <td key={row.id} style={{ textAlign: 'center', padding: '0.75rem 0 0 0', color: row.outputValid === false ? COLORS.error : COLORS.success, fontWeight: 600 }}>
+              <td key={row.id} style={{ textAlign: 'center', padding: '0.75rem 0 0 0', color: row.outputValid === false ? COLORS.error : COLORS.success, fontWeight: 380 }}>
                 {row.outputValid === false ? 'FAILED' : 'PASSED'}
               </td>
             ))}

@@ -171,7 +171,7 @@ export const LearningDashboard: FunctionComponent<LearningDashboardProps> = ({
                     backgroundColor: COLORS.surfaceElevated,
                   }}
                 >
-                  <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+                  <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                     {recommendation.title}
                   </Text>
                   <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textSecondary, margin: '0.15rem 0 0 0' }}>
@@ -284,7 +284,7 @@ const Tile: FunctionComponent<{ label: string; value: number | string }> = ({ la
       backgroundColor: COLORS.surface,
     }}
   >
-    <div style={{ fontSize: '1.6rem', fontWeight: 700, color: COLORS.textPrimary }}>{value}</div>
+    <div style={{ fontSize: '1.6rem', fontWeight: 380, color: COLORS.textPrimary }}>{value}</div>
     <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
       {label}
     </Text>

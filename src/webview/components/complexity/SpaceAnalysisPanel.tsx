@@ -10,9 +10,9 @@ interface SpaceAnalysisPanelProps {
 type Row = { label: string; value: string; kind: 'theoretical' | 'estimated' | 'measured'; hint?: string };
 
 const KIND_STYLES: Record<Row['kind'], { bg: string; color: string; label: string }> = {
-  theoretical: { bg: '#3b82f626', color: '#3b82f6', label: 'THEORETICAL' },
-  estimated: { bg: '#f59e0b26', color: '#f59e0b', label: 'ESTIMATED' },
-  measured: { bg: '#22c55e26', color: '#22c55e', label: 'INSTRUMENTED' },
+  theoretical: { bg: '#a9c8e826', color: '#a9c8e8', label: 'THEORETICAL' },
+  estimated: { bg: '#e6c98f26', color: '#e6c98f', label: 'ESTIMATED' },
+  measured: { bg: '#a8c3a026', color: '#a8c3a0', label: 'INSTRUMENTED' },
 };
 
 function formatBytes(bytes: number | undefined): string {
@@ -119,14 +119,14 @@ export const SpaceAnalysisPanel: FunctionComponent<SpaceAnalysisPanelProps> = ({
                   padding: '0.15rem 0.55rem',
                   borderRadius: RADIUS.sm,
                   fontSize: '0.7rem',
-                  fontWeight: 700,
+                  fontWeight: 380,
                   letterSpacing: '0.04em',
                   marginBottom: '0.5rem',
                 }}
               >
                 {kind.label}
               </Box>
-              <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600, margin: 0 }}>
+              <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380, margin: 0 }}>
                 {row.value}
               </Text>
               {row.hint && (

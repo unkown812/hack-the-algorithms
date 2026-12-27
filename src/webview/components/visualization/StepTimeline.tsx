@@ -94,7 +94,7 @@ export const StepTimeline: FunctionComponent<Props> = ({
                 as="span"
                 style={{
                   fontSize: '0.75rem',
-                  color: isCompleted ? '#22c55e' : COLORS.textMuted,
+                  color: isCompleted ? '#a8c3a0' : COLORS.textMuted,
                 } as React.CSSProperties}
               >
                 {isCompleted ? '✓' : '○'}

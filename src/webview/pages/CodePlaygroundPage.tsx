@@ -750,7 +750,7 @@ export const CodePlaygroundPage: FunctionComponent<CodePlaygroundProps> = ({
               <Box style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: SPACING.lg } as React.CSSProperties}>
                 <Box
                   style={{
-                    backgroundColor: '#0b1220',
+                    backgroundColor: '#0e0e0e',
                     border: `1px solid ${COLORS.border}`,
                     borderRadius: RADIUS.lg,
                     padding: SPACING.md,
@@ -804,7 +804,7 @@ export const CodePlaygroundPage: FunctionComponent<CodePlaygroundProps> = ({
                   </Text>
                   {reference.logicBlocks.map((block) => (
                     <Box key={block.id} style={{ marginBottom: SPACING.sm }}>
-                      <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.accent, margin: 0, fontWeight: 600 }}>
+                      <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.accent, margin: 0, fontWeight: 380 }}>
                         {block.name}
                       </Text>
                       <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textSecondary, margin: '0.1rem 0 0 0' }}>
@@ -860,7 +860,7 @@ export const CodePlaygroundPage: FunctionComponent<CodePlaygroundProps> = ({
                   }}
                 >
                   <Flex gap={SPACING.sm} align="center">
-                    <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+                    <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                       {entry.programName}
                     </Text>
                     <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
@@ -947,7 +947,7 @@ const InfoChip: FunctionComponent<{ label: string; value: string }> = ({ label, 
     <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0, fontSize: '0.7rem' }}>
       {label}
     </Text>
-    <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+    <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
       {value}
     </Text>
   </Box>

@@ -56,7 +56,7 @@ export const VariableInspector: FunctionComponent<Props> = ({ variables }) => {
             </Text>
             <Text
               as="span"
-              style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontFamily: 'monospace', fontWeight: 600 } as React.CSSProperties}
+              style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontFamily: 'monospace', fontWeight: 380 } as React.CSSProperties}
             >
               {String(value)}
             </Text>

@@ -6,4 +6,5 @@ export {
   TYPOGRAPHY,
   SHADOWS,
   FONT_FAMILY,
+  FONT_LABEL,
 } from './components/Theme';

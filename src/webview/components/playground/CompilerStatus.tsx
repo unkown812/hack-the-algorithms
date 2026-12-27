@@ -44,7 +44,7 @@ export const CompilerStatus: FunctionComponent<CompilerStatusProps> = ({
             display: 'inline-block',
           }}
         />
-        <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+        <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
           {available ? 'GCC ready' : compiler.available ? 'GCC found but not verified' : 'No C compiler'}
         </Text>
         {compiler.version && (

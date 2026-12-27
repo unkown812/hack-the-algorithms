@@ -29,7 +29,7 @@ export const QuizResultView: FunctionComponent<QuizResultProps> = ({ result, onR
       >
         <Flex gap={SPACING.lg} align="center" style={{ flexWrap: 'wrap' } as React.CSSProperties}>
           <Box>
-            <div style={{ fontSize: '2.25rem', fontWeight: 700, color: tone }}>
+            <div style={{ fontSize: '2.25rem', fontWeight: 380, color: tone }}>
               {result.score} / {result.maxScore}
             </div>
             <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
@@ -63,7 +63,7 @@ export const QuizResultView: FunctionComponent<QuizResultProps> = ({ result, onR
             backgroundColor: 'rgba(245, 158, 11, 0.08)',
           }}
         >
-          <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 600 }}>
+          <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 380 }}>
             Recommended revision
           </Text>
           <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textSecondary, margin: 0 }}>
@@ -88,7 +88,7 @@ export const QuizResultView: FunctionComponent<QuizResultProps> = ({ result, onR
               <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
                 {index + 1}.
               </Text>
-              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
                 {entry.question.title}
               </Text>
               <span style={{ flex: 1 }} />
@@ -98,7 +98,7 @@ export const QuizResultView: FunctionComponent<QuizResultProps> = ({ result, onR
                   ...TYPOGRAPHY.small,
                   color: entry.correct ? COLORS.success : COLORS.error,
                   margin: 0,
-                  fontWeight: 600,
+                  fontWeight: 380,
                 }}
               >
                 {entry.correct ? 'Correct' : 'Incorrect'}
@@ -127,7 +127,7 @@ const Stat: FunctionComponent<{ label: string; value: number; color: string }> =
       minWidth: 92,
     }}
   >
-    <div style={{ fontSize: '1.25rem', fontWeight: 700, color }}>{value}</div>
+    <div style={{ fontSize: '1.25rem', fontWeight: 380, color }}>{value}</div>
     <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
       {label}
     </Text>

@@ -198,7 +198,7 @@ const CodeBlock: FunctionComponent<{ code: string; language: string }> = ({ code
     <Box
       style={{
         position: 'relative',
-        backgroundColor: '#0b1120',
+        backgroundColor: '#0e0e0e',
         border: `1px solid ${COLORS.border}`,
         borderRadius: RADIUS.md,
         padding: SPACING.sm,
@@ -338,7 +338,7 @@ export const AIMarkdown: FunctionComponent<{ content: string }> = ({ content }) 
                 ...(sizes[block.level ?? 3] ?? TYPOGRAPHY.small),
                 color: COLORS.textPrimary,
                 margin: `${SPACING.md} 0 ${SPACING.xs} 0`,
-                fontWeight: 600,
+                fontWeight: 380,
               } as React.CSSProperties}
             >
               {renderInline(block.lines[0], key)}

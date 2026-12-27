@@ -93,7 +93,7 @@ export const ExecutionTracePanel: FunctionComponent<ExecutionTracePanelProps> = 
             style={{
               maxHeight: 220,
               overflow: 'auto',
-              backgroundColor: '#0b1220',
+              backgroundColor: '#0e0e0e',
               borderRadius: RADIUS.sm,
               padding: SPACING.sm,
               fontFamily: '"SF Mono", Menlo, monospace',
@@ -127,7 +127,7 @@ const Counter: FunctionComponent<{ label: string; value: number }> = ({ label, v
       minWidth: 110,
     }}
   >
-    <div style={{ fontSize: '1.25rem', fontWeight: 700, color: COLORS.textPrimary }}>{value.toLocaleString()}</div>
+    <div style={{ fontSize: '1.25rem', fontWeight: 380, color: COLORS.textPrimary }}>{value.toLocaleString()}</div>
     <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 }}>
       {label}
     </Text>

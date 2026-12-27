@@ -81,7 +81,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
                   padding: '0.25rem 0.75rem',
                   borderRadius: RADIUS.md,
                   fontSize: '0.875rem',
-                  fontWeight: 500,
+                  fontWeight: 380,
                 } as React.CSSProperties}
               >
                 {algorithm.category}
@@ -93,7 +93,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
                   padding: '0.25rem 0.75rem',
                   borderRadius: RADIUS.md,
                   fontSize: '0.875rem',
-                  fontWeight: 500,
+                  fontWeight: 380,
                 } as React.CSSProperties}
               >
                 {algorithm.difficulty}
@@ -158,7 +158,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
             <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0 } as React.CSSProperties}>
               Time Complexity
             </Text>
-            <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: '0.25rem 0 0 0', fontWeight: 600 } as React.CSSProperties}>
+            <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, margin: '0.25rem 0 0 0', fontWeight: 380 } as React.CSSProperties}>
               {algorithm.timeComplexity.worst}
             </Text>
           </Box>
@@ -223,7 +223,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
           </Text>
           <Box
             style={{
-              backgroundColor: '#0f172a',
+              backgroundColor: '#0e0e0e',
               borderRadius: RADIUS.md,
               padding: SPACING.lg,
               fontFamily: '"SF Mono", "Menlo", monospace',
@@ -264,7 +264,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
               <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textSecondary } as React.CSSProperties}>
                 Best
               </Text>
-              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600 } as React.CSSProperties}>
+              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380 } as React.CSSProperties}>
                 {algorithm.timeComplexity.best}
               </Text>
             </Flex>
@@ -272,7 +272,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
               <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textSecondary } as React.CSSProperties}>
                 Average
               </Text>
-              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600 } as React.CSSProperties}>
+              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380 } as React.CSSProperties}>
                 {algorithm.timeComplexity.average}
               </Text>
             </Flex>
@@ -280,7 +280,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
               <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textSecondary } as React.CSSProperties}>
                 Worst
               </Text>
-              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600 } as React.CSSProperties}>
+              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380 } as React.CSSProperties}>
                 {algorithm.timeComplexity.worst}
               </Text>
             </Flex>
@@ -288,7 +288,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
               <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textSecondary } as React.CSSProperties}>
                 Auxiliary Space
               </Text>
-              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600 } as React.CSSProperties}>
+              <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380 } as React.CSSProperties}>
                 {algorithm.spaceComplexity.auxiliary}
               </Text>
             </Flex>
@@ -297,7 +297,7 @@ export const AlgorithmDetail: FunctionComponent<Props> = ({
                 <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textSecondary } as React.CSSProperties}>
                   Total Space
                 </Text>
-                <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 600 } as React.CSSProperties}>
+                <Text as="span" style={{ ...TYPOGRAPHY.body, color: COLORS.textPrimary, fontWeight: 380 } as React.CSSProperties}>
                   {algorithm.spaceComplexity.total}
                 </Text>
               </Flex>

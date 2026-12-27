@@ -23,7 +23,7 @@ function VariableRow({ variable, depth }: { variable: TraceVariable; depth: numb
         <span style={{ width: 10, color: COLORS.textMuted, fontSize: '0.7rem' }}>
           {hasChildren ? (expanded ? '▾' : '▸') : ''}
         </span>
-        <Text as="span" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 600 }}>
+        <Text as="span" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: 0, fontWeight: 380 }}>
           {variable.name}
         </Text>
         <Text as="span" style={{ ...TYPOGRAPHY.small, color: COLORS.textMuted, margin: 0, fontSize: '0.7rem' }}>

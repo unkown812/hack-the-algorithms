@@ -120,7 +120,7 @@ export const PracticalPreparationPage: FunctionComponent<PracticalPreparationPag
               width: '100%',
               minHeight: 100,
               padding: SPACING.md,
-              backgroundColor: '#0b1220',
+              backgroundColor: '#0e0e0e',
               border: `1px solid ${COLORS.border}`,
               borderRadius: RADIUS.sm,
               color: COLORS.textPrimary,
@@ -151,7 +151,7 @@ export const PracticalPreparationPage: FunctionComponent<PracticalPreparationPag
                 backgroundColor: understood ? 'rgba(34,197,94,0.1)' : 'rgba(245,158,11,0.1)',
               }}
             >
-              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 600 }}>
+              <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, margin: '0 0 0.35rem 0', fontWeight: 380 }}>
                 Expected answer
               </Text>
               <Text as="p" style={{ ...TYPOGRAPHY.small, color: COLORS.textSecondary, margin: '0 0 0.75rem 0' }}>

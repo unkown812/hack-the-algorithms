@@ -223,7 +223,7 @@ export const AILearningPlan: FunctionComponent<{
               <Flex key={recommendation.id} gap={SPACING.sm} align="start" style={{ marginBottom: SPACING.xs } as React.CSSProperties}>
                 <Text as="span" style={{ color: COLORS.accent, fontSize: '0.8rem' } as React.CSSProperties}>▸</Text>
                 <Box>
-                  <Text as="span" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, fontWeight: 600 } as React.CSSProperties}>
+                  <Text as="span" style={{ ...TYPOGRAPHY.small, color: COLORS.textPrimary, fontWeight: 380 } as React.CSSProperties}>
                     {recommendation.title}
                   </Text>
                   <Text as="p" style={{ ...TYPOGRAPHY.small, fontSize: '0.78rem', color: COLORS.textMuted, margin: 0 } as React.CSSProperties}>

@@ -1,6 +1,6 @@
 import type { FunctionComponent } from 'react';
 import { Box, Flex, Text } from './primitives';
-import { COLORS, SPACING, RADIUS, STATUS_COLORS } from './Theme';
+import { COLORS, FONT_FAMILY, FONT_LABEL, RADIUS, SPACING } from './Theme';
 
 type Props = {
   id: string;
@@ -19,19 +19,27 @@ export const CategoryCard: FunctionComponent<Props> = ({
   return (
     <Box
       style={{
-        backgroundColor: COLORS.surface,
-        border: `1px solid ${COLORS.border}`,
-        borderRadius: RADIUS.lg,
-        padding: SPACING.lg,
+        backgroundColor: COLORS.surfaceRaised,
+        border: `1px solid ${COLORS.hairlineStrong}`,
+        borderRadius: RADIUS.none,
+        padding: '40px 40px 32px',
         cursor: 'pointer',
-      } as unknown as React.CSSProperties}
+      } as React.CSSProperties}
       onClick={onClick}
     >
-      <Flex justify="between" align="start">
+      <Flex justify="between" align="start" gap={SPACING.md}>
         <Box>
           <Text
             as="h3"
-            style={{ ...{ fontSize: '1.5rem', fontWeight: 600, lineHeight: '1.33' }, color: COLORS.textPrimary, margin: 0 } as React.CSSProperties}
+            style={{
+              fontFamily: FONT_FAMILY,
+              fontSize: '1.375rem',
+              fontWeight: 380,
+              letterSpacing: '-0.01em',
+              lineHeight: 1.2,
+              color: COLORS.ink,
+              margin: 0,
+            } as React.CSSProperties}
           >
             {name}
           </Text>
@@ -39,9 +47,11 @@ export const CategoryCard: FunctionComponent<Props> = ({
             as="p"
             style={{
               fontSize: '0.875rem',
-              lineHeight: '1.5',
-              color: COLORS.textSecondary,
-              margin: '0.5rem 0 0 0',
+              fontWeight: 300,
+              lineHeight: 1.5,
+              letterSpacing: '0.01em',
+              color: COLORS.inkMuted,
+              margin: '8px 0 0 0',
             } as React.CSSProperties}
           >
             {description}
@@ -49,12 +59,14 @@ export const CategoryCard: FunctionComponent<Props> = ({
         </Box>
         <Box
           style={{
-            backgroundColor: STATUS_COLORS.accent + '15',
-            color: COLORS.accent,
-            padding: '0.5rem 0.875rem',
-            borderRadius: RADIUS.md,
-            fontSize: '0.875rem',
-            fontWeight: 600,
+            backgroundColor: COLORS.primary,
+            color: COLORS.onPrimary,
+            padding: '4px 10px',
+            borderRadius: RADIUS.full,
+            fontFamily: FONT_LABEL,
+            fontSize: '0.8125rem',
+            fontWeight: 400,
+            whiteSpace: 'nowrap',
           } as React.CSSProperties}
         >
           {algorithmCount}

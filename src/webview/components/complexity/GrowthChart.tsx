@@ -21,7 +21,7 @@ interface GrowthChartProps {
   height?: number;
 }
 
-const SERIES_COLORS = ['#22c55e', '#ef4444', '#3b82f6', '#f59e0b', '#8b5cf6', '#06b6d4', '#ec4899', '#94a3b8'];
+const SERIES_COLORS = ['#e9ebdf', '#e2a48f', '#a9c8e8', '#e6c98f', '#c3b8e0', '#a8c3a0', '#ced0c6', '#b6b8af'];
 
 export const DEFAULT_SERIES_COLORS = SERIES_COLORS;
 

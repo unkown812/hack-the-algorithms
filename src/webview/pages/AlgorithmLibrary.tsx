@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Box, Flex, Text, Button } from '../components/primitives';
 import { SearchBox } from '../components/SearchBox';
 import { AlgorithmCard } from '../components/AlgorithmCard';
-import { COLORS, SPACING, TYPOGRAPHY } from '../components/Theme';
+import { COLORS, FONT_LABEL, SPACING, TYPOGRAPHY } from '../components/Theme';
 import type { Algorithm } from '../../core/algorithms';
 
 type Props = {
@@ -37,60 +37,95 @@ export const AlgorithmLibrary = ({
   });
 
   return (
-    <Box
-      style={{
-        padding: SPACING['2xl'],
-        maxWidth: 1200,
-        margin: '0 auto',
-        fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-        color: COLORS.textPrimary,
-      } as React.CSSProperties}
-    >
-      <Box style={{ marginBottom: SPACING.lg }}>
-        <Button variant="ghost" onClick={onBack}>
-          ← Back to Dashboard
-        </Button>
+    <Box style={{ backgroundColor: COLORS.canvas }}>
+      {/* Library header inverts the system: sky surface, charcoal text, and
+          the pale search field (hero-light + search-input in DESIGN.md). */}
+      <Box
+        style={{
+          backgroundColor: COLORS.surfaceSky,
+          color: COLORS.onPrimary,
+          padding: '40px 20px',
+        } as React.CSSProperties}
+      >
+        <Box style={{ maxWidth: 1209, margin: '0 auto' } as React.CSSProperties}>
+          <Box style={{ marginBottom: SPACING.md }}>
+            <Button variant="outlineLight" onClick={onBack}>
+              ← Back to Dashboard
+            </Button>
+          </Box>
+          <Flex
+            justify="between"
+            align="end"
+            gap={SPACING.xl}
+            style={{ flexWrap: 'wrap' }}
+          >
+            <Box>
+              <Text
+                as="h1"
+                style={{
+                  ...TYPOGRAPHY.h1,
+                  fontWeight: 380,
+                  color: COLORS.onPrimary,
+                  margin: 0,
+                } as React.CSSProperties}
+              >
+                Algorithm Library
+              </Text>
+            </Box>
+            <Box style={{ flex: '1 1 320px', maxWidth: 480 }}>
+              <SearchBox
+                value={searchQuery}
+                onChange={setSearchQuery}
+                placeholder="Search algorithms..."
+                tone="light"
+              />
+            </Box>
+          </Flex>
+        </Box>
       </Box>
 
-      <Text
-        as="h1"
-        style={{ ...TYPOGRAPHY.h1, color: COLORS.textPrimary, margin: '0 0 1.5rem 0' } as React.CSSProperties}
+      <Box
+        style={{
+          padding: SPACING.xl,
+          maxWidth: 1209,
+          margin: '0 auto',
+          color: COLORS.ink,
+        } as React.CSSProperties}
       >
-        Algorithm Library
-      </Text>
-
-      <SearchBox
-        value={searchQuery}
-        onChange={setSearchQuery}
-        placeholder="Search algorithms..."
-      />
-
-      <Box style={{ marginTop: SPACING.lg }}>
         <Text
           as="p"
-          style={{ ...TYPOGRAPHY.body, color: COLORS.textSecondary, margin: 0 } as React.CSSProperties}
+          style={{
+            fontFamily: FONT_LABEL,
+            fontSize: '0.75rem',
+            fontWeight: 400,
+            lineHeight: 1.2,
+            letterSpacing: '0.01em',
+            textTransform: 'uppercase',
+            color: COLORS.inkFaint,
+            margin: 0,
+          } as React.CSSProperties}
         >
           {filtered.length} algorithm{filtered.length !== 1 ? 's' : ''} found
         </Text>
-      </Box>
 
-      <Flex gap={SPACING.md} style={{ marginTop: SPACING.lg, flexWrap: 'wrap' }}>
-        {filtered.map((algo) => (
-          <Box key={algo.id} style={{ flex: '1 1 300px', minWidth: 280 } as React.CSSProperties}>
-            <AlgorithmCard
-              algorithm={algo}
-              onSelect={onSelectAlgorithm}
-            />
-          </Box>
-        ))}
-        {filtered.length === 0 && (
-          <Box style={{ flexBasis: '100%', textAlign: 'center', padding: SPACING.xl } as React.CSSProperties}>
-            <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.textMuted, margin: 0 } as React.CSSProperties}>
-              No algorithms found matching your search.
-            </Text>
-          </Box>
-        )}
-      </Flex>
+        <Flex gap={SPACING.md} style={{ marginTop: SPACING.lg, flexWrap: 'wrap' }}>
+          {filtered.map((algo) => (
+            <Box key={algo.id} style={{ flex: '1 1 300px', minWidth: 280 } as React.CSSProperties}>
+              <AlgorithmCard
+                algorithm={algo}
+                onSelect={onSelectAlgorithm}
+              />
+            </Box>
+          ))}
+          {filtered.length === 0 && (
+            <Box style={{ flexBasis: '100%', textAlign: 'center', padding: SPACING.xl } as React.CSSProperties}>
+              <Text as="p" style={{ ...TYPOGRAPHY.body, color: COLORS.inkMuted, margin: 0 } as React.CSSProperties}>
+                No algorithms found matching your search.
+              </Text>
+            </Box>
+          )}
+        </Flex>
+      </Box>
     </Box>
   );
 };

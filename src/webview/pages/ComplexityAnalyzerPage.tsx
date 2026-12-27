@@ -412,7 +412,7 @@ function Chip({ children, color, textColor }: { children: React.ReactNode; color
         padding: '0.25rem 0.75rem',
         borderRadius: RADIUS.md,
         fontSize: '0.85rem',
-        fontWeight: 500,
+        fontWeight: 380,
       } as React.CSSProperties}
     >
       {children}

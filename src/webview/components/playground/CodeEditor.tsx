@@ -143,7 +143,7 @@ export const CodeEditor: FunctionComponent<CodeEditorProps> = ({
         display: 'flex',
         border: `1px solid ${COLORS.border}`,
         borderRadius: RADIUS.md,
-        backgroundColor: '#0b1220',
+        backgroundColor: '#0e0e0e',
         overflow: 'hidden',
         minHeight: 260,
       }}
@@ -154,7 +154,7 @@ export const CodeEditor: FunctionComponent<CodeEditorProps> = ({
           width: 52,
           flexShrink: 0,
           overflow: 'hidden',
-          backgroundColor: '#0f172a',
+          backgroundColor: '#0e0e0e',
           borderRight: `1px solid ${COLORS.border}`,
           paddingTop: 8,
           userSelect: 'none',
@@ -218,8 +218,8 @@ export const CodeEditor: FunctionComponent<CodeEditorProps> = ({
                     borderRadius: 2,
                     backgroundColor: marker === 'error' ? COLORS.error : COLORS.warning,
                     fontSize: '0.55rem',
-                    color: '#0b1220',
-                    fontWeight: 700,
+                    color: '#0e0e0e',
+                    fontWeight: 380,
                     lineHeight: '10px',
                     textAlign: 'center',
                   }}
