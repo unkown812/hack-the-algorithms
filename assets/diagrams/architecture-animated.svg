@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Hack The Algorithms System Architecture Flow">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="220" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Node 1: VS Code Webview -->
+  <rect x="30" y="55" width="180" height="110" rx="10" fill="url(#cardGrad)" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="120" y="95" text-anchor="middle" fill="#58a6ff" font-family="system-ui, sans-serif" font-size="14" font-weight="700">React Webview UI</text>
+  <text x="120" y="118" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">D3 · Recharts · Tailwind</text>
+  <text x="120" y="138" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Visualizer &amp; Playground</text>
+
+  <!-- Node 2: Extension Host -->
+  <rect x="340" y="55" width="180" height="110" rx="10" fill="url(#cardGrad)" stroke="#a371f7" stroke-width="1.5"/>
+  <text x="430" y="95" text-anchor="middle" fill="#a371f7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Extension Host</text>
+  <text x="430" y="118" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">TypeScript · Message Bus</text>
+  <text x="430" y="138" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">State &amp; Context Registry</text>
+
+  <!-- Node 3: Native Engines -->
+  <rect x="650" y="55" width="180" height="110" rx="10" fill="url(#cardGrad)" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="740" y="95" text-anchor="middle" fill="#3fb950" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Core Engines</text>
+  <text x="740" y="118" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">GCC/Clang · GDB · Tracer</text>
+  <text x="740" y="138" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">AI Providers (Ollama/API)</text>
+
+  <!-- Connectors -->
+  <line x1="210" y1="110" x2="340" y2="110" stroke="#30363d" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="520" y1="110" x2="650" y2="110" stroke="#30363d" stroke-width="2" stroke-dasharray="5,5"/>
+
+  <!-- Animated Data Packets -->
+  <circle cy="110" r="5" fill="#58a6ff">
+    <animate attributeName="cx" values="215;335;215" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="110" r="5" fill="#3fb950">
+    <animate attributeName="cx" values="525;645;525" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

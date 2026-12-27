@@ -1,120 +1,270 @@
-# Documentation Suite — Hack The Algorithms (DAA Learning Companion)
+<div align="center">
 
-This folder contains the complete, generated documentation suite for the
-**Hack The Algorithms** Visual Studio Code extension
-(**DAA Learning Companion**, extension id `daa-companion`,
-publisher `ukown812`, version `0.6.4`).
+<img src="./media/icon.png" alt="Hack The Algorithms Logo" width="110" />
 
-The suite is generated from a full reverse engineering of the repository and is
-evidence-based: every claim is traceable to source files, folders, classes,
-functions, APIs, components or workflows that were actually present during the
-analysis. Statements that could not be determined from the code are explicitly
-marked as such.
+<h1 align="center">Hack The Algorithms</h1>
 
-## How to use this suite
+<p align="center">
+  <strong>An Interactive Algorithm Learning, Visualization &amp; Complexity Analysis Companion for Visual Studio Code</strong>
+</p>
 
-- Start with [README.md](./README.md) (this index).
-- For a first-time reader: [01-Project-Overview.md](./01-Project-Overview.md).
-- For decision makers: [02-Executive-Summary.md](./02-Executive-Summary.md).
-- For product scope: [03-Project-Description.md](./03-Project-Description.md) and
-  [04-Business-Requirements-Document-BRD.md](./04-Business-Requirements-Document-BRD.md).
-- For the technical and product specification baseline:
-  [05-Product-Requirements-Document-PRD.md](./05-Product-Requirements-Document-PRD.md),
-  [06-Technical-Requirements-Document-TRD.md](./06-Technical-Requirements-Document-TRD.md).
+<p align="center">
+  Master Data Structures &amp; Algorithms (DAA) directly inside VS Code with real-time step-by-step visualizations, a live C/C++ code playground, empirical complexity benchmarking, GDB debugging, and an AI learning assistant.
+</p>
 
-## Document map
+<p align="center">
+  <a href="https://github.com/unkown812/hack-the-algorithms/releases"><img src="https://img.shields.io/badge/version-1.0.0-58a6ff?style=for-the-badge" alt="Version 1.0.0" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-%5E1.85.0-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code ^1.85.0" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/tests-556%20passed-238636?style=for-the-badge&logo=vitest&logoColor=white" alt="Tests 556 Passed" />
+</p>
 
-| # | Document | Path |
-|---|----------|------|
-| - | Documentation index | `./README.md` |
-| 1 | Project Overview | `./01-Project-Overview.md` |
-| 2 | Executive Summary | `./02-Executive-Summary.md` |
-| 3 | Project Description | `./03-Project-Description.md` |
-| 4 | Business Requirements Document (BRD) | `./04-Business-Requirements-Document-BRD.md` |
-| 5 | Product Requirements Document (PRD) | `./05-Product-Requirements-Document-PRD.md` |
-| 6 | Technical Requirements Document (TRD) | `./06-Technical-Requirements-Document-TRD.md` |
-| 7 | Software Architecture | `./07-Software-Architecture.md` |
-| 8 | System Architecture | `./08-System-Architecture.md` |
-| 9 | Application Architecture | `./09-Application-Architecture.md` |
-| 10 | Frontend Architecture | `./10-Frontend-Architecture.md` |
-| 11 | Backend Architecture | `./11-Backend-Architecture.md` |
-| 12 | Database Design | `./12-Database-Design.md` |
-| 13 | API Documentation | `./13-API-Documentation.md` |
-| 14 | Authentication | `./14-Authentication.md` |
-| 15 | Authorization | `./15-Authorization.md` |
-| 16 | User Flows | `./16-User-Flows.md` |
-| 17 | Business Flows | `./17-Business-Flows.md` |
-| 18 | Data Flows | `./18-Data-Flows.md` |
-| 19 | System Design | `./19-System-Design.md` |
-| 20 | Low-Level Design | `./20-Low-Level-Design.md` |
-| 21 | High-Level Design | `./21-High-Level-Design.md` |
-| 22 | Component Documentation | `./22-Component-Documentation.md` |
-| 23 | Module Documentation | `./23-Module-Documentation.md` |
-| 24 | Codebase Structure | `./24-Codebase-Structure.md` |
-| 25 | Folder Structure | `./25-Folder-Structure.md` |
-| 26 | Environment Configuration | `./26-Environment-Configuration.md` |
-| 27 | Deployment Guide | `./27-Deployment-Guide.md` |
-| 28 | CI/CD | `./28-CICD.md` |
-| 29 | Security | `./29-Security.md` |
-| 30 | Performance | `./30-Performance.md` |
-| 31 | Scalability | `./31-Scalability.md` |
-| 32 | Accessibility | `./32-Accessibility.md` |
-| 33 | SEO | `./33-SEO.md` |
-| 34 | AEO | `./34-AEO.md` |
-| 35 | GEO | `./35-GEO.md` |
-| 36 | Observability | `./36-Observability.md` |
-| 37 | Logging | `./37-Logging.md` |
-| 38 | Monitoring | `./38-Monitoring.md` |
-| 39 | Testing Strategy | `./39-Testing-Strategy.md` |
-| 40 | Manual Test Cases | `./40-Manual-Test-Cases.md` |
-| 41 | Risk Assessment | `./41-Risk-Assessment.md` |
-| 42 | Technical Debt | `./42-Technical-Debt.md` |
-| 43 | Known Issues | `./43-Known-Issues.md` |
-| 44 | Improvement Roadmap | `./44-Improvement-Roadmap.md` |
-| 45 | Future Features | `./45-Future-Features.md` |
-| 46 | Development Guidelines | `./46-Development-Guidelines.md` |
-| 47 | Contribution Guide | `./47-Contribution-Guide.md` |
-| 48 | Coding Standards | `./48-Coding-Standards.md` |
-| 49 | Glossary | `./49-Glossary.md` |
-| 50 | Changelog Summary | `./50-Changelog-Summary.md` |
+<p align="center">
+  <a href="#-getting-started"><strong>Get Started</strong></a> •
+  <a href="#-screenshot-gallery"><strong>Screenshots</strong></a> •
+  <a href="#-architecture"><strong>Architecture</strong></a> •
+  <a href="./docs/USER_GUIDE.md"><strong>Documentation</strong></a> •
+  <a href="https://github.com/unkown812/hack-the-algorithms/issues"><strong>Report Bug</strong></a>
+</p>
 
-## Related repository documentation (source repository)
+<br />
 
-The documentation suite in this folder was generated for the `hack-the-algorithms`
-repository. The repository itself already contains phase-level design documents
-that informed the analysis and should be kept in sync:
+<img src="./marketing-assets/banners/launch/github-readme-banner.png" alt="Hack The Algorithms Banner" width="92%" />
 
-- [`../docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md)
-- [`../docs/VISUALIZATION_ENGINE.md`](../docs/VISUALIZATION_ENGINE.md)
-- [`../docs/PHASE4.md`](../docs/PHASE4.md)
-- [`../docs/PHASE5.md`](../docs/PHASE5.md)
-- [`../docs/PHASE6.md`](../docs/PHASE6.md)
-- [`../docs/PHASE7.md`](../docs/PHASE7.md)
-- [`../docs/PHASE7_REPORT.md`](../docs/PHASE7_REPORT.md)
-- [`../docs/PHASE_8_AUDIT_REPORT.md`](../docs/PHASE_8_AUDIT_REPORT.md)
-- [`../docs/PHASE8_REPORT.md`](../docs/PHASE8_REPORT.md)
-- [`../docs/PRD.md`](../docs/PRD.md)
-- [`../docs/TRD.md`](../docs/TRD.md)
-- [`../docs/ROADMAP.md`](../docs/ROADMAP.md)
-- [`../docs/SECURITY.md`](../docs/SECURITY.md)
-- [`../docs/TESTING.md`](../docs/TESTING.md)
-- [`../docs/USER_GUIDE.md`](../docs/USER_GUIDE.md)
-- [`../docs/DEVELOPMENT.md`](../docs/DEVELOPMENT.md)
-- [`../docs/INSTALLATION.md`](../docs/INSTALLATION.md)
-- [`../docs/RELEASE_GUIDE.md`](../docs/RELEASE_GUIDE.md)
-- [`../docs/TROUBLESHOOTING.md`](../docs/TROUBLESHOOTING.md)
-
-## Final summary report
-
-A consolidated final report for stakeholders, architects and engineers is
-available in [FINAL-REPORT.md](./FINAL-REPORT.md).
+</div>
 
 ---
 
-## Quick navigation
+<h2 align="center">✨ Interactive Product Demo</h2>
 
-- New to the repository? Read: [01-Project-Overview.md](./01-Project-Overview.md), [07-Software-Architecture.md](./07-Software-Architecture.md).
-- Setting up or shipping? Read: [26-Environment-Configuration.md](./26-Environment-Configuration.md), [27-Deployment-Guide.md](./27-Deployment-Guide.md), [28-CICD.md](./28-CICD.md).
-- Evaluating the product? Read: [02-Executive-Summary.md](./02-Executive-Summary.md), [05-Product-Requirements-Document-PRD.md](./05-Product-Requirements-Document-PRD.md).
-- Extending the platform? Read: [42-Technical-Debt.md](./42-Technical-Debt.md), [44-Improvement-Roadmap.md](./44-Improvement-Roadmap.md), [45-Future-Features.md](./45-Future-Features.md).
-- Producing release artifacts? Read: [27-Deployment-Guide.md](./27-Deployment-Guide.md), [50-Changelog-Summary.md](./50-Changelog-Summary.md).
+<p align="center">
+  <em>Step-by-step algorithm execution with live telemetry, complexity tracking, and state transitions.</em>
+</p>
+
+<p align="center">
+  <img src="./assets/demo/visualizer-demo.svg" alt="Hack The Algorithms Interactive Visualizer Demo" width="88%" />
+</p>
+
+---
+
+<h2 align="center">🚀 Core Features</h2>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./marketing-assets/feature-cards/feature-visualizer.png" alt="Algorithm Visualizer" width="100%" />
+      <h3>Algorithm Visualizer</h3>
+      <p align="left">Step-by-step D3-powered animations for sorting, searching, graphs, trees, and dynamic programming with play, pause, and speed controls.</p>
+    </td>
+    <td align="center" width="33%">
+      <img src="./marketing-assets/feature-cards/feature-code-playground.png" alt="Code Playground" width="100%" />
+      <h3>Code Playground</h3>
+      <p align="left">Write, compile, and execute C algorithms directly inside VS Code with integrated GCC/Clang compilation, stdout capture, and GDB tracing.</p>
+    </td>
+    <td align="center" width="33%">
+      <img src="./marketing-assets/feature-cards/feature-complexity-analyzer.png" alt="Complexity Analyzer" width="100%" />
+      <h3>Complexity Analyzer</h3>
+      <p align="left">Measure empirical runtime, operation counts, and Big-O growth curves across varying input sizes using interactive Recharts.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/feature-cards/feature-practice-centre.png" alt="Practice Centre" width="100%" />
+      <h3>Practice Centre</h3>
+      <p align="left">Structured DAA practicals, coding challenges, and interactive quizzes with automated test-case verification and progress tracking.</p>
+    </td>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/feature-cards/feature-ai-assistant.png" alt="AI Learning Assistant" width="100%" />
+      <h3>AI Learning Assistant</h3>
+      <p align="left">Context-aware explanations, pseudocode generation, bug detection, and optimization hints powered by local (Ollama) or cloud LLMs.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">🛠️ Technology Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,tailwind,d3,nodejs,vscode,vitest,c,git,github" alt="Technology Stack" />
+</p>
+
+| Layer | Technologies | Purpose |
+| :--- | :--- | :--- |
+| **Extension Host** | TypeScript 5.7, VS Code API (`^1.85.0`), Node.js | Command orchestration, webview lifecycle, file &amp; workspace integration |
+| **Webview UI** | React 18.3, Tailwind CSS 3.4, Lucide React | Responsive dashboard, playground, practice centre, and AI chat |
+| **Visualization** | D3.js 7.9, Recharts 2.15 | Algorithm state animations and empirical complexity charts |
+| **Execution &amp; Debug** | GCC / Clang, GDB Adapter | Native C compilation, execution, and step-level variable tracing |
+| **Build &amp; Quality** | esbuild 0.24, Vitest 2.0, ESLint 9, Prettier | Fast bundling and automated unit/UI testing |
+
+---
+
+<h2 align="center">📊 Project Statistics &amp; Module Status</h2>
+
+<p align="center">
+  <em>Verified metrics from the repository test suite (<code>npx vitest run</code>: 38 test files, 556 passed, 1 skipped).</em>
+</p>
+
+```mermaid
+pie showData
+    title Automated Test Suite Distribution (557 Total Tests)
+    "Passed Tests" : 556
+    "Skipped Tests" : 1
+```
+
+| Module | Status | Key Capabilities |
+| :--- | :--- | :--- |
+| **Algorithm Library &amp; Visualizer** | ✅ Complete | Interactive step-by-step playback, state inspection, complexity HUD |
+| **Code Playground &amp; Compiler** | ✅ Complete | C compilation, execution runner, input/output streaming |
+| **Complexity Analyzer** | ✅ Complete | Operation counters, empirical benchmarking, comparison charts |
+| **Practice Centre &amp; Quizzes** | ✅ Complete | Practicals, challenge evaluator, question bank, progress persistence |
+| **AI Learning Assistant** | ✅ Complete | Streaming responses, context registry, local Ollama &amp; external providers |
+| **GDB Debugger &amp; Tracer** | ✅ Complete | Breakpoints, variable inspection, execution trace capture |
+
+---
+
+<h2 align="center">🏗️ Architecture</h2>
+
+<p align="center">
+  <img src="./assets/diagrams/architecture-animated.svg" alt="System Architecture Flow" width="88%" />
+</p>
+
+```mermaid
+flowchart LR
+    subgraph Webview["React Webview UI"]
+        UI["Dashboard &amp; Views"]
+        VIZ["D3 Visualizer"]
+        CHARTS["Recharts Analyzer"]
+    end
+
+    subgraph Host["VS Code Extension Host"]
+        BUS["Message Bus"]
+        CTX["Context Registry"]
+        STATE["Progress &amp; Storage"]
+    end
+
+    subgraph Engines["Core Engines"]
+        COMP["C Compiler &amp; Runner"]
+        GDB["GDB Debug Adapter"]
+        AI["AI Providers (Ollama / API)"]
+    end
+
+    Webview <-->|postMessage| Host
+    Host <--> Engines
+```
+
+---
+
+<h2 align="center">📸 Screenshot Gallery</h2>
+
+<h3 align="center">Desktop Workspace</h3>
+
+<p align="center">
+  <img src="./marketing-assets/screenshots/desktop/dashboard.png" alt="Main Dashboard" width="82%" />
+</p>
+<p align="center"><em>Main DAA Companion Dashboard inside Visual Studio Code</em></p>
+
+<p align="center">
+  <img src="./marketing-assets/screenshots/desktop/algorithm-library.png" alt="Algorithm Library" width="82%" />
+</p>
+<p align="center"><em>Categorized Algorithm Library with complexity metadata</em></p>
+
+<details>
+<summary><strong>📂 View All Feature &amp; Mobile Screenshots</strong></summary>
+
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/screenshots/features/algorithm-visualizer.png" alt="Algorithm Visualizer" width="100%" />
+      <p><em>Algorithm Visualizer</em></p>
+    </td>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/screenshots/features/code-playground.png" alt="Code Playground" width="100%" />
+      <p><em>Code Playground</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/screenshots/features/complexity-analyzer.png" alt="Complexity Analyzer" width="100%" />
+      <p><em>Complexity Analyzer</em></p>
+    </td>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/screenshots/features/practice-centre.png" alt="Practice Centre" width="100%" />
+      <p><em>Practice Centre</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/screenshots/features/ai-assistant.png" alt="AI Assistant" width="100%" />
+      <p><em>AI Learning Assistant</em></p>
+    </td>
+    <td align="center" width="50%">
+      <img src="./marketing-assets/screenshots/features/algorithm-detail.png" alt="Algorithm Detail" width="100%" />
+      <p><em>Algorithm Detail View</em></p>
+    </td>
+  </tr>
+</table>
+
+<h4 align="center">Mobile &amp; Compact Views</h4>
+
+<p align="center">
+  <img src="./marketing-assets/screenshots/mobile/dashboard-mobile.png" alt="Dashboard Mobile View" width="36%" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./marketing-assets/screenshots/mobile/visualizer-mobile.png" alt="Visualizer Mobile View" width="36%" />
+</p>
+
+</details>
+
+---
+
+<h2 align="center">⚡ Getting Started</h2>
+
+### Prerequisites
+
+- **Visual Studio Code** `^1.85.0`
+- **Node.js** `>= 18` (for building from source)
+- **GCC / Clang** and **GDB** (optional, for C code compilation and debugging in the Playground)
+- **Ollama** (optional, for local AI assistance at `http://localhost:11434`)
+
+### Installation &amp; Development
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/unkown812/hack-the-algorithms.git
+cd hack-the-algorithms
+
+# 2. Install dependencies
+npm install
+
+# 3. Compile the extension and webview
+npm run compile
+
+# 4. Run the test suite
+npm test
+```
+
+Press `F5` in VS Code to launch the **Extension Development Host**, then open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and run:
+
+- `DAA Companion: Open Dashboard`
+- `DAA Companion: Algorithm Library`
+- `DAA Companion: Code Playground`
+- `DAA Companion: Practice Centre`
+- `DAA Companion: AI Learning Assistant`
+
+---
+
+<h2 align="center">📈 GitHub Repository</h2>
+
+<p align="center">
+  <a href="https://github.com/unkown812/hack-the-algorithms/stargazers"><img src="https://img.shields.io/github/stars/unkown812/hack-the-algorithms?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/unkown812/hack-the-algorithms/network/members"><img src="https://img.shields.io/github/forks/unkown812/hack-the-algorithms?style=social" alt="GitHub Forks" /></a>
+  <a href="https://github.com/unkown812/hack-the-algorithms/issues"><img src="https://img.shields.io/github/issues/unkown812/hack-the-algorithms?style=social" alt="GitHub Issues" /></a>
+</p>
+
+---
+
+<p align="center">
+  Built with ❤️ by <a href="https://github.com/unkown812">ukown812</a> • Licensed under the <a href="./LICENSE">MIT License</a>
+</p>
