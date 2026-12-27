@@ -2,7 +2,7 @@
   "name": "hack-the-algorithms",
   "displayName": "Hack The Algorithms",
   "description": "An interactive algorithm learning and visualization companion for Visual Studio Code.",
-  "version": "0.6.4",
+  "version": "0.5.0",
   "author": "ukown812",
   "publisher": "ukown812",
   "repository": {
@@ -36,6 +36,7 @@
   "main": "./dist/extension.js",
   "activationEvents": [
     "onCommand:daa-companion.openDashboard",
+    "onCommand:daa-companion.openAlgorithmLibrary",
     "onCommand:daa-companion.openPractice",
     "onCommand:daa-companion.openAIAssistant",
     "onCommand:daa-companion.openOnboarding",
@@ -52,12 +53,20 @@
         "title": "DAA Companion: Algorithm Library"
       },
       {
+        "command": "daa-companion.openCodePlayground",
+        "title": "DAA Companion: Code Playground"
+      },
+      {
         "command": "daa-companion.openPractice",
         "title": "DAA Companion: Practice Centre"
       },
       {
         "command": "daa-companion.openAIAssistant",
         "title": "DAA Companion: AI Learning Assistant"
+      },
+      {
+        "command": "daa-companion.openProgress",
+        "title": "DAA Companion: My Progress"
       },
       {
         "command": "daa-companion.openOnboarding",
@@ -111,11 +120,18 @@
     "views": {
       "daa-companion": [
         {
+          "icon": "/media/icon.png",
           "id": "daa-companion.explorer",
           "name": "Algorithm Explorer"
         }
       ]
     },
+    "viewsWelcome": [
+      {
+        "view": "daa-companion.explorer",
+        "contents": "Welcome to Hack the Algorithms!\n\n[Open Dashboard](command:daa-companion.openDashboard)\n[Take the Onboarding Tour](command:daa-companion.openOnboarding)"
+      }
+    ],
     "menus": {
       "editor/context": [
         {
@@ -149,7 +165,7 @@
       ]
     },
     "configuration": {
-      "title": "DAA Companion — AI Assistant",
+      "title": "HACK THE ALGORITHMS — AI Assistant",
       "properties": {
         "daaCompanion.ai.provider": {
           "type": "string",

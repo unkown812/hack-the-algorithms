@@ -1,0 +1,6517 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{01 --- Project Overview}\label{project-overview}
+
+\subsection{Purpose}\label{purpose}
+
+To provide a complete, evidence-based map of the
+\texttt{hack-the-algorithms} repository: what the product is, what it
+contains, how it is structured and how it is built.
+
+\subsection{Overview}\label{overview}
+
+The \texttt{hack-the-algorithms} repository implements \textbf{Hack The
+Algorithms}, also published as the \textbf{DAA (Design and Analysis of
+Algorithms) Learning Companion}, an interactive algorithm learning and
+visualization extension for Visual Studio Code.
+
+The extension is written in TypeScript and ships two esbuild bundles:
+
+\begin{itemize}
+\tightlist
+\item
+  an extension host bundle (\texttt{src/extension/**}) executed by the
+  VS Code extension host as CommonJS (\texttt{dist/extension.js},
+  \texttt{external:\ {[}\textquotesingle{}vscode\textquotesingle{}{]}}),
+  and
+\item
+  a webview React bundle (\texttt{src/webview/App.tsx}) executed in the
+  VS Code webview runtime as an IIFE (\texttt{dist/webview.js}).
+\end{itemize}
+
+All algorithm content, references and tests ship inside the extension;
+no backend service, database or cloud account is required at runtime.
+
+\subsection{Detailed Sections}\label{detailed-sections}
+
+\subsubsection{1.1 Product identity}\label{product-identity}
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Attribute & Value \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Repository & \texttt{github.com/ukown812/hack-the-algorithms} \\
+Extension id & \texttt{daa-companion} \\
+Display name & Hack The Algorithms \\
+Version & \texttt{0.6.4} \\
+Publisher & \texttt{ukown812} \\
+License & MIT \\
+VS Code engine & \texttt{\^{}1.85.0} \\
+Categories & Education, Visualization, Programming Languages \\
+Subject & Design and Analysis of Algorithms (DAA) \\
+Languages shipped & C (implementation, reference material) \\
+\end{longtable}
+
+\subsubsection{1.2 Repository contents (source
+inventory)}\label{repository-contents-source-inventory}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Area
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Folder
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Notes
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Extension host & \texttt{src/extension/} & Entry point, command
+registration, panels, message routing, services \\
+Core engine & \texttt{src/core/} & Algorithms, visualization,
+complexity, execution, compiler, debugging, AI, practice content \\
+Shared contracts & \texttt{src/shared/} & Constants, types and utilities
+reused by host and webview \\
+Webview UI & \texttt{src/webview/} & React pages, components, hooks,
+services, types, utils, design tokens \\
+Tests & \texttt{tests/unit/}, \texttt{test/} & Vitest unit suite and VS
+Code extension test harness \\
+Build output & \texttt{dist/} & esbuild artifacts (generated) \\
+Documentation & \texttt{docs/} & Phase-level design documents and
+source-repo docs \\
+\end{longtable}
+
+Source size metrics (TypeScript + TSX lines, excluding generated
+\texttt{dist/}, \texttt{node\_modules/} and \texttt{.git/}):
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/} --- approximately \textbf{24.7k LOC}
+\item
+  \texttt{src/webview/} --- approximately \textbf{14.7k LOC}
+\item
+  \texttt{src/extension/} --- approximately \textbf{2.1k LOC}
+\item
+  \texttt{src/shared/} --- approximately \textbf{341 LOC}
+\item
+  Repository-wide \texttt{src/} total --- approximately \textbf{41.9k
+  LOC}
+\end{itemize}
+
+The extension currently contains \textbf{252 source files} (178
+TypeScript, 67 TSX) under \texttt{src/}.
+
+\subsubsection{1.3 Feature phases}\label{feature-phases}
+
+The product is developed in incremental phases, each shipped and
+documented in the repository changelog:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Phase 1} --- Dashboard, algorithm library, algorithm detail
+  pages, Activity Bar explorer.
+\item
+  \textbf{Phase 2} --- Reusable deterministic visualization engine, step
+  playback, sorting/searching visualizations, array renderer, input
+  playground, variable inspector, pseudocode synchronization, complexity
+  indicators, execution explanations.
+\item
+  \textbf{Phase 3} --- University-style C DAA practicals (binary search,
+  insertion sort, Kruskal, fractional knapsack, min/max, Floyd-Warshall,
+  Bellman-Ford, 8-queens, 15-puzzle, Rabin-Karp).
+\item
+  \textbf{Phase 4} --- Complexity analyzer, instrumented operation
+  counting, space analysis, performance lab, algorithm comparison,
+  explanation engine, reports (Markdown/CSV/JSON), learning content.
+\item
+  \textbf{Phase 5} --- C code playground: GCC toolchain detection,
+  compilation with diagnostics, local execution engine, console, stdin
+  panel, GDB debugging, source derived tracing, test cases, reference
+  implementation comparison, starter templates, saved programs and
+  history.
+\item
+  \textbf{Phase 6} --- Practice centre: curated question bank, quizzes,
+  code output prediction, find-the-error, complexity challenges, coding
+  challenges with automated hidden test evaluation, practicals, mock
+  exams, viva, progress dashboard, revision recommendations, bookmarks,
+  local progress store.
+\item
+  \textbf{Phase 7} --- AI Learning Assistant (offline local knowledge
+  base, OpenAI, Gemini; seven explanation modes; algorithm tutor; code
+  explainer; debugging assistant; complexity tutor; visualization
+  assistant; practical/viva assistant; question generator; learning
+  advisor; privacy consent model; secret storage). 7.1 --- Streaming
+  answers, semantic retrieval, local model provider (Ollama compatible),
+  automatic context binding, generated-question review workflow. 7.2 ---
+  Completion pass of the assistant (practice tools, learning plan,
+  follow-up tasks, context truncation reporting, settings exposure). 8
+  --- Release readiness remediation (deep links, library navigation,
+  shared theme, security hardening, dead-control fixes), onboarding
+  (seven-module learning path), unified navigation (\texttt{AppHeader}),
+  accessibility/performance fixes, CI/CD workflows, final release close
+  documentation.
+\end{enumerate}
+
+\subsubsection{1.4 Entry points and
+commands}\label{entry-points-and-commands}
+
+Activation events and contributed commands
+(\texttt{src/extension/commands/index.ts}, \texttt{package.json}
+\texttt{contributes}):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Command ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Title
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{daa-companion.openDashboard} & DAA Companion: Open Dashboard \\
+\texttt{daa-companion.openAlgorithmLibrary} & DAA Companion: Algorithm
+Library \\
+\texttt{daa-companion.openPractice} & DAA Companion: Practice Centre \\
+\texttt{daa-companion.openAIAssistant} & DAA Companion: AI Learning
+Assistant \\
+\texttt{daa-companion.openOnboarding} & DAA Companion: Onboarding \\
+\texttt{daa-companion.ai.explainSelection} & DAA AI: Explain Selected
+Code \\
+\texttt{daa-companion.ai.explainFunction} & DAA AI: Explain This
+Function \\
+\texttt{daa-companion.ai.generatePseudocode} & DAA AI: Generate
+Pseudocode \\
+\texttt{daa-companion.ai.findBugs} & DAA AI: Find Potential Bugs \\
+\texttt{daa-companion.ai.suggestImprovements} & DAA AI: Suggest
+Improvements \\
+\texttt{daa-companion.ai.explainComplexity} & DAA AI: Explain
+Complexity \\
+\texttt{daa-companion.ai.generateDocumentation} & DAA AI: Generate
+Documentation \\
+\end{longtable}
+
+Views: activity bar container \texttt{daa-companion}, view
+\texttt{daa-companion.explorer} (\textbf{Algorithm Explorer}).
+
+\subsubsection{1.5 Build and quality
+commands}\label{build-and-quality-commands}
+
+From \texttt{package.json} scripts and CI workflows:
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{npm\ run\ compile} → \texttt{node\ esbuild.js}
+\item
+  \texttt{npm\ run\ watch} → \texttt{node\ esbuild.js\ -\/-watch}
+\item
+  \texttt{npm\ run\ check-types} → \texttt{tsc\ -\/-noEmit}
+\item
+  \texttt{npm\ run\ lint} → \texttt{eslint\ src\ -\/-ext\ .ts,.tsx}
+\item
+  \texttt{npm\ run\ test} → \texttt{vitest\ run}
+\item
+  \texttt{npm\ run\ package} → \texttt{vsce\ package}
+\end{itemize}
+
+CI (\texttt{.github/workflows/ci.yml}): checkout → Node 22 →
+\texttt{npm\ ci} → type check → lint → compile → unit tests.
+
+\subsection{Code References}\label{code-references}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json} --- extension manifest, contributes, engine,
+  scripts, dependencies.
+\item
+  \texttt{src/extension/extension.ts} --- extension entry point and
+  activation.
+\item
+  \texttt{src/extension/commands/index.ts} --- command registration and
+  webview routing.
+\item
+  \texttt{src/webview/App.tsx} --- webview view state machine and page
+  composition.
+\item
+  \texttt{src/shared/constants/index.ts} --- command ids, message
+  protocols, categories.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{./02-Executive-Summary.md},
+  \texttt{./03-Project-Description.md},
+  \texttt{./07-Software-Architecture.md},
+  \texttt{./08-System-Architecture.md},
+  \texttt{./24-Codebase-Structure.md},
+  \texttt{./25-Folder-Structure.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies}
+
+\begin{itemize}
+\tightlist
+\item
+  TypeScript 5.7, React 18.3, esbuild, VS Code Extension API
+  \texttt{\^{}1.85.0}.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep phase documentation and this suite aligned during future
+  releases.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements}
+
+\begin{itemize}
+\tightlist
+\item
+  Add more algorithms (graph, DP, greedy) to the registry as
+  visualizations mature.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json},
+\texttt{src/extension/extension.ts},
+\texttt{src/extension/commands/index.ts}, \texttt{src/webview/App.tsx},
+\texttt{src/shared/constants/index.ts},
+\texttt{src/core/algorithms/registry.ts}, \texttt{CHANGELOG.md},
+\texttt{.github/workflows/*.yml}.
+
+\section{02 --- Executive Summary}\label{executive-summary}
+
+\subsection{Purpose}\label{purpose-1}
+
+To give decision-makers (engineering leadership, product owners,
+investors and stakeholders) a concise but complete summary of the Hack
+The Algorithms repository: what was built, how it is built, and where it
+stands.
+
+\subsection{Overview}\label{overview-1}
+
+The Hack The Algorithms repository is a single-repository,
+single-extension product: an educational Visual Studio Code extension
+that teaches design and analysis of algorithms through interactive
+visualization, local C execution, complexity analysis and an AI-assisted
+tutor.
+
+\textbf{Core philosophy:} \emph{Learn → Understand → Visualize →
+Implement → Analyze → Practice.}
+
+The product is delivered as one installable VS Code extension
+(\texttt{daa-companion}, v\texttt{0.6.4}) that contains:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  An interactive dashboard and algorithm library.
+\item
+  Deterministic algorithm visualizations with step playback.
+\item
+  A C code playground with real local GCC compilation, execution,
+  debugging (GDB) and test-case evaluation.
+\item
+  A complexity analysis and performance lab.
+\item
+  A practice centre (questions, quizzes, challenges, practicals, mock
+  exams, viva, progress).
+\item
+  An AI learning assistant with offline/local-first providers,
+  streaming, semantic retrieval and privacy controls.
+\end{enumerate}
+
+There is no mandatory backend: the learning content and progress data
+are stored locally (VS Code global/workspace state and SecretStorage),
+while the AI assistant can optionally use OpenAI or Gemini or a local
+model server.
+
+\subsection{Detailed Sections}\label{detailed-sections-1}
+
+\subsubsection{2.1 Repository at a glance}\label{repository-at-a-glance}
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Aspect & Value \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Type & VS Code extension (Education / Visualization) \\
+Language & TypeScript 5.7 (strict) \\
+UI framework & React 18.3 \\
+Host runtime & VS Code Extension API \texttt{\^{}1.85.0} \\
+Build tool & esbuild (dual bundle) \\
+UI state & React hooks + design tokens (no external store) \\
+Local persistence & VS Code global/workspace state, SecretStorage \\
+Content & Algorithm registry, C code data, question banks, prompts \\
+\end{longtable}
+
+\subsubsection{2.2 Feature summary by
+phase}\label{feature-summary-by-phase}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Phase
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deliverable
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Status
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Dashboard, library, detail, Activity Bar explorer & Complete \\
+2 & Visualization engine, playback, sorting/searching renderers &
+Complete \\
+3 & C DAA practicals & Complete \\
+4 & Complexity analyzer, counters, benchmarks, reports, learning content
+& Complete \\
+5 & C playground: compile/run/debug/tests & Complete \\
+6 & Practice centre, quizzes, challenges, progress & Complete \\
+7 & AI assistant, tutors, privacy-first providers & Complete \\
+7.1 & Streaming, semantic retrieval, local LLM, review workflow &
+Complete \\
+7.2 & Assistant completion pass, learning plan, follow-ups & Complete \\
+8 & Release readiness, onboarding, navigation, accessibility, CI/CD,
+release close & Complete \\
+\end{longtable}
+
+\subsubsection{2.3 Key engineering
+metrics}\label{key-engineering-metrics}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Metric
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Value
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Source LOC (approx.) & 41,858 (\texttt{src/}), distribution: core 24,701
+/ webview 14,723 / extension 2,093 / shared 341 \\
+Source files & 252 (178 \texttt{.ts}, 67 \texttt{.tsx}) \\
+Core modules (top-level \texttt{src/core/} areas) & \textasciitilde30 \\
+Webview pages & 15 \\
+Webview components & 51 \\
+AI provider implementations & 4 (LocalKnowledgeProvider,
+LocalLLMProvider, OpenAIProvider, GeminiProvider) \\
+Algorithms in registry & 8 (5 sorting, 2 searching) \\
+Algorithm categories declared & 8 \\
+Curated questions & 79 (ten categories) \\
+Coding challenges & 23 \\
+Practicals / mock exams / viva & 10 practicals, mock exams, 27 viva
+questions \\
+Unit tests & 37 vitest files under \texttt{tests/unit/} plus VS Code
+harness tests in \texttt{test/} \\
+CI workflows & 3 (\texttt{ci.yml}, \texttt{test.yml},
+\texttt{release.yml}) \\
+\end{longtable}
+
+\subsubsection{2.4 Architecture summary}\label{architecture-summary}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Two-process product:} VS Code extension host (Node) +
+  in-webview React UI.
+\item
+  \textbf{Communication:} single WebviewMessage postMessage protocol
+  typed in \texttt{src/shared/constants/index.ts}
+  (\texttt{WEBVIEW\_MESSAGE\_TYPES}, \texttt{PLAYGROUND\_MESSAGES},
+  \texttt{PRACTICE\_MESSAGES}, \texttt{AI\_MESSAGES}) plus dedicated
+  AI/editor/playback messages.
+\item
+  \textbf{Computation location:} deterministic analytics (Phase 4) and
+  process work (Phase 5) run inside the extension host to avoid blocking
+  the UI thread; benchmark timing describes the instrumented TypeScript
+  execution, not native C output.
+\end{itemize}
+
+\subsubsection{2.5 Business value}\label{business-value}
+
+\begin{itemize}
+\tightlist
+\item
+  Turns abstract algorithm theory into observable, step-level behavior.
+\item
+  Closes the loop from theory → visualization → C implementation →
+  automated testing → practice → feedback.
+\item
+  Offline-first learning content; AI is optional and privacy-gated.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-1}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{src/extension/extension.ts},
+  \texttt{src/webview/App.tsx},
+  \texttt{src/core/algorithms/registry.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-1}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./01-Project-Overview.md}{01-Project-Overview},
+  \href{./05-Product-Requirements-Document-PRD.md}{05-Product-Requirements-Document-PRD.md},
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-1}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code \texttt{\^{}1.85.0}, Node 18 target, TypeScript 5.7, React
+  18.3.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-1}
+
+\begin{itemize}
+\tightlist
+\item
+  Adopt this executive summary as the canonical one-page product
+  narrative for marketplace listing and investor updates.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-1}
+
+\begin{itemize}
+\tightlist
+\item
+  Expand registry beyond sorting/searching (graphs, DP, greedy, string
+  matching).
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json},
+\texttt{src/extension/extension.ts}, \texttt{src/webview/App.tsx},
+\texttt{src/shared/constants/index.ts},
+\texttt{src/core/algorithms/registry.ts}, \texttt{CHANGELOG.md}.
+
+\textbf{Unable to determine from repository:} exact market/user metrics
+(adoption, retention) --- none were part of the repository.
+
+\section{03 --- Project Description}\label{project-description}
+
+\subsection{Purpose}\label{purpose-2}
+
+To describe the project, its purpose, scope, stakeholders and evolution
+in narrative form.
+
+\subsection{Overview}\label{overview-2}
+
+Hack The Algorithms is an educational VS Code extension that helps
+students understand, visualize, implement and analyze algorithms for
+Design and Analysis of Algorithms (DAA) directly inside the editor.
+
+The user journey implemented by the repository is:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Learn --- read curated theory, pseudocode and complexity content.
+\item
+  Understand --- visualize an algorithm step by step.
+\item
+  Implement --- write C code in the embedded playground and compile/run
+  it locally.
+\item
+  Analyze --- inspect instrumented operation counts, benchmarks, space
+  usage.
+\item
+  Practice --- answer questions, quizzes, coding challenges, practicals,
+  viva.
+\item
+  Receive AI guidance --- optional, privacy-gated, provider-agnostic.
+\end{enumerate}
+
+\subsection{Detailed Sections}\label{detailed-sections-2}
+
+\subsubsection{3.1 Problem statement}\label{problem-statement}
+
+Students of algorithms often rely on static pseudocode or textbook
+descriptions and never observe how state evolves. This creates a gap
+between theoretical complexity classes and practical implementation
+behavior.
+
+\subsubsection{3.2 Solution}\label{solution}
+
+The extension bridges theory and practice inside the editor:
+deterministic visual traces, real C execution through local GCC,
+source-mapped debugging through GDB, instrumented complexity counting
+and a practice/assessment loop.
+
+\subsubsection{3.3 Scope}\label{scope}
+
+\textbf{In scope:} dashboard, algorithm library and detail views;
+visualization (sorting, searching); complexity analysis (theoretical,
+instrumented, measured); C playground (compile, run, debug, test,
+templates, history); practice centre (questions, quizzes, challenges,
+practicals, mock exams, viva, progress); AI assistant (offline +
+external providers).
+
+\textbf{Out of scope (as implemented):} native C compilation by the
+webview (all process work happens in the host), cloud content services,
+user accounts, and multi-user collaboration.
+
+\subsubsection{3.4 Stakeholders}\label{stakeholders}
+
+\begin{itemize}
+\tightlist
+\item
+  Students learning DAA.
+\item
+  Educators (content is C-based, university practical oriented).
+\item
+  The maintainer/development team (phased delivery).
+\item
+  VS Code marketplace users.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-2}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{README.md}, \texttt{CHANGELOG.md}, \texttt{docs/PHASE*.md}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-2}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./01-Project-Overview.md}{01-Project-Overview.md},
+  \href{./04-Business-Requirements-Document-BRD.md}{04-BRD.md},
+  \href{./05-Product-Requirements-Document-PRD.md}{05-PRD.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-2}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code extension host runtime.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-2}
+
+\begin{itemize}
+\tightlist
+\item
+  Maintain the phase-based narrative when extending.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-2}
+
+\begin{itemize}
+\tightlist
+\item
+  Publish a web companion for remote/collaborative learning.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{README.md}, \texttt{CHANGELOG.md},
+\texttt{docs/PHASE3.md}, \texttt{src/}.
+
+\textbf{Unable to determine from repository:} the actual stakeholder
+registry and business KPI baselines.
+
+\section{04 --- Business Requirements Document
+(BRD)}\label{business-requirements-document-brd}
+
+\subsection{Purpose}\label{purpose-3}
+
+To capture the business requirements of the Hack The Algorithms product
+in a formal, testable form derived from the repository analysis.
+
+\subsection{Overview}\label{overview-3}
+
+This BRD translates the observed product intent (algorithm learning
+loop) into business requirements. It is complemented by the PRD
+(\href{./05-Product-Requirements-Document-PRD.md}{05-Product-Requirements-Document-PRD.md})
+and the TRD
+(\href{./06-Technical-Requirements-Document-TRD.md}{06-Technical-Requirements-Document-TRD.md}).
+
+\subsection{Detailed Sections}\label{detailed-sections-3}
+
+\subsubsection{4.1 Business objectives}\label{business-objectives}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Improve algorithm learning outcomes by making execution observable.
+\item
+  Close the theory-practice gap through local C execution and testing.
+\item
+  Provide offline-capable learning assets (privacy-first AI).
+\item
+  Increase engagement through practice, quizzes, challenges and progress
+  tracking.
+\end{enumerate}
+
+\subsubsection{4.2 Business requirements}\label{business-requirements}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Requirement
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Category
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+BR-1 & The product shall provide interactive algorithm visualizations. &
+Functional & Phase 2 \\
+BR-2 & The product shall support deterministic step-by-step execution. &
+Functional & Phase 2 \\
+BR-3 & The product shall allow users to compile and run C code locally.
+& Functional & Phase 5 \\
+BR-4 & The product shall provide theoretical complexity analysis. &
+Functional & Phase 4 \\
+BR-5 & The product shall provide instrumented operation counting. &
+Functional & Phase 4 \\
+BR-6 & The product shall provide performance benchmarking. & Functional
+& Phase 4 \\
+BR-7 & The product shall provide practice assessments (questions,
+quizzes, challenges, practicals, viva). & Functional & Phase 6 \\
+BR-8 & The product shall offer an AI tutor with local and external
+providers. & Functional & Phase 7 \\
+BR-9 & The product shall store learning progress locally. &
+Non-functional / Functional & Phase 6 \\
+\end{longtable}
+
+\subsubsection{4.3 Non-functional business
+requirements}\label{non-functional-business-requirements}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Usability:} Zero-install usage for users with GCC installed;
+  otherwise a clear diagnostic message (\texttt{GET\_COMPILER\_STATUS} /
+  compiler status flow).
+\item
+  \textbf{Privacy:} Learning progress and AI context must not leave the
+  machine without explicit consent
+  (\texttt{daaCompanion.ai.allowExternalContext}).
+\item
+  \textbf{Reliability:} Benchmark and comparison runs must be
+  cancellable and timeout-bounded.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-3}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/complexity/**}, \texttt{src/core/playground/**},
+  \texttt{src/core/practice/**}, \texttt{src/core/ai/**},
+  \texttt{src/shared/constants/index.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-3}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./05-Product-Requirements-Document-PRD.md}{05-PRD},
+  \href{./06-Technical-Requirements-Document-TRD.md}{06-TRD},
+  \href{./41-Risk-Assessment.md}{41-Risk-Assessment.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-3}
+
+\begin{itemize}
+\tightlist
+\item
+  Local C toolchain (GCC / MSYS2 / MinGW / TDM / Strawberry / Xcode CLT
+  / build-essential).
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-3}
+
+\begin{itemize}
+\tightlist
+\item
+  Convert BRD categories into acceptance criteria in the PRD.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-3}
+
+\begin{itemize}
+\tightlist
+\item
+  Expand business coverage to collaborative learning features.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{CHANGELOG.md}, \texttt{src/core/**},
+\texttt{package.json}.
+
+\textbf{Unable to determine from repository:} formal business KPI
+baselines, pricing, or compliance certifications.
+
+\section{05 --- Product Requirements Document
+(PRD)}\label{product-requirements-document-prd}
+
+\subsection{Purpose}\label{purpose-4}
+
+To define the product requirements of the Hack The Algorithms extension,
+derived exclusively from repository analysis.
+
+\subsection{Overview}\label{overview-4}
+
+This PRD captures the vision, scope, requirements and acceptance
+criteria of the product. Related documents: BRD
+(\texttt{04-Business-Requirements-Document-BRD.md}), TRD
+(\texttt{06-Technical-Requirements-Document-TRD.md}), Software
+Architecture (\texttt{07-Software-Architecture.md}).
+
+\subsection{Detailed Sections}\label{detailed-sections-4}
+
+\subsubsection{5.1 Vision}\label{vision}
+
+Enable computer science students to \textbf{learn, understand,
+visualize, implement, analyze and practice} algorithms for Design and
+Analysis of Algorithms directly inside Visual Studio Code, closing the
+gap between theoretical complexity and practical implementation
+behavior.
+
+\subsubsection{5.2 Problem statement}\label{problem-statement-1}
+
+Algorithm education frequently remains at the level of static
+pseudocode: students read complexity classes but never observe how
+arrays, pointers or state evolve during execution. Benchmark numbers are
+consequently disconnected from implementation reality.
+
+\subsubsection{5.3 Goals and objectives}\label{goals-and-objectives}
+
+\begin{itemize}
+\tightlist
+\item
+  Make execution observable at instruction granularity.
+\item
+  Measure complexity with instrumented, reproducible operation counts.
+\item
+  Provide a full practice loop (learn → visualize → implement → test →
+  practice).
+\item
+  Offer an AI tutor that is privacy-first and provider-agnostic.
+\end{itemize}
+
+\subsubsection{5.4 Target users and
+personas}\label{target-users-and-personas}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{P1 --- Self-directed student:} wants quick conceptual
+  understanding.
+\item
+  \textbf{P2 --- Course-assisted student:} follows a university DAA
+  practical sequence.
+\item
+  \textbf{P3 --- Educator:} may reuse reference implementations and
+  practicals.
+\end{itemize}
+
+\subsubsection{5.5 Success metrics and
+KPIs}\label{success-metrics-and-kpis}
+
+Unable to determine from repository: quantitative adoption/retention
+KPIs were not recorded in the codebase. Proposed KPIs grounded in the
+product: visualization usage rate, quiz/challenge completion rate,
+time-to-accepted-coding-solution, AI usage rate.
+
+\subsubsection{5.6 Features}\label{features}
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Feature area & Requirement summary \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Dashboard \& library & Phase 1 \\
+Visualization & Phase 2 \\
+Practical reference material & Phase 3 \\
+Complexity suite & Phase 4 \\
+Code playground \& debugging & Phase 5 \\
+Practice centre & Phase 6 \\
+AI assistant & Phase 7--7.2 \\
+Release hardening & Phase 8 \\
+\end{longtable}
+
+\subsubsection{5.7 Functional
+requirements}\label{functional-requirements}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Requirement
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Phase
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+FR-1 & The user shall browse algorithm entries by category. & 1 \\
+FR-2 & The user shall open an algorithm detail page with theory,
+pseudocode, C code, complexities. & 1 \\
+FR-3 & The visualizer shall generate deterministic execution traces. &
+2 \\
+FR-4 & The visualizer shall support playback controls and state
+highlighting. & 2 \\
+FR-5 & The analyzer shall separate THEORETICAL / INSTRUMENTED /
+ESTIMATED / MEASURED values. & 4 \\
+FR-6 & The playground shall compile C via locally detected GCC and
+surface diagnostics. & 5 \\
+FR-7 & The playground shall run programs with timeouts, cancellation and
+output caps. & 5 \\
+FR-8 & The debugger shall support GDB machine interface sessions. & 5 \\
+FR-9 & The practice centre shall support MCQs, quizzes, output
+prediction, find-the-error, complexity challenges, coding challenges. &
+6 \\
+FR-10 & The AI assistant shall support local, local-llm, OpenAI and
+Gemini providers. & 7 \\
+FR-11 & The AI assistant shall support streaming, retrieval, follow-ups
+and conversation controls. & 7.1 \\
+FR-12 & The AI assistant shall implement consent-gated context transfer.
+& 7 \\
+\end{longtable}
+
+\subsubsection{5.8 Non-functional
+requirements}\label{non-functional-requirements}
+
+\begin{itemize}
+\tightlist
+\item
+  Offline operation for learning content and local provider.
+\item
+  No credential persistence outside VS Code SecretStorage.
+\item
+  Webview CSP with per-load nonce.
+\item
+  Timeout for AI requests and benchmark runs.
+\end{itemize}
+
+\subsubsection{5.9 Acceptance criteria}\label{acceptance-criteria}
+
+From the Phase 8 release readiness remediation and acceptance
+documentation: deep links queued until webview readiness; dashboard
+theme follows VS Code theme; CSP uses per-load random nonce; navigation
+landmark and \texttt{aria-current}; windowed step timeline (30 steps);
+onboarding module tests.
+
+\subsubsection{5.10 Constraints, dependencies, milestones, assumptions,
+future scope, open
+questions}\label{constraints-dependencies-milestones-assumptions-future-scope-open-questions}
+
+\begin{itemize}
+\tightlist
+\item
+  Constraints: VS Code extension host runtime, local C toolchain.
+\item
+  Milestones: Phase 1 through Phase 8 releases (v0.1.0 → v0.6.4).
+\item
+  Assumptions: GCC toolchain installed for execution features.
+\item
+  Future scope: graph/DP/greedy visualizations, web companion.
+\item
+  Open questions: external hosting strategy, public content ingestion.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{CHANGELOG.md}, \texttt{docs/PHASE*.md},
+\texttt{src/core/**}.
+
+\textbf{Unable to determine from repository:} legal/compliance
+requirements and market metrics.
+
+\subsection{Code References}\label{code-references-4}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{CHANGELOG.md}, \texttt{docs/PHASE*.md}, \texttt{src/core/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-4}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./04-Business-Requirements-Document-BRD.md}{04-Business-Requirements-Document-BRD.md},
+  \href{./06-Technical-Requirements-Document-TRD.md}{06-Technical-Requirements-Document-TRD.md},
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-4}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code extension host runtime.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-4}
+
+\begin{itemize}
+\tightlist
+\item
+  Convert BRD categories into acceptance criteria in the TRD.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-4}
+
+\begin{itemize}
+\tightlist
+\item
+  Expand product scope to collaborative learning features.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{CHANGELOG.md}, \texttt{docs/PHASE*.md},
+\texttt{src/core/**}.
+
+\textbf{Unable to determine from repository:} legal/compliance
+requirements and market metrics.
+
+\section{06 --- Technical Requirements Document
+(TRD)}\label{technical-requirements-document-trd}
+
+\subsection{Purpose}\label{purpose-5}
+
+To define the technical requirements, framework choices and engineering
+standards for the Hack The Algorithms repository.
+
+\subsection{Overview}\label{overview-5}
+
+The TRD is the technical counterpart of the PRD. Related: PRD
+(\texttt{05-Product-Requirements-Document-PRD.md}), Software
+Architecture (\texttt{07-Software-Architecture.md}), Backend
+Architecture (\texttt{11-Backend-Architecture.md}).
+
+\subsection{Detailed Sections}\label{detailed-sections-5}
+
+\subsubsection{6.1 Architecture and infrastructure
+requirements}\label{architecture-and-infrastructure-requirements}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code extension host + webview React architecture.
+\item
+  esbuild dual-context build producing \texttt{dist/extension.js} (CJS,
+  node18, external \texttt{vscode}) and \texttt{dist/webview.js} (IIFE,
+  browser, es2020, automatic JSX).
+\item
+  Strict TypeScript (\texttt{strict}, \texttt{noUnusedLocals},
+  \texttt{noUnusedParameters}, \texttt{noEmitOnError}).
+\end{itemize}
+
+\subsubsection{6.2 Framework and library
+choices}\label{framework-and-library-choices}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Requirement
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Choice
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Evidence
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Language & TypeScript 5.7 & \texttt{package.json},
+\texttt{tsconfig.json} \\
+UI & React 18.3 & \texttt{package.json}, \texttt{src/webview/App.tsx} \\
+State & React hooks/context-level state &
+\texttt{src/webview/hooks/*} \\
+Styling & Design tokens + inline styles via
+\texttt{src/webview/components/Theme.ts} & token module \\
+Charts & recharts & declared (see §Technical Debt --- usage) \\
+Diagrams & d3 & declared (see §Technical Debt --- usage) \\
+\end{longtable}
+
+\subsubsection{6.3 API design
+requirements}\label{api-design-requirements}
+
+\begin{itemize}
+\tightlist
+\item
+  Message protocol typed in \texttt{src/shared/constants/index.ts}:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{WEBVIEW\_MESSAGE\_TYPES}: \texttt{LOAD\_ALGORITHMS},
+    \texttt{LOAD\_ALGORITHM\_DETAIL}, \texttt{OPEN\_ALGORITHM},
+    \texttt{SEARCH\_ALGORITHMS}, \texttt{FILTER\_BY\_CATEGORY},
+    \texttt{REQUEST\_PRACTICAL\_FILE}
+  \item
+    \texttt{PLAYGROUND\_MESSAGES}, \texttt{PRACTICE\_MESSAGES},
+    \texttt{AI\_MESSAGES} grouped enums with webview→host and
+    host→webview payloads.
+  \end{itemize}
+\item
+  Handshake: webview posts \texttt{DAA\_WEBVIEW\_READY} and requests
+  data via \texttt{GET\_ALGORITHMS} / \texttt{GET\_ALGORITHM\_DETAIL};
+  host answers \texttt{ALGORITHMS\_DATA} / \texttt{ALGORITHM\_DETAIL};
+  deep links via \texttt{OPEN\_VIEW}.
+\end{itemize}
+
+\subsubsection{6.4 Database requirements}\label{database-requirements}
+
+No external database; local persistence via VS Code \texttt{globalState}
+/ \texttt{workspaceState} (learning data) and SecretStorage (AI
+credentials), versioned with \texttt{LEARNING\_DATA\_VERSION\ =\ 1} and
+\texttt{DataMigrationService}.
+
+\subsubsection{6.5 Authentication and authorization
+requirements}\label{authentication-and-authorization-requirements}
+
+\begin{itemize}
+\tightlist
+\item
+  AI credentials: VS Code SecretStorage only; never webview, workspace
+  files or logs.
+\item
+  External context consent flag:
+  \texttt{daaCompanion.ai.allowExternalContext}.
+\end{itemize}
+
+\subsubsection{6.6 Performance, security, maintainability
+requirements}\label{performance-security-maintainability-requirements}
+
+\begin{itemize}
+\tightlist
+\item
+  Benchmark runs: warm-up, repeated trials, output validation,
+  cancellation, timeouts, per-algorithm input limits.
+\item
+  Webview CSP:
+  \texttt{default-src\ \textquotesingle{}none\textquotesingle{};\ style-src\ \textquotesingle{}self\textquotesingle{}\ \textquotesingle{}unsafe-inline\textquotesingle{};\ script-src\ \textquotesingle{}nonce-…\textquotesingle{};\ img-src\ \textquotesingle{}self\textquotesingle{}\ data:}
+  with per-load random nonce.
+\item
+  Process isolation: no shell execution, unique temp working dirs,
+  output caps, argument validation.
+\end{itemize}
+
+\subsubsection{6.7 Testing strategy
+requirement}\label{testing-strategy-requirement}
+
+Vitest unit suite (\texttt{tests/unit/**}) + VS Code test harness
+(\texttt{test/**}).
+
+\subsubsection{6.8 DevOps / CI
+requirements}\label{devops-ci-requirements}
+
+Three workflows: \texttt{ci.yml} (typecheck, lint, compile, test),
+\texttt{test.yml} (plus VSIX packaging validation), \texttt{release.yml}
+(validate → publish to marketplace on release).
+
+\subsection{Code References}\label{code-references-5}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{tsconfig.json}, \texttt{esbuild.js},
+  \texttt{vitest.config.ts}, \texttt{.github/workflows/*}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-5}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md},
+  \href{./10-Frontend-Architecture.md}{10-Frontend-Architecture.md},
+  \href{./11-Backend-Architecture.md}{11-Backend-Architecture.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-5}
+
+\begin{itemize}
+\tightlist
+\item
+  TypeScript, React, esbuild, VS Code API, Vitest, ESLint, Prettier.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-5}
+
+\begin{itemize}
+\tightlist
+\item
+  Continue strict TS enforcement; adopt a single ESLint flat config.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-5}
+
+\begin{itemize}
+\tightlist
+\item
+  Introduce a typed message envelope (discriminated union) instead of
+  string types.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{tsconfig.json}, \texttt{esbuild.js},
+\texttt{vitest.config.ts}, \texttt{.github/workflows/ci.yml},
+\texttt{package.json}.
+
+\textbf{Unable to determine from repository:} load-testing baselines,
+cloud infrastructure sizing.
+
+\section{07 --- Software Architecture}\label{software-architecture}
+
+\subsection{Purpose}\label{purpose-6}
+
+To describe the software architecture of the Hack The Algorithms
+repository: layers, responsibilities, module boundaries and
+cross-cutting concerns.
+
+\subsection{Overview}\label{overview-6}
+
+The system follows a \textbf{host / webview split} architecture:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Extension host} (\texttt{src/extension/}): Node.js process;
+  commands, panels, routing, process orchestration, AI credentials,
+  persistence.
+\item
+  \textbf{Webview} (\texttt{src/webview/}): React UI; communicates over
+  VS Code postMessage.
+\item
+  \textbf{Core} (\texttt{src/core/}): framework-agnostic domain logic.
+\item
+  \textbf{Shared} (\texttt{src/shared/}): constants, types, utilities.
+\end{itemize}
+
+\subsection{Detailed Sections}\label{detailed-sections-6}
+
+\subsubsection{7.1 Architectural
+principles}\label{architectural-principles}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  No arbitrary code execution in the visualizer (deterministic trace
+  generators).
+\item
+  Long computations run in the extension host.
+\item
+  Privacy by design for AI context.
+\item
+  Evidence over fiction for counters/timings.
+\end{enumerate}
+
+\subsubsection{7.2 Layered view}\label{layered-view}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{graph TD}
+\NormalTok{    subgraph HOST["VS Code Extension Host"]}
+\NormalTok{        CMD["src/extension/commands"]}
+\NormalTok{        SVC["src/extension/services"]}
+\NormalTok{        CORE["src/core/*"]}
+\NormalTok{        STORE["src/core/storage"]}
+\NormalTok{        SEC["SecretStorage"]}
+\NormalTok{    end}
+\NormalTok{    subgraph WEB["VS Code Webview"]}
+\NormalTok{        APP["src/webview/App.tsx"]}
+\NormalTok{        PAGES["src/webview/pages/*"]}
+\NormalTok{        COMPS["src/webview/components/*"]}
+\NormalTok{        HOOKS["src/webview/hooks/*"]}
+\NormalTok{    end}
+\NormalTok{    SHARED["src/shared/*"]}
+\NormalTok{    APP \textless{}{-}{-}\textgreater{}|"postMessage"| CMD}
+\NormalTok{    CMD \textless{}{-}{-}\textgreater{} CORE}
+\NormalTok{    COMPS {-}{-}\textgreater{} HOOKS}
+\NormalTok{    HOOKS {-}{-}\textgreater{} CORE}
+\NormalTok{    SHARED {-}{-}\textgreater{} CMD}
+\NormalTok{    SHARED {-}{-}\textgreater{} APP}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{7.3 Module map}\label{module-map}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Module
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key files
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Algorithms & Registry & \texttt{src/core/algorithms/registry.ts} \\
+Visualization & Traces \& playback &
+\texttt{src/core/visualization/engine/*}, \texttt{generators/*} \\
+Complexity & Analysis suite & \texttt{src/core/complexity/**} \\
+Execution & Compiler/runtime & \texttt{src/core/compiler/**},
+\texttt{src/core/execution/**} \\
+Debugging & GDB adapter & \texttt{src/core/debugging/**} \\
+Playground & Programs, templates, tests &
+\texttt{src/core/playground/**} \\
+Practice & Assessments &
+practice/questions/quizzes/challenges/practicals/progress/achievements/bookmarks \\
+AI & Assistant & \texttt{src/core/ai/**} \\
+Storage & Persistence & \texttt{src/core/storage/**} \\
+\end{longtable}
+
+\subsection{Code References}\label{code-references-6}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/extension/extension.ts},
+  \texttt{src/extension/commands/index.ts},
+  \texttt{src/webview/App.tsx}, \texttt{src/shared/constants/index.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-6}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./08-System-Architecture.md}{08-System-Architecture.md},
+  \href{./09-Application-Architecture.md}{09-Application-Architecture.md},
+  \href{./22-Component-Documentation.md}{22-Component-Documentation.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-6}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code Extension API, React, Node.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-6}
+
+\begin{itemize}
+\tightlist
+\item
+  Introduce typed message union schemas.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-6}
+
+\begin{itemize}
+\tightlist
+\item
+  Formal provider plugin interface.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/extension/**},
+\texttt{src/webview/App.tsx}, \texttt{src/shared/constants/index.ts}.
+
+\textbf{Unable to determine from repository:} enterprise integration
+patterns.
+
+\section{08 --- System Architecture}\label{system-architecture}
+
+\subsection{Purpose}\label{purpose-7}
+
+To describe the deployed system context and end-to-end system behavior.
+
+\subsection{Overview}\label{overview-7}
+
+Deployed artifact: VSIX
+(\texttt{dist/daa-learning-companion-0.6.4.vsix}) published to the VS
+Code Marketplace; built with esbuild dual bundles.
+
+\subsection{Detailed Sections}\label{detailed-sections-7}
+
+\subsubsection{8.1 System context}\label{system-context}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{graph LR}
+\NormalTok{    VS["Visual Studio Code"] {-}{-}{-} EXT["Extension Host"]}
+\NormalTok{    VS {-}{-}{-} WEB["Webview React"]}
+\NormalTok{    EXT {-}{-}{-} GCC["Local GCC / GDB"]}
+\NormalTok{    EXT {-}{-}{-} WS["Workspace .c files"]}
+\NormalTok{    WEB {-}{-}{-}|"postMessage"| EXT}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{8.2 Runtime components.}\label{runtime-components.}
+
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+Component & Tech & Role \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Extension host & Node 18 CJS & Commands, panels, orchestration \\
+Webview & React IIFE & Pages/components/hooks \\
+AI providers & TS classes & local, local-llm, openai, gemini \\
+Toolchain & System GCC/GDB & Compile/debug \\
+\end{longtable}
+
+\subsection{Code References}\label{code-references-7}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{esbuild.js}, \texttt{.github/workflows/release.yml},
+  \texttt{src/extension/extension.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-7}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md},
+  \href{./27-Deployment-Guide.md}{27-Deployment-Guide.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-7}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code Marketplace, local toolchain.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-7}
+
+\begin{itemize}
+\tightlist
+\item
+  Add automated marketplace validation.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-7}
+
+\begin{itemize}
+\tightlist
+\item
+  Pre-release distribution pipeline.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{esbuild.js},
+\texttt{.github/workflows/release.yml}.
+
+\textbf{Unable to determine from repository:} production hosting and
+uptime targets.
+
+\section{09 --- Application
+Architecture}\label{application-architecture}
+
+\subsection{Purpose}\label{purpose-8}
+
+To describe application-level modules and use cases.
+
+\subsection{Overview}\label{overview-8}
+
+Organized by capability areas aligned to the learning loop.
+
+\subsection{Detailed Sections}\label{detailed-sections-8}
+
+\subsubsection{9.1 Application modules}\label{application-modules}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Module
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Use cases
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Components
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Dashboard & Overview & Dashboard, AppHeader, cards \\
+Library & Browse/search & AlgorithmLibrary, AlgorithmCard \\
+Detail & Theory/code/complexity & AlgorithmDetail \\
+Visualizer & Playback & AlgorithmVisualizer, visualization components,
+useVisualization \\
+Analyzer & Complexity & ComplexityAnalyzerPage, PerformanceLabPage,
+Comparison \\
+Playground & Compile/run/debug & CodePlaygroundPage, playground
+components, PlaygroundService \\
+Practice & Assessments & PracticePage, quiz/challenge/practical/progress
+components, PracticeService \\
+AI & Tutor & AIAssistant, ai components, useAI \\
+Onboarding & Learning path & OnboardingPage \\
+\end{longtable}
+
+\subsubsection{9.2 Layering}\label{layering}
+
+Pages compose components; components call hooks; hooks call services or
+post messages to host; host delegates to core.
+
+\subsection{Code References}\label{code-references-8}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/App.tsx}, \texttt{src/webview/pages/*}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-8}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./10-Frontend-Architecture.md}{10-Frontend-Architecture.md},
+  \href{./11-Backend-Architecture.md}{11-Backend-Architecture.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-8}
+
+\begin{itemize}
+\tightlist
+\item
+  React, design tokens, core services.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-8}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep pages free of business logic.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-8}
+
+\begin{itemize}
+\tightlist
+\item
+  Feature-sliced organization.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/webview/App.tsx},
+\texttt{src/webview/pages/*}.
+
+\textbf{Unable to determine from repository:} formal use-case catalog
+beyond above.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{10 --- Frontend Architecture}\label{frontend-architecture}
+
+\subsection{Purpose}\label{purpose-9}
+
+To document the React frontend architecture of the webview.
+
+\subsection{Overview}\label{overview-9}
+
+The frontend is a single React application (\texttt{App.tsx}) with a
+local view state machine and design tokens.
+
+\subsection{Detailed Sections}\label{detailed-sections-9}
+
+\subsubsection{10.1 State management}\label{state-management}
+
+\begin{itemize}
+\tightlist
+\item
+  Local \texttt{useState} in \texttt{App} for algorithms, view, selected
+  algorithm, quiz config, library category, editor request.
+\item
+  Custom hooks: \texttt{useAI}, \texttt{usePlayback},
+  \texttt{usePractice}, \texttt{useVisualization}.
+\item
+  No external state library or global store (as of v0.6.4).
+\end{itemize}
+
+\subsubsection{10.2 Design system}\label{design-system}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/components/Theme.ts} tokens: \texttt{COLORS},
+  \texttt{STATUS\_COLORS}, \texttt{SPACING}, \texttt{RADIUS},
+  \texttt{TYPOGRAPHY}, \texttt{SHADOWS}, \texttt{FONT\_FAMILY}; surfaces
+  via \texttt{-\/-vscode-*} variables with fallback palettes; light/dark
+  theme support.
+\end{itemize}
+
+\subsubsection{10.3 Styling approach}\label{styling-approach}
+
+Inline styles (design tokens) primarily; minimal \texttt{className}
+usage; webview CSS reset injected by host (\texttt{getWebviewContent} in
+\texttt{src/extension/commands/index.ts}).
+
+\subsubsection{10.4 Component inventory}\label{component-inventory}
+
+\begin{itemize}
+\tightlist
+\item
+  15 pages, 51 components (visualization, complexity, playground,
+  debugging, execution, testing, practice, quizzes, challenges,
+  practicals, progress, AI).
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{flowchart TD}
+\NormalTok{    D["Dashboard"] {-}{-}\textgreater{} L["Library"]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-9}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/App.tsx},
+  \texttt{src/webview/components/Theme.ts},
+  \texttt{src/webview/components/primitives.tsx},
+  \texttt{src/webview/hooks/*}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-9}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./09-Application-Architecture.md}{09-Application-Architecture.md},
+  \href{./22-Component-Documentation.md}{22-Component-Documentation.md},
+  \href{./32-Accessibility.md}{32-Accessibility.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-9}
+
+\begin{itemize}
+\tightlist
+\item
+  React 18.3, design tokens.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-9}
+
+\begin{itemize}
+\tightlist
+\item
+  Adopt a consistent design-token pipeline.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-9}
+
+\begin{itemize}
+\tightlist
+\item
+  Migrate to CSS modules / Tailwind if token proliferation continues.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/webview/App.tsx},
+\texttt{src/webview/components/Theme.ts}.
+
+\textbf{Unable to determine from repository:} formal design-system
+documentation beyond tokens.
+
+\section{11 --- Backend Architecture}\label{backend-architecture}
+
+\subsection{Purpose}\label{purpose-10}
+
+To document the backend-equivalent architecture inside the VS Code
+extension host.
+
+\subsection{Overview}\label{overview-10}
+
+The ``backend'' is the extension host module of the same VS Code
+extension. It owns all Node-side services.
+
+\subsection{Detailed Sections}\label{detailed-sections-10}
+
+\subsubsection{11.1 Backend modules}\label{backend-modules}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Area
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Files
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AI message handling & \texttt{src/extension/ai/message-handler.ts} &
+ASK\_ASSISTANT, cancel, conversations, editor hand-off \\
+Playground routing &
+\texttt{src/extension/playground/message-handler.ts} &
+compile/run/debug/test/save \\
+Practice routing & \texttt{src/extension/practice/message-handler.ts} &
+quiz/challenge/practical/progress \\
+Services & \texttt{src/extension/services/*} & algorithm service,
+program storage, etc. \\
+Providers & \texttt{src/extension/providers/*} & toolchain provider
+glue \\
+\end{longtable}
+
+\subsubsection{11.2 Execution model}\label{execution-model}
+
+All process launches occur in the extension host (Node child process),
+not the webview.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{graph LR}
+\NormalTok{    WH["Webview"] {-}{-}\textgreater{}|"Messages"| EH["Extension Host"]}
+\NormalTok{    EH {-}{-}\textgreater{}|"Commands / Services"| CORE["Core Services"]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-10}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/extension/extension.ts},
+  \texttt{src/extension/ai/message-handler.ts},
+  \texttt{src/extension/playground/message-handler.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-10}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md},
+  \href{./13-API-Documentation.md}{13-API-Documentation.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-10}
+
+\begin{itemize}
+\tightlist
+\item
+  Node child processes, VS Code API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-10}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep handlers thin; delegate to core services.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-10}
+
+\begin{itemize}
+\tightlist
+\item
+  Out-of-process execution engine for long-running compiles.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/extension/**},
+\texttt{src/core/execution/**}.
+
+\textbf{Unable to determine from repository:} server-side services (the
+product has none).
+
+\section{12 --- Database Design}\label{database-design}
+
+\subsection{Purpose}\label{purpose-11}
+
+To document the persistence strategy and data model of the Hack The
+Algorithms extension.
+
+\subsection{Overview}\label{overview-11}
+
+The product performs \textbf{local-first persistence}. No external
+database, ORM or server-side data store is used at runtime.
+
+\subsection{Detailed Sections}\label{detailed-sections-11}
+
+\subsubsection{12.1 Persistent stores}\label{persistent-stores}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Store
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+VS Code API
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Contents
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Global state & \texttt{context.globalState} & Extension-wide state \\
+Workspace state & \texttt{context.workspaceState} & Workspace-scoped
+state \\
+Secret storage & \texttt{context.secrets} & AI provider API keys (never
+persisted elsewhere) \\
+Workspace files & \texttt{.c} files in workspace & Saved playground
+programs and workspace test cases \\
+\end{longtable}
+
+\subsubsection{12.2 Learning data model}\label{learning-data-model}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/storage/LearningDataStore.ts} ---
+  \texttt{LEARNING\_DATA\_VERSION\ =\ 1} and the versioned
+  \texttt{LearningData} type.
+\item
+  \texttt{src/core/storage/DataMigrationService.ts} --- ordered
+  migrations applied to bring older data forward.
+\end{itemize}
+
+\subsubsection{12.3 Persistence consumers}\label{persistence-consumers}
+
+\begin{itemize}
+\tightlist
+\item
+  Learning progress and statistics: \texttt{src/core/progress/**}
+\item
+  Achievements: \texttt{src/core/achievements/**}
+\item
+  Bookmarks/revision lists: \texttt{src/core/bookmarks/**}
+\item
+  AI conversations: \texttt{src/core/ai/AIConversationManager.ts}
+  (local)
+\end{itemize}
+
+\subsubsection{12.4 Conceptual model}\label{conceptual-model}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{erDiagram}
+\NormalTok{    LEARNING\_DATA ||{-}{-}o\{ TOPIC\_STATISTICS : contains}
+\NormalTok{    LEARNING\_DATA ||{-}{-}o\{ QUIZ\_ATTEMPTS : contains}
+\NormalTok{    LEARNING\_DATA ||{-}{-}o\{ CHALLENGE\_RESULTS : contains}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{quote}
+\textbf{Unable to determine from repository:} the full relational ER
+diagram; the authoritative schema is the TypeScript
+\texttt{LearningData} model.
+\end{quote}
+
+\subsection{Code References}\label{code-references-11}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/storage/LearningDataStore.ts},
+  \texttt{src/core/storage/DataMigrationService.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-11}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./18-Data-Flows.md}{18-Data-Flows.md},
+  \href{./26-Environment-Configuration.md}{26-Environment-Configuration.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-11}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code State / SecretStorage APIs.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-11}
+
+\begin{itemize}
+\tightlist
+\item
+  Centralize storage key names in \texttt{src/shared/constants}.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-11}
+
+\begin{itemize}
+\tightlist
+\item
+  Typed storage layer abstraction.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/storage/*}.
+
+\textbf{Unable to determine from repository:} exhaustive entity
+relationship diagram.
+
+\section{13 --- API Documentation}\label{api-documentation}
+
+\subsection{Purpose}\label{purpose-12}
+
+To document the internal and external interfaces of the repository,
+including the webview message protocol.
+
+\subsection{Overview}\label{overview-12}
+
+Two API surfaces exist:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{VS Code Extension API} (host side): commands, views,
+  configuration, \texttt{vscode} module external to the bundle.
+\item
+  \textbf{Webview Message Protocol:} string-typed message names defined
+  in \texttt{src/shared/constants/index.ts} and implemented across host
+  and webview.
+\end{enumerate}
+
+\subsection{Detailed Sections}\label{detailed-sections-12}
+
+\subsubsection{13.1 Webview message
+protocol}\label{webview-message-protocol}
+
+\textbf{General / algorithm:}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Direction
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Message type
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Purpose
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+webview→host & \texttt{GET\_ALGORITHMS} & Request algorithm list \\
+host→webview & \texttt{ALGORITHMS\_DATA} & Algorithm list \\
+webview→host & \texttt{GET\_ALGORITHM\_DETAIL} & Request detail \\
+host→webview & \texttt{ALGORITHM\_DETAIL} & Algorithm detail \\
+webview→host & \texttt{SEARCH\_ALGORITHMS} /
+\texttt{FILTER\_BY\_CATEGORY} & Query / category filter \\
+webview→host & \texttt{OPEN\_ALGORITHM} / \texttt{OPEN\_VIEW} &
+Navigation \\
+webview→host & \texttt{DAA\_WEBVIEW\_READY} & Readiness handshake \\
+\end{longtable}
+
+\textbf{Playground (Phase 5):}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Direction
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Message types
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+webview→host & \texttt{GET\_COMPILER\_STATUS},
+\texttt{REFRESH\_COMPILER}, \texttt{UPDATE\_COMPILER\_CONFIG},
+\texttt{COMPILE\_PROGRAM}, \texttt{RUN\_PROGRAM},
+\texttt{STOP\_PROGRAM}, \texttt{RUN\_TESTS}, \texttt{SAVE\_PROGRAM},
+\texttt{LOAD\_PROGRAM}, \texttt{OPEN\_PROGRAM\_FILE},
+\texttt{DELETE\_PROGRAM}, \texttt{LIST\_PROGRAMS},
+\texttt{SAVE\_TEST\_CASES}, \texttt{LOAD\_TEST\_CASES},
+\texttt{GET\_HISTORY}, \texttt{CLEAR\_HISTORY},
+\texttt{START\_DEBUGGING}, \texttt{DEBUG\_ACTION},
+\texttt{STOP\_DEBUGGING}, \texttt{GET\_DEBUG\_STATE} \\
+host→webview & \texttt{COMPILER\_STATUS}, \texttt{COMPILE\_RESULT},
+\texttt{EXECUTION\_RESULT}, \texttt{TEST\_RESULT},
+\texttt{PROGRAM\_SAVED}, \texttt{PROGRAMS\_LIST},
+\texttt{TEST\_CASES\_LOADED}, \texttt{HISTORY\_LOADED},
+\texttt{DEBUG\_STATE\_CHANGED}, \texttt{TRACE\_EVENT\_RECEIVED},
+\texttt{PLAYGROUND\_ERROR} \\
+\end{longtable}
+
+\textbf{Practice (Phase 6):} request types ---
+\texttt{GET\_PRACTICE\_OVERVIEW}, \texttt{GET\_QUESTIONS},
+\texttt{START\_QUIZ}, \texttt{ANSWER\_QUIZ}, \texttt{MARK\_QUESTION},
+\texttt{SUBMIT\_QUIZ}, \texttt{ABANDON\_QUIZ},
+\texttt{GET\_ACTIVE\_QUIZ}, \texttt{GET\_CHALLENGES},
+\texttt{GET\_CHALLENGE}, \texttt{SUBMIT\_CHALLENGE},
+\texttt{GET\_REFERENCE\_SOLUTION}, \texttt{GET\_PRACTICALS},
+\texttt{GET\_PRACTICAL}, \texttt{GET\_MOCK\_EXAMS},
+\texttt{RECORD\_MOCK\_EXAM}, \texttt{GET\_VIVA},
+\texttt{TOGGLE\_BOOKMARK}, \texttt{GET\_BOOKMARKS},
+\texttt{GET\_PROGRESS}, \texttt{RESET\_PROGRESS},
+\texttt{EXPORT\_PROGRESS}, \texttt{IMPORT\_PROGRESS},
+\texttt{RECORD\_ALGORITHM\_EXPLORED}; result types ---
+\texttt{PRACTICE\_OVERVIEW}, \texttt{QUESTIONS\_LOADED},
+\texttt{QUIZ\_STARTED}, \texttt{QUIZ\_RESULT},
+\texttt{CHALLENGES\_LOADED}, \texttt{CHALLENGE\_LOADED},
+\texttt{CHALLENGE\_RESULT}, \texttt{PRACTICALS\_LOADED},
+\texttt{PRACTICAL\_LOADED}, \texttt{MOCK\_EXAMS\_LOADED},
+\texttt{VIVA\_LOADED}, \texttt{BOOKMARKS\_LOADED},
+\texttt{PROGRESS\_LOADED}, \texttt{PRACTICE\_ERROR}.
+
+\textbf{AI (Phase 7+):} request --- \texttt{GET\_AI\_STATUS},
+\texttt{SAVE\_AI\_CONFIG}, \texttt{SET\_API\_KEY},
+\texttt{CLEAR\_API\_KEY}, \texttt{TEST\_PROVIDER},
+\texttt{ASK\_ASSISTANT}, \texttt{CANCEL\_AI\_REQUEST},
+\texttt{GET\_CONVERSATIONS}, \texttt{NEW\_CONVERSATION},
+\texttt{OPEN\_CONVERSATION}, \texttt{DELETE\_CONVERSATION},
+\texttt{CLEAR\_CONVERSATIONS}, \texttt{SET\_CONVERSATION\_MODE},
+\texttt{GENERATE\_VIVA}, \texttt{GENERATE\_QUESTIONS},
+\texttt{GET\_LEARNING\_ADVICE}, \texttt{GET\_QUESTION\_DRAFTS},
+\texttt{REVIEW\_QUESTION\_DRAFT}, \texttt{DELETE\_QUESTION\_DRAFT},
+\texttt{CLEAR\_REJECTED\_DRAFTS}; response --- \texttt{AI\_STATUS},
+\texttt{AI\_CONFIG\_SAVED}, \texttt{AI\_KEY\_SAVED},
+\texttt{AI\_TEST\_RESULT}, \texttt{AI\_RESPONSE},
+\texttt{AI\_RESPONSE\_STARTED}, \texttt{AI\_CHUNK}, \texttt{AI\_ERROR},
+\texttt{AI\_CONVERSATIONS}, \texttt{AI\_CONVERSATION\_LOADED},
+\texttt{AI\_EDITOR\_REQUEST}, \texttt{AI\_QUESTION\_DRAFTS},
+\texttt{AI\_LEARNING\_ADVICE}.
+
+\textbf{Playback:} \texttt{STEP\_CHANGED}, \texttt{PLAYBACK\_STARTED},
+\texttt{PLAYBACK\_PAUSED}, \texttt{PLAYBACK\_RESUMED},
+\texttt{PLAYBACK\_RESET}, \texttt{PLAYBACK\_COMPLETED}.
+
+\subsubsection{13.2 AI provider contracts}\label{ai-provider-contracts}
+
+\begin{itemize}
+\tightlist
+\item
+  OpenAI chat completions (streaming via server-sent events).
+\item
+  Gemini generate-content/streaming.
+\item
+  Local model server (Ollama-compatible, newline-delimited JSON).
+\item
+  Local knowledge base (offline retrieval).
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{flowchart LR}
+\NormalTok{    W["Webview"] {-}{-}\textgreater{}|"POST\_MESSAGE"| H["Extension Host"]}
+\NormalTok{    H {-}{-}\textgreater{}|"RESPONSE"| W}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-12}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/shared/constants/index.ts},
+  \texttt{src/webview/utils/index.ts}, \texttt{src/core/ai/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-12}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./11-Backend-Architecture.md}{11-Backend-Architecture.md},
+  \href{./14-Authentication.md}{14-Authentication.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-12}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code postMessage API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-12}
+
+\begin{itemize}
+\tightlist
+\item
+  Replace stringly-typed protocol with discriminated union types.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-12}
+
+\begin{itemize}
+\tightlist
+\item
+  Typed request/response generics per domain.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/shared/constants/index.ts},
+\texttt{src/webview/App.tsx}, \texttt{src/core/ai/**}.
+
+\textbf{Unable to determine from repository:} rate limits or SLAs of
+external providers.
+
+\section{14 --- Authentication}\label{authentication}
+
+\subsection{Purpose}\label{purpose-13}
+
+To document authentication behavior of the extension and AI assistant.
+
+\subsection{Overview}\label{overview-13}
+
+Authentication is layered:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{VS Code authentication} inherits the host user session (no
+  custom auth).
+\item
+  \textbf{AI provider authentication} uses VS Code SecretStorage keys,
+  entered via settings; never transmitted to webview.
+\end{enumerate}
+
+\subsection{Detailed Sections}\label{detailed-sections-13}
+
+\subsubsection{14.1 AI provider
+authentication}\label{ai-provider-authentication}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{SET\_API\_KEY}, \texttt{CLEAR\_API\_KEY},
+  \texttt{SAVE\_AI\_CONFIG} messages.
+\item
+  \texttt{AI\_KEY\_SAVED} / \texttt{AI\_STATUS} responses; secret values
+  never included in payloads.
+\item
+  Provider registry resolves keys at request time.
+\end{itemize}
+
+\subsubsection{14.2 Local/offline mode}\label{localoffline-mode}
+
+\begin{itemize}
+\tightlist
+\item
+  Default provider \texttt{local} (bundled verified learning resources,
+  no key).
+\item
+  \texttt{local-llm} uses local server base URL
+  (\texttt{daaCompanion.ai.localBaseUrl}, default
+  \texttt{http://localhost:11434}).
+\end{itemize}
+
+\subsubsection{14.3 Session}\label{session}
+
+Unable to determine from repository: no user accounts; sessions are per
+VS Code window (conversations stored locally).
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{sequenceDiagram}
+\NormalTok{    participant W as Webview}
+\NormalTok{    participant H as Extension Host}
+\NormalTok{    participant P as AI Provider}
+\NormalTok{    W{-}\textgreater{}\textgreater{}H: ASK\_ASSISTANT}
+\NormalTok{    H{-}\textgreater{}\textgreater{}H: AIContextBuilder consent filter}
+\NormalTok{    H{-}\textgreater{}\textgreater{}P: completion request}
+\NormalTok{    P{-}{-}\textgreater{}\textgreater{}H: AI\_RESPONSE}
+\NormalTok{    H{-}{-}\textgreater{}\textgreater{}W: AI\_RESPONSE}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-13}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/ai/AIProvider.ts}, \texttt{src/core/ai/AIService.ts},
+  \texttt{src/core/ai/providers/*},
+  \texttt{src/webview/components/ai/AIProviderSettings.tsx}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-13}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./15-Authorization.md}{15-Authorization.md},
+  \href{./29-Security.md}{29-Security.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-13}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code SecretStorage API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-13}
+
+\begin{itemize}
+\tightlist
+\item
+  Consider token rotation guidance for OpenAI/Gemini keys.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-13}
+
+\begin{itemize}
+\tightlist
+\item
+  OAuth device flow for hosted providers.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/ai/**}, \texttt{package.json}
+(\texttt{daaCompanion.ai.*}).
+
+\textbf{Unable to determine from repository:} identity providers, MFA,
+session expiry policy.
+
+\section{15 --- Authorization}\label{authorization}
+
+\subsection{Purpose}\label{purpose-14}
+
+To document authorization behavior within the product (feature
+permissions, consent gates, AI context permissions).
+
+\subsection{Overview}\label{overview-14}
+
+Authorization concerns in the repository are expressed as:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{AI context consent:} users must explicitly allow sending
+  user-selected context (code, execution results, diagnostics, progress)
+  to an external provider via
+  \texttt{daaCompanion.ai.allowExternalContext} (default
+  \texttt{false}). The local provider never applies the consent gate.
+\item
+  \textbf{Editor command scoping:} AI editor commands appear under the
+  editor context menu (\texttt{editor/context}, groups \texttt{daa-ai@1}
+  \ldots{} \texttt{daa-ai@7}) and only run when the AI assistant view is
+  ready (post-\texttt{DAA\_WEBVIEW\_READY} queueing, Phase 8 fix).
+\item
+  \textbf{Feature availability:} AI features degrade gracefully; the
+  extension remains fully usable without any AI configuration.
+\end{itemize}
+
+\subsection{Detailed Sections}\label{detailed-sections-14}
+
+\subsubsection{15.1 Permission matrix (as
+implemented)}\label{permission-matrix-as-implemented}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Capability
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Condition
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AI chat / tutor & Provider configured (\texttt{local} default) \\
+External AI context transfer &
+\texttt{daaCompanion.ai.allowExternalContext\ =\ true} \\
+AI editor commands & Editor selection present; webview ready \\
+Debugging & User-initiated only; GDB session in host \\
+\end{longtable}
+
+\subsubsection{15.2 Authorization rules}\label{authorization-rules}
+
+\begin{itemize}
+\tightlist
+\item
+  No server-side authorization; authorization is local consent + editor
+  context.
+\item
+  AI keys are written to SecretStorage only, scoped to the extension.
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{flowchart TD}
+\NormalTok{    A[User context selected] {-}{-}\textgreater{} B\{allowExternalContext?\}}
+\NormalTok{    B {-}{-} false {-}{-}\textgreater{} C[Local provider only]}
+\NormalTok{    B {-}{-} true {-}{-}\textgreater{} D[External provider]}
+\NormalTok{    C {-}{-}\textgreater{} E[AI\_RESPONSE]}
+\NormalTok{    D {-}{-}\textgreater{} E}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-14}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/ai/AIContextBuilder.ts},
+  \texttt{src/webview/components/ai/AIProviderSettings.tsx},
+  \texttt{package.json} (\texttt{contributes.menus},
+  \texttt{contributes.configuration}).
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-14}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./14-Authentication.md}{14-Authentication.md},
+  \href{./29-Security.md}{29-Security.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-14}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code SecretStorage, webview messaging.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-14}
+
+\begin{itemize}
+\tightlist
+\item
+  Add per-conversation opt-in for external context.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-14}
+
+\begin{itemize}
+\tightlist
+\item
+  Role-based content tiers (free/premium learning paths).
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/ai/AIContextBuilder.ts},
+\texttt{package.json}.
+
+\textbf{Unable to determine from repository:} organizational RBAC
+requirements.
+
+\section{16 --- User Flows}\label{user-flows}
+
+\subsection{Purpose}\label{purpose-15}
+
+To describe the primary user journeys end to end.
+
+\subsection{Overview}\label{overview-15}
+
+User journeys are implemented across the dashboard, library, visualizer,
+playground, practice, AI and onboarding views.
+
+\subsection{Detailed Sections}\label{detailed-sections-15}
+
+\subsubsection{16.1 First-run onboarding
+flow}\label{first-run-onboarding-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  User runs \texttt{DAA\ Companion:\ Onboarding} or uses dashboard quick
+  action.
+\item
+  Seven-module learning path (\texttt{OnboardingStepId}) is presented.
+\item
+  Navigation via \texttt{onNavigate} to module-specific pages
+  (library/visualizer/playground/practice/AI/progress).
+\end{enumerate}
+
+\subsubsection{16.2 Algorithm learning flow (core
+loop)}\label{algorithm-learning-flow-core-loop}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Dashboard → select algorithm category → open algorithm detail.
+\item
+  Detail → ``Visualize Algorithm'' → visualizer with input config.
+\item
+  Playback: play/pause/next/prev/restart/jump; speed 0.25x--4x.
+\item
+  Variable inspector, complexity indicator, pseudocode sync, execution
+  explanation.
+\end{enumerate}
+
+\subsubsection{16.3 Complexity analysis
+flow}\label{complexity-analysis-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Detail → ``Analyze Complexity'' / ``Performance Lab'' / ``Compare''.
+\item
+  Instrumented counting engine (mirrors C implementations statement for
+  statement).
+\item
+  Benchmark with warm-up/repeated
+  trials/validation/cancellation/timeouts.
+\item
+  Reports export (Markdown/CSV/JSON) via host save dialog.
+\end{enumerate}
+
+\subsubsection{16.4 C playground flow}\label{c-playground-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Write C (templates, starter templates).
+\item
+  Configure compiler options (C99/C11/C17, -O0/-O1/-O2, warnings,
+  debug).
+\item
+  Compile → diagnostics explained with source line + suggestion.
+\item
+  Run (stdin/stdout/stderr, caps, timeout, cancellation) → console.
+\item
+  Debug via GDB machine interface; breakpoints from gutter; variables;
+  call stack.
+\item
+  Run tests with comparison modes (exact / whitespace-normalized /
+  numeric tolerance).
+\end{enumerate}
+
+\subsubsection{16.5 Practice flow}\label{practice-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Practice Centre overview → question/quiz/challenge/practical/viva.
+\item
+  Quiz modes: learning (immediate feedback), test (no feedback),
+  revision (retry wrong).
+\item
+  Timed quizzes with navigator + countdown; resume unfinished.
+\item
+  Coding challenges: submit C → compile → run hidden tests → accept iff
+  all pass.
+\end{enumerate}
+
+\subsubsection{16.6 AI assistant flow}\label{ai-assistant-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open assistant (\texttt{daa-companion.openAIAssistant}).
+\item
+  \texttt{GET\_AI\_STATUS} → provider info, config validation issues.
+\item
+  Attach context explicitly (consent-gated for external providers).
+\item
+  \texttt{ASK\_ASSISTANT} → context builder (budget + privacy filter) →
+  provider → validator → answer.
+\item
+  Streaming via \texttt{AI\_RESPONSE\_STARTED}/\texttt{AI\_CHUNK}; stop
+  via \texttt{CANCEL\_AI\_REQUEST}.
+\end{enumerate}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{journey}
+\NormalTok{    title Algorithm learning journey}
+\NormalTok{    sections}
+\NormalTok{        Learning:}
+\NormalTok{            {-} find: start}
+\NormalTok{            {-} visualize: start}
+\NormalTok{            {-} implement: start}
+\NormalTok{            {-} practice: start}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-15}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/App.tsx}, \texttt{src/webview/pages/*},
+  \texttt{src/extension/ai/message-handler.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-15}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./16-User-Flows.md}{16-User-Flows.md} (this file),
+  \href{./17-Business-Flows.md}{17-Business-Flows.md},
+  \href{./18-Data-Flows.md}{18-Data-Flows.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-15}
+
+\begin{itemize}
+\tightlist
+\item
+  Core services, message protocols.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-15}
+
+\begin{itemize}
+\tightlist
+\item
+  Document flows in Mermaid sequence diagrams per phase.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-15}
+
+\begin{itemize}
+\tightlist
+\item
+  Error-path flows (toolchain missing, provider down) documentation.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/webview/App.tsx},
+\texttt{src/extension/ai/message-handler.ts},
+\texttt{src/core/practice/**}, \texttt{CHANGELOG.md}.
+
+\textbf{Unable to determine from repository:} explicit failure-flow
+catalogues per page.
+
+\section{17 --- Business Flows}\label{business-flows}
+
+\subsection{Purpose}\label{purpose-16}
+
+To describe the business process flows of the product from a business
+analyst's perspective.
+
+\subsection{Overview}\label{overview-16}
+
+Business flows mirror the learning loop and the assessment lifecycle.
+
+\subsection{Detailed Sections}\label{detailed-sections-16}
+
+\subsubsection{17.1 Learning delivery
+flow}\label{learning-delivery-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Student selects an algorithm (business step: learn).
+\item
+  Consumes theory/pseudocode/C code (understand).
+\item
+  Runs visualization (visualize).
+\item
+  Writes/reads C implementation (implement).
+\item
+  Analyzes complexity (analyze).
+\item
+  Practices with questions/quizzes/challenges (practice).
+\end{enumerate}
+
+\subsubsection{17.2 Assessment flow}\label{assessment-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Question/quiz/challenge presented.
+\item
+  Student answers (learning feedback immediate; test/revision modes
+  deferred).
+\item
+  Submission judged; score computed transparently.
+\item
+  Progress recorded; recommendations recomputed.
+\end{enumerate}
+
+\subsubsection{17.3 AI-assisted learning
+flow}\label{ai-assisted-learning-flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Student asks for explanation/tutor help.
+\item
+  Assistant retrieves from verified local corpus or provider.
+\item
+  Answer delivered; follow-ups and task-specific follow-ups supported.
+\end{enumerate}
+
+\subsection{Code References}\label{code-references-16}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/questions/**}, \texttt{src/core/quizzes/**},
+  \texttt{src/core/challenges/**}, \texttt{src/core/ai/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-16}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./16-User-Flows.md}{16-User-Flows.md},
+  \href{./18-Data-Flows.md}{18-Data-Flows.md},
+  \href{./41-Risk-Assessment.md}{41-Risk-Assessment.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-16}
+
+\begin{itemize}
+\tightlist
+\item
+  Question bank, quiz engine, AI services.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-16}
+
+\begin{itemize}
+\tightlist
+\item
+  Align business flows with acceptance criteria in PRD.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-16}
+
+\begin{itemize}
+\tightlist
+\item
+  Analytics-driven personalization (privacy permitting).
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/questions/**},
+\texttt{src/core/quizzes/**}, \texttt{src/core/challenges/**},
+\texttt{CHANGELOG.md}.
+
+\textbf{Unable to determine from repository:} formal business process
+models (BPMN).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{18 --- Data Flows}\label{data-flows}
+
+\subsection{Purpose}\label{purpose-17}
+
+To describe how data moves through the system in key scenarios.
+
+\subsection{Overview}\label{overview-17}
+
+Data flows cover: algorithm content retrieval, visualization trace
+generation, complexity measurement, execution results, practice scoring,
+AI context/response.
+
+\subsection{Detailed Sections}\label{detailed-sections-17}
+
+\subsubsection{18.1 Algorithm content
+flow}\label{algorithm-content-flow}
+
+Webview \texttt{GET\_ALGORITHMS} → host registry →
+\texttt{ALGORITHMS\_DATA} → webview rendering.
+
+\subsubsection{18.2 Visualization trace
+flow}\label{visualization-trace-flow}
+
+\texttt{useVisualization} → \texttt{VisualizationEngine.generateTrace} →
+deterministic generator →
+\texttt{AlgorithmTrace}/\texttt{ExecutionStep{[}{]}} → playback events →
+component updates.
+
+\subsubsection{18.3 Execution result flow}\label{execution-result-flow}
+
+Webview \texttt{COMPILE\_PROGRAM}/\texttt{RUN\_PROGRAM} → host compiler
++ process manager → \texttt{COMPILE\_RESULT}/\texttt{EXECUTION\_RESULT}
+→ console UI → optional AI context attach.
+
+\subsubsection{18.4 Practice/progress flow}\label{practiceprogress-flow}
+
+Quiz answers → host scoring → progress store → dashboard recomputation.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{flowchart TD}
+\NormalTok{    UI["Webview UI"] {-}{-}\textgreater{} MSG["PostMessage"]}
+\NormalTok{    MSG {-}{-}\textgreater{} HOST["Extension Host"]}
+\NormalTok{    HOST {-}{-}\textgreater{} CORE["Core"]}
+\NormalTok{    CORE {-}{-}\textgreater{} STORE["Storage"]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-17}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/hooks/useVisualization.ts},
+  \texttt{src/core/visualization/engine/**},
+  \texttt{src/core/execution/**}, \texttt{src/core/storage/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-17}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./12-Database-Design.md}{12-Database-Design.md},
+  \href{./16-User-Flows.md}{16-User-Flows.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-17}
+
+\begin{itemize}
+\tightlist
+\item
+  Message protocol, storage.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-17}
+
+\begin{itemize}
+\tightlist
+\item
+  Add sequence diagrams for each flow.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-17}
+
+\begin{itemize}
+\tightlist
+\item
+  Event sourcing for progress.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/webview/hooks/*},
+\texttt{src/core/visualization/**}, \texttt{src/core/execution/**},
+\texttt{src/core/storage/**}.
+
+\textbf{Unable to determine from repository:} batch/streaming data flows
+beyond above.
+
+\section{19 --- System Design}\label{system-design}
+
+\subsection{Purpose}\label{purpose-18}
+
+To describe the overall system design of the product.
+
+\subsection{Overview}\label{overview-18}
+
+The design is a client-heavy, local-first educational application
+packaged as a VS Code extension.
+
+\subsection{Detailed Sections}\label{detailed-sections-18}
+
+\subsubsection{19.1 Design principles}\label{design-principles}
+
+\begin{itemize}
+\tightlist
+\item
+  Local-first: content and progress offline; AI optional and
+  consent-gated.
+\item
+  Deterministic: visualizations and counters reproducible.
+\item
+  Layered: host / webview / core / shared.
+\item
+  Secure by default: CSP nonce, secret storage, no shell execution.
+\end{itemize}
+
+\subsubsection{19.2 Architectural
+decisions}\label{architectural-decisions}
+
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+Decision & Choice & Rationale \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Monorepo layout & single repo, folders & phased delivery \\
+Build & esbuild dual bundle & fast, dual target \\
+State & React hooks & simplicity for local UI state \\
+Persistence & VS Code state APIs & no backend needed \\
+\end{longtable}
+
+\subsection{Code References}\label{code-references-18}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{esbuild.js}, \texttt{src/shared/constants/index.ts},
+  \texttt{src/core/storage/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-18}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md},
+  \href{./20-Low-Level-Design.md}{20-Low-Level-Design.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-18}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-18}
+
+\begin{itemize}
+\tightlist
+\item
+  Record ADRs for future decisions.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-18}
+
+\begin{itemize}
+\tightlist
+\item
+  Multi-window state isolation.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{esbuild.js},
+\texttt{src/shared/constants/index.ts}.
+
+\textbf{Unable to determine from repository:} ADR process existence.
+
+\section{20 --- Low-Level Design}\label{low-level-design}
+
+\subsection{Purpose}\label{purpose-19}
+
+To describe low-level component and class design.
+
+\subsection{Overview}\label{overview-19}
+
+Low-level design focuses on classes, methods, protocols and state
+machines within modules.
+
+\subsection{Detailed Sections}\label{detailed-sections-19}
+
+\subsubsection{20.1 Key classes}\label{key-classes}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Class / module
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{VisualizationEngine} & Trace generation \\
+\texttt{ExecutionController}, \texttt{StepManager},
+\texttt{PlaybackController} & Playback state machine \\
+\texttt{AIService} / \texttt{AIProvider} & Provider-agnostic
+completion \\
+\texttt{AIContextBuilder} & Context assembly + privacy filter \\
+\texttt{BenchmarkRunner} & Trials, validation, cancellation \\
+\texttt{GDBAdapter} & Debugger machine interface \\
+\end{longtable}
+
+\subsubsection{20.2 State machines}\label{state-machines}
+
+\begin{itemize}
+\tightlist
+\item
+  Playback: idle → running → paused → completed (events
+  \texttt{PLAYBACK\_*}, \texttt{STEP\_CHANGED}).
+\item
+  Debugger: running ↔ stopped states via \texttt{DEBUG\_STATE\_CHANGED}.
+\item
+  Quiz: not started → in progress → submitted.
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{stateDiagram{-}v2}
+\NormalTok{    [*] {-}{-}\textgreater{} Idle}
+\NormalTok{    Idle {-}{-}\textgreater{} Running}
+\NormalTok{    Running {-}{-}\textgreater{} Paused}
+\NormalTok{    Paused {-}{-}\textgreater{} Completed}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-19}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/visualization/engine/*},
+  \texttt{src/core/ai/AIService.ts},
+  \texttt{src/core/debugging/GDBAdapter.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-19}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md},
+  \href{./21-High-Level-Design.md}{21-High-Level-Design.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-19}
+
+\begin{itemize}
+\tightlist
+\item
+  Core modules.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-19}
+
+\begin{itemize}
+\tightlist
+\item
+  Document state transitions in code.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-19}
+
+\begin{itemize}
+\tightlist
+\item
+  Formal state machine library adoption.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/visualization/engine/*},
+\texttt{src/core/ai/AIService.ts}.
+
+\section{21 --- High-Level Design}\label{high-level-design}
+
+\subsection{Purpose}\label{purpose-20}
+
+To describe high-level design: system context, module interfaces,
+deployment view.
+
+\subsection{Overview}\label{overview-20}
+
+Combines context and module-level design into an executive technical
+view.
+
+\subsection{Detailed Sections}\label{detailed-sections-20}
+
+\subsubsection{21.1 High-level
+architecture}\label{high-level-architecture}
+
+Host + webview split; core domain; shared contracts; VS Code runtime.
+
+\subsubsection{21.2 Interfaces}\label{interfaces}
+
+\begin{itemize}
+\tightlist
+\item
+  Webview→host messages (typed constants).
+\item
+  AI provider interface (\texttt{AIProvider}).
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{graph TD}
+\NormalTok{    subgraph HOST["VS Code Extension Host"]}
+\NormalTok{        CMD["src/extension/commands"]}
+\NormalTok{        CORE["src/core/*"]}
+\NormalTok{    end}
+\NormalTok{    subgraph WEB["VS Code Webview"]}
+\NormalTok{        APP["src/webview/App.tsx"]}
+\NormalTok{    end}
+\NormalTok{    SHARED["src/shared/*"]}
+\NormalTok{    APP \textless{}{-}{-}\textgreater{}|"postMessage"| CMD}
+\NormalTok{    CMD \textless{}{-}{-}\textgreater{} CORE}
+\NormalTok{    SHARED {-}{-}\textgreater{} CMD}
+\NormalTok{    SHARED {-}{-}\textgreater{} APP}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-20}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/shared/constants/index.ts},
+  \texttt{src/core/ai/AIProvider.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-20}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md},
+  \href{./20-Low-Level-Design.md}{20-Low-Level-Design.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-20}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-20}
+
+\begin{itemize}
+\tightlist
+\item
+  Evolve to typed interfaces.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-20}
+
+\begin{itemize}
+\tightlist
+\item
+  Formal SDK for host↔webview.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/shared/constants/index.ts},
+\texttt{src/core/ai/AIProvider.ts}.
+
+\section{22 --- Component Documentation}\label{component-documentation}
+
+\subsection{Purpose}\label{purpose-21}
+
+To document the key frontend and backend components of the repository.
+
+\subsection{Overview}\label{overview-21}
+
+Component documentation covers the React components of the webview and
+the host-side command/service modules.
+
+\subsection{Detailed Sections}\label{detailed-sections-21}
+
+\subsubsection{22.1 Webview components}\label{webview-components}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Component
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+File
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+App & \texttt{src/webview/App.tsx} & Root component, view state machine,
+message routing \\
+Layout & \texttt{src/webview/components/Layout.tsx} & App shell \\
+AppHeader & \texttt{src/webview/components/AppHeader.tsx} & Unified
+navigation (Phase 8) \\
+Theme / tokens & \texttt{src/webview/components/Theme.ts} & Design
+tokens, colors, spacing, typography \\
+Primitives & \texttt{src/webview/components/primitives.tsx} & Box, Text,
+etc. \\
+Dashboard & \texttt{src/webview/pages/Dashboard.tsx} & Overview, quick
+actions, stats \\
+AlgorithmLibrary & \texttt{src/webview/pages/AlgorithmLibrary.tsx} &
+Search/filter \\
+AlgorithmDetail & \texttt{src/webview/pages/AlgorithmDetail.tsx} &
+Theory/code/complexity \\
+AlgorithmVisualizer & \texttt{src/webview/pages/AlgorithmVisualizer.tsx}
+& Playback UI \\
+ComplexityAnalyzerPage &
+\texttt{src/webview/pages/ComplexityAnalyzerPage.tsx} & Analysis \\
+PerformanceLabPage & \texttt{src/webview/pages/PerformanceLabPage.tsx} &
+Benchmarks \\
+AlgorithmComparisonPage &
+\texttt{src/webview/pages/AlgorithmComparisonPage.tsx} & Comparison \\
+CodePlaygroundPage & \texttt{src/webview/pages/CodePlaygroundPage.tsx} &
+C playground \\
+PracticePage & \texttt{src/webview/pages/PracticePage.tsx} & Practice
+centre \\
+QuizPage & \texttt{src/webview/pages/QuizPage.tsx} & Quiz \\
+CodingChallengesPage &
+\texttt{src/webview/pages/CodingChallengesPage.tsx} & Challenges \\
+PracticalPreparationPage &
+\texttt{src/webview/pages/PracticalPreparationPage.tsx} & Practicals \\
+LearningProgressPage &
+\texttt{src/webview/pages/LearningProgressPage.tsx} & Progress \\
+AIAssistant & \texttt{src/webview/pages/AIAssistant.tsx} & AI chat \\
+OnboardingPage & \texttt{src/webview/pages/OnboardingPage.tsx} &
+Onboarding \\
+\end{longtable}
+
+AI sub-components: \texttt{AIMessage}, \texttt{AIMarkdown},
+\texttt{AIProviderSettings}, \texttt{AIVisualizationAssistant},
+\texttt{AIPracticeTools}, \texttt{AIQuestionReview},
+\texttt{AIContextPublisher}.
+
+Complexity sub-components: \texttt{ComplexitySummary},
+\texttt{ComplexityDerivation}, \texttt{ComplexityChart},
+\texttt{ComplexityGrowthChart}, \texttt{BenchmarkResults},
+\texttt{ComparisonResultsTable}, \texttt{ComplexityReportPreview}.
+
+Playground sub-components: \texttt{CodeEditor}, execution/console
+components.
+
+\subsubsection{22.2 Host components}\label{host-components}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Component
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+File
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Extension entry & \texttt{src/extension/extension.ts} & Activation \\
+Command registration & \texttt{src/extension/commands/index.ts} &
+Commands, panels, routing, webview HTML/CSP \\
+AI handler & \texttt{src/extension/ai/message-handler.ts} & AI message
+orchestration \\
+Playground handler &
+\texttt{src/extension/playground/message-handler.ts} & Playground
+messages \\
+Practice handler & \texttt{src/extension/practice/message-handler.ts} &
+Practice messages \\
+\end{longtable}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{graph TD}
+\NormalTok{    APP["App"] {-}{-}\textgreater{} PAGES["Pages"]}
+\NormalTok{    PAGES {-}{-}\textgreater{} COMPS["Components"]}
+\NormalTok{    COMPS {-}{-}\textgreater{} HOOKS["Hooks"]}
+\NormalTok{    HOOKS {-}{-}\textgreater{} SERVICES["Services"]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-21}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/**}, \texttt{src/extension/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-21}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./22-Component-Documentation.md}{22-Component-Documentation.md}
+  (this file),
+  \href{./23-Module-Documentation.md}{23-Module-Documentation.md},
+  \href{./10-Frontend-Architecture.md}{10-Frontend-Architecture.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-21}
+
+\begin{itemize}
+\tightlist
+\item
+  React, design tokens, core services, message protocol.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-21}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep components presentational; extract containers.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-21}
+
+\begin{itemize}
+\tightlist
+\item
+  Storybook-style component documentation.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/webview/**},
+\texttt{src/extension/**}.
+
+\textbf{Unable to determine from repository:} formal component API
+catalog beyond above.
+
+\section{23 --- Module Documentation}\label{module-documentation}
+
+\subsection{Purpose}\label{purpose-22}
+
+To document the internal modules of the repository by capability.
+
+\subsection{Overview}\label{overview-22}
+
+Modules are organized under
+\texttt{src/core/\textless{}domain\textgreater{}/},
+\texttt{src/webview/\textless{}layer\textgreater{}/},
+\texttt{src/extension/\textless{}layer\textgreater{}/},
+\texttt{src/shared/\textless{}layer\textgreater{}/}.
+
+\subsection{Detailed Sections}\label{detailed-sections-22}
+
+\subsubsection{23.1 Module inventory}\label{module-inventory}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Module
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Files
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Exports / purpose
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+algorithms & \texttt{index.ts}, \texttt{registry.ts}, \texttt{types.ts},
+\texttt{sorting/*}, \texttt{searching/*} & Registry + metadata \\
+visualization & \texttt{engine/*}, \texttt{generators/*},
+\texttt{types/*} & Traces \& playback \\
+complexity & \texttt{analyzer/**}, \texttt{counters/**},
+\texttt{benchmarking/**}, \texttt{comparison/**}, \texttt{reports/**},
+\texttt{learning/**}, \texttt{space/**}, \texttt{explanations/**},
+\texttt{input/**}, \texttt{types/**} & Full analysis suite \\
+execution & \texttt{**} & Local execution \\
+compiler & \texttt{**} & GCC integration \& diagnostics \\
+debugging & \texttt{**} & GDB adapter \\
+playground & \texttt{**} & Programs/templates/tests \\
+practice & \texttt{**} & Assessments facade \\
+questions & \texttt{**} & Question bank \\
+quizzes & \texttt{**} & Quiz engine \\
+challenges & \texttt{**} & Challenge bank/evaluator \\
+practicals & \texttt{**} & Practicals/mock/viva \\
+progress & \texttt{**} & Progress analytics \\
+achievements & \texttt{**} & Achievements \\
+bookmarks & \texttt{**} & Bookmarks \\
+storage & \texttt{**} & Persistence \\
+ai & \texttt{**} & Assistant \\
+testing & \texttt{**} & Test runner \\
+tracing & \texttt{**} & Source mapping \\
+\end{longtable}
+
+(Module list is abridged; full tree in
+\texttt{./25-Folder-Structure.md}.)
+
+\subsection{Code References}\label{code-references-22}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-22}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./24-Codebase-Structure.md}{24-Codebase-Structure.md},
+  \href{./25-Folder-Structure.md}{25-Folder-Structure.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-22}
+
+\begin{itemize}
+\tightlist
+\item
+  Internal module imports.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-22}
+
+\begin{itemize}
+\tightlist
+\item
+  Enforce module boundary rules (no cross-layer imports).
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-22}
+
+\begin{itemize}
+\tightlist
+\item
+  Module federation.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/**} directory tree.
+
+\textbf{Unable to determine from repository:} formal module interface
+contracts beyond exported symbols.
+
+\section{24 --- Codebase Structure}\label{codebase-structure}
+
+\subsection{Purpose}\label{purpose-23}
+
+To describe the top-level and logical codebase structure.
+
+\subsection{Overview}\label{overview-23}
+
+The repository is organized by layer:
+
+\begin{verbatim}
+src/
+  core/       ~24.7k LOC — domain logic
+  extension/  ~2.1k LOC — VS Code host layer
+  shared/     ~341 LOC — cross-cutting contracts
+  webview/    ~14.7k LOC — React UI
+docs/, test files, config files at root
+\end{verbatim}
+
+\subsection{Detailed Sections}\label{detailed-sections-23}
+
+\subsubsection{24.1 Layer
+responsibilities}\label{layer-responsibilities}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Layer
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Path
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Core & \texttt{src/core/} & Algorithms, visualization, complexity,
+execution, compiler, debugging, AI, practice content, progress,
+storage \\
+Host & \texttt{src/extension/} & Commands, panels, services,
+AI/playground/practice message handlers, provider glue \\
+Shared & \texttt{src/shared/} & Constants, types, utils \\
+Webview & \texttt{src/webview/} & Pages, components, hooks, services,
+types, utils, design tokens \\
+\end{longtable}
+
+\subsubsection{24.2 Logical grouping within
+core}\label{logical-grouping-within-core}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{algorithms/}, \texttt{visualization/}, \texttt{complexity/},
+  \texttt{execution/}, \texttt{compiler/}, \texttt{debugging/},
+  \texttt{playground/}, \texttt{practice/}, \texttt{questions/},
+  \texttt{quizzes/}, \texttt{challenges/}, \texttt{practicals/},
+  \texttt{assessments/}, \texttt{progress/}, \texttt{achievements/},
+  \texttt{bookmarks/}, \texttt{storage/}, \texttt{ai/},
+  \texttt{testing/}, \texttt{tracing/}, \texttt{code-data/},
+  \texttt{types/}.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-23}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/} tree, \texttt{package.json}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-23}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./25-Folder-Structure.md}{25-Folder-Structure.md},
+  \href{./24-Codebase-Structure.md}{24-Codebase-Structure.md} (this
+  file).
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-23}
+
+\begin{itemize}
+\tightlist
+\item
+  Internal cross-layer imports.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-23}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep layer boundaries strict.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-23}
+
+\begin{itemize}
+\tightlist
+\item
+  Enforce via lint/CI rules.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{find\ src\ -type\ f}, \texttt{wc\ -l}
+analysis.
+
+\textbf{Unable to determine from repository:} formal package management
+boundaries.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{25 --- Folder Structure}\label{folder-structure}
+
+\subsection{Purpose}\label{purpose-24}
+
+To document the folder hierarchy of the repository.
+
+\subsection{Overview}\label{overview-24}
+
+\begin{verbatim}
+documents/          ← this documentation suite
+src/
+  core/             domain modules (~30 areas)
+  extension/         host layer
+  shared/           cross-cutting
+  webview/          UI layer
+docs/               phase-level design docs
+test/, tests/       test suites
+resources/          bundled learning content
+media/              icon assets
+dist/               build output (generated)
+\end{verbatim}
+
+\subsection{Detailed Sections}\label{detailed-sections-24}
+
+\subsubsection{25.1 Source tree}\label{source-tree}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/algorithms/} --- registry, types, sorting, searching.
+\item
+  \texttt{src/core/visualization/} --- engine, generators, types.
+\item
+  \texttt{src/core/complexity/} --- analyzer, counters, benchmarking,
+  comparison, reports, learning, space, explanations, input, types.
+\item
+  \texttt{src/core/ai/} --- providers, features, prompts, retrieval,
+  context, conversation, validation, config, types.
+\item
+  \texttt{src/core/practice/} --- practice facade and shared types; plus
+  questions, quizzes, challenges, practicals, progress, achievements,
+  bookmarks, assessments, storage, debugging, execution, compiler,
+  playground, testing, tracing domains.
+\item
+  \texttt{src/webview/} --- pages, components (by domain), hooks,
+  services, types, utils, Theme.
+\item
+  \texttt{src/extension/} --- entry, commands, services, ai, playground,
+  practice, providers.
+\item
+  \texttt{src/shared/} --- constants, types, utils.
+\end{itemize}
+
+\subsubsection{25.2 Supporting folders}\label{supporting-folders}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{docs/} --- phase design documents (ARCHITECTURE,
+  VISUALIZATION\_ENGINE, PHASE4--8, PRD, TRD, ROADMAP, SECURITY,
+  TESTING, USER\_GUIDE, DEVELOPMENT, INSTALLATION, RELEASE\_GUIDE,
+  TROUBLESHOOTING).
+\item
+  \texttt{test/} --- VS Code extension test harness
+  (\texttt{extension.test.js}, @vscode/test-cli).
+\item
+  \texttt{tests/unit/} --- Vitest unit tests organized by domain.
+\item
+  \texttt{resources/algorithms/} --- bundled algorithm markdown content.
+\item
+  \texttt{media/} --- icon assets (\texttt{icon.png},
+  \texttt{icon.svg}).
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{graph TD}
+\NormalTok{    ROOT["hack{-}the{-}algorithms"] {-}{-}\textgreater{} SRC["src"]}
+\NormalTok{    SRC {-}{-}\textgreater{} CORE["core"]}
+\NormalTok{    SRC {-}{-}\textgreater{} EXT["extension"]}
+\NormalTok{    SRC {-}{-}\textgreater{} WEB["webview"]}
+\NormalTok{    SRC {-}{-}\textgreater{} SH["shared"]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-24}
+
+\begin{itemize}
+\tightlist
+\item
+  Repository tree, \texttt{tsconfig.json}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-24}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./24-Codebase-Structure.md}{24-Codebase-Structure.md},
+  \href{./25-Folder-Structure.md}{25-Folder-Structure.md} (this file).
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-24}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-24}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep new domains under
+  \texttt{src/core/\textless{}domain\textgreater{}/}.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-24}
+
+\begin{itemize}
+\tightlist
+\item
+  Automated folder-structure linting.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{find\ src\ -type\ f}, \texttt{ls} of
+supporting folders.
+
+\textbf{Unable to determine from repository:} exhaustive folder list
+beyond above.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{26 --- Environment
+Configuration}\label{environment-configuration}
+
+\subsection{Purpose}\label{purpose-25}
+
+To document required, optional and default configuration of the
+extension and its development environment.
+
+\subsection{Overview}\label{overview-25}
+
+Configuration surfaces:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  VS Code extension settings (contributed via \texttt{package.json}
+  \texttt{contributes.configuration}).
+\item
+  AI assistant settings (\texttt{daaCompanion.ai.*}).
+\item
+  Toolchain/compiler settings used by the playground.
+\item
+  Development environment (Node 22, npm, VS Code engine \^{}1.85.0).
+\end{enumerate}
+
+\subsection{Detailed Sections}\label{detailed-sections-25}
+
+\subsubsection{26.1 AI assistant settings}\label{ai-assistant-settings}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Setting
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Type
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Default
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Purpose
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{daaCompanion.ai.provider} & string enum & \texttt{local} &
+\texttt{local}, \texttt{local-llm}, \texttt{openai}, \texttt{gemini} \\
+\texttt{daaCompanion.ai.model} & string & \texttt{""} & Model id; empty
+= provider default \\
+\texttt{daaCompanion.ai.temperature} & number & \texttt{0.4} & 0--2 \\
+\texttt{daaCompanion.ai.maxTokens} & number & \texttt{1500} & Min 64 \\
+\texttt{daaCompanion.ai.timeoutMs} & number & \texttt{60000} &
+1000--300000 \\
+\texttt{daaCompanion.ai.maxContextMessages} & number & \texttt{12} &
+1+ \\
+\texttt{daaCompanion.ai.maxContextCharacters} & number & \texttt{12000}
+& 500+ \\
+\texttt{daaCompanion.ai.useLocalResources} & boolean & \texttt{true} &
+Include bundled verified resources \\
+\texttt{daaCompanion.ai.allowExternalContext} & boolean & \texttt{false}
+& Consent for external context \\
+\texttt{daaCompanion.ai.streaming} & boolean & \texttt{true} & Stream
+answers \\
+\texttt{daaCompanion.ai.localBaseUrl} & string &
+\texttt{http://localhost:11434} & Local LLM server (Ollama
+compatible) \\
+\end{longtable}
+
+\subsubsection{26.2 Toolchain / playground
+settings}\label{toolchain-playground-settings}
+
+Unable to determine from repository: the exact contributed compiler
+settings keys were not enumerated; compiler options are applied through
+\texttt{UPDATE\_COMPILER\_CONFIG} / \texttt{GET\_COMPILER\_STATUS}
+messages.
+
+\subsection{Code References}\label{code-references-25}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json} (\texttt{contributes.configuration}),
+  \texttt{src/core/ai/AIConfiguration.ts},
+  \texttt{src/core/compiler/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-25}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./26-Environment-Configuration.md}{26-Environment-Configuration.md}
+  (this file), \href{./27-Deployment-Guide.md}{27-Deployment-Guide.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-25}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code settings API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-25}
+
+\begin{itemize}
+\tightlist
+\item
+  Centralize all settings keys in \texttt{src/shared/constants}.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-25}
+
+\begin{itemize}
+\tightlist
+\item
+  Schema validation for all settings.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json},
+\texttt{src/core/ai/AIConfiguration.ts}.
+
+\textbf{Unable to determine from repository:} full list of
+compiler-related contributed settings keys.
+
+\section{27 --- Deployment Guide}\label{deployment-guide}
+
+\subsection{Purpose}\label{purpose-26}
+
+To describe how to build, package, validate and publish the extension.
+
+\subsection{Overview}\label{overview-26}
+
+The deployment pipeline is GitHub Actions based; local build commands
+are defined in \texttt{package.json}.
+
+\subsection{Detailed Sections}\label{detailed-sections-26}
+
+\subsubsection{27.1 Local build}\label{local-build}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{npm}\NormalTok{ install}
+\ExtensionTok{npm}\NormalTok{ run compile        }\CommentTok{\# node esbuild.js}
+\ExtensionTok{npm}\NormalTok{ run watch          }\CommentTok{\# node esbuild.js {-}{-}watch}
+\ExtensionTok{npm}\NormalTok{ run check{-}types}
+\ExtensionTok{npm}\NormalTok{ run lint}
+\ExtensionTok{npm}\NormalTok{ run test}
+\ExtensionTok{npm}\NormalTok{ run package        }\CommentTok{\# vsce package}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{27.2 Artifacts}\label{artifacts}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{dist/extension.js} (+ sourcemap) --- host bundle, CJS, node18,
+  external \texttt{vscode}.
+\item
+  \texttt{dist/webview.js} (+ sourcemap) --- webview bundle, IIFE,
+  browser, es2020, automatic JSX.
+\item
+  \texttt{dist/daa-learning-companion-\textless{}version\textgreater{}.vsix}
+  --- packaged extension.
+\end{itemize}
+
+\subsubsection{27.3 Release process}\label{release-process}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{.github/workflows/release.yml}: on GitHub release published
+  (or manual dispatch) → validate job (typecheck, lint, compile, test,
+  \texttt{vsce\ package\ -\/-no-dependencies}) → publish job
+  (\texttt{vsce\ publish\ -\/-no-dependencies\ -\/-no-update-rc}, secret
+  \texttt{VSCE\_PAT}, GitHub environment \texttt{marketplace}).
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{graph LR}
+\NormalTok{    DEV["Developer"] {-}{-}\textgreater{} CI["CI Pipeline"]}
+\NormalTok{    CI {-}{-}\textgreater{} VSIX["VSIX Package"]}
+\NormalTok{    VSIX {-}{-}\textgreater{} PUB["VS Code Marketplace"]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-26}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{esbuild.js}, \texttt{.github/workflows/release.yml},
+  \texttt{package.json}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-26}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./28-CICD.md}{28-CICD.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-26}
+
+\begin{itemize}
+\tightlist
+\item
+  Node 22, VSIX tooling.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-26}
+
+\begin{itemize}
+\tightlist
+\item
+  Gate publish on marketplace environment approval.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-26}
+
+\begin{itemize}
+\tightlist
+\item
+  Automated smoke tests in VS Code test harness before publish.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{esbuild.js},
+\texttt{.github/workflows/release.yml}, \texttt{package.json}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Unable to determine from repository:} production hosting
+targets.
+
+\section{28 --- CI/CD}\label{cicd}
+
+\subsection{Purpose}\label{purpose-27}
+
+To describe the continuous integration and delivery pipelines.
+
+\subsection{Overview}\label{overview-27}
+
+Three workflows exist in \texttt{.github/workflows/}.
+
+\subsection{Detailed Sections}\label{detailed-sections-27}
+
+\subsubsection{\texorpdfstring{28.1 CI
+(\texttt{ci.yml})}{28.1 CI (ci.yml)}}\label{ci-ci.yml}
+
+On push/PR to \texttt{master}/\texttt{main}: checkout, Node 22 + npm
+cache, \texttt{npm\ ci}, \texttt{npm\ run\ check-types},
+\texttt{npm\ run\ lint}, \texttt{npm\ run\ compile},
+\texttt{npm\ run\ test}.
+
+\subsubsection{\texorpdfstring{28.2 Test
+(\texttt{test.yml})}{28.2 Test (test.yml)}}\label{test-test.yml}
+
+Same pipeline plus VSIX packaging validation
+(\texttt{vsce\ package\ -\/-no-dependencies\ -o\ dist/daa-learning-companion-validation.vsix}).
+
+\subsubsection{\texorpdfstring{28.3 Release
+(\texttt{release.yml})}{28.3 Release (release.yml)}}\label{release-release.yml}
+
+Validate then publish jobs; publish conditional on release event and
+GitHub environment \texttt{marketplace}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{flowchart TD}
+\NormalTok{    PR["Pull Request"] {-}{-}\textgreater{} CI["CI Pipeline"]}
+\NormalTok{    PUSH["Push"] {-}{-}\textgreater{} CI}
+\NormalTok{    CI {-}{-}\textgreater{} TEST["Unit Tests"]}
+\NormalTok{    CI {-}{-}\textgreater{} COMPILE["Compile"]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Code References}\label{code-references-27}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{.github/workflows/ci.yml},
+  \texttt{.github/workflows/test.yml},
+  \texttt{.github/workflows/release.yml}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-27}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./27-Deployment-Guide.md}{27-Deployment-Guide.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-27}
+
+\begin{itemize}
+\tightlist
+\item
+  GitHub Actions, Node 22.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-27}
+
+\begin{itemize}
+\tightlist
+\item
+  Add security scanning (CodeQL, dependency review).
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-27}
+
+\begin{itemize}
+\tightlist
+\item
+  Nightly build smoke tests.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{.github/workflows/ci.yml},
+\texttt{test.yml}, \texttt{release.yml}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Unable to determine from repository:} release approval SLAs.
+
+\section{29 --- Security}\label{security}
+
+\subsection{Purpose}\label{purpose-28}
+
+To document the security posture of the extension as implemented in
+source.
+
+\subsection{Overview}\label{overview-28}
+
+Security-relevant design decisions implemented in the repository.
+
+\subsection{Detailed Sections}\label{detailed-sections-28}
+
+\subsubsection{29.1 Webview content security
+policy}\label{webview-content-security-policy}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{default-src\ \textquotesingle{}none\textquotesingle{};\ style-src\ \textquotesingle{}self\textquotesingle{}\ \textquotesingle{}unsafe-inline\textquotesingle{};\ script-src\ \textquotesingle{}nonce-…\textquotesingle{};\ img-src\ \textquotesingle{}self\textquotesingle{}\ data:}
+  in \texttt{getWebviewContent}
+  (\texttt{src/extension/commands/index.ts}).
+\item
+  Per-load random nonce (\texttt{randomUUID()}); CSP updated per load
+  (Phase 8 hardening).
+\end{itemize}
+
+\subsubsection{29.2 AI credential
+handling}\label{ai-credential-handling}
+
+\begin{itemize}
+\tightlist
+\item
+  API keys stored in VS Code SecretStorage only.
+\item
+  Keys never sent to webview, workspace files, logs or network except to
+  the chosen provider.
+\end{itemize}
+
+\subsubsection{29.3 Consent and privacy}\label{consent-and-privacy}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{daaCompanion.ai.allowExternalContext} gates user-selected
+  context transfer to external providers (default \texttt{false}).
+\item
+  Local provider never applies the consent gate.
+\end{itemize}
+
+\subsubsection{29.4 Execution sandboxing (honest
+limits)}\label{execution-sandboxing-honest-limits}
+
+\begin{itemize}
+\tightlist
+\item
+  No shell execution; unique temporary working directories; minimal
+  environment.
+\item
+  Output caps; timeouts; cancellation; argument validation (Phase 5).
+\item
+  Documented limitation: a timeout is not a sandbox.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-28}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/extension/commands/index.ts},
+  \texttt{src/core/ai/AIContextBuilder.ts},
+  \texttt{src/core/ai/providers/*}, \texttt{src/core/compiler/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-28}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./14-Authentication.md}{14-Authentication.md},
+  \href{./15-Authorization.md}{15-Authorization.md},
+  \href{./37-Logging.md}{37-Logging.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-28}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code API, SecretStorage.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-28}
+
+\begin{itemize}
+\tightlist
+\item
+  Add automated security review to CI.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-28}
+
+\begin{itemize}
+\tightlist
+\item
+  Optional container-based execution sandbox.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/extension/commands/index.ts},
+\texttt{src/core/ai/**}.
+
+\textbf{Unable to determine from repository:} penetration testing
+reports, third-party audits.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Unable to determine from repository:} formal threat model
+documentation.
+
+\section{30 --- Performance}\label{performance}
+
+\subsection{Purpose}\label{purpose-29}
+
+To document performance characteristics, benchmarks and optimizations
+implemented in the repository.
+
+\subsection{Overview}\label{overview-29}
+
+Performance-relevant design exists in the complexity/performance lab,
+the visualizer timeline and the AI context assembly.
+
+\subsection{Detailed Sections}\label{detailed-sections-29}
+
+\subsubsection{30.1 Performance lab
+design}\label{performance-lab-design}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{BenchmarkRunner} performs warm-up runs plus repeated timed
+  trials on the identical dataset.
+\item
+  Output validation before accepting timings; cancellation; timeouts;
+  per-algorithm input limits.
+\end{itemize}
+
+\subsubsection{30.2 Measurement honesty}\label{measurement-honesty}
+
+\begin{itemize}
+\tightlist
+\item
+  Benchmark timings describe the \textbf{instrumented TypeScript
+  execution inside the extension host/renderer} --- never native C
+  compiler output.
+\item
+  Operation counts are counted, never estimated from Big-O.
+\end{itemize}
+
+\subsubsection{30.3 Visualizer rendering}\label{visualizer-rendering}
+
+\begin{itemize}
+\tightlist
+\item
+  Phase 8 performance fix: step timeline renders a windowed slice of the
+  trace (30 steps) for large executions, with range caption.
+\end{itemize}
+
+\subsubsection{30.4 AI context
+performance}\label{ai-context-performance}
+
+\begin{itemize}
+\tightlist
+\item
+  Context budgets: \texttt{maxContextMessages} (default 12),
+  \texttt{maxContextCharacters} (default 12000).
+\item
+  Context truncation is reported when the budget is exceeded.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-29}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/complexity/benchmarking/BenchmarkRunner.ts},
+  \texttt{src/core/visualization/**},
+  \texttt{src/webview/pages/PerformanceLabPage.tsx}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-29}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./30-Performance.md}{30-Performance.md} (this file),
+  \href{./31-Scalability.md}{31-Scalability.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-29}
+
+\begin{itemize}
+\tightlist
+\item
+  Benchmark engine, React rendering.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-29}
+
+\begin{itemize}
+\tightlist
+\item
+  Add frame-rate instrumentation for visualizer rendering.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-29}
+
+\begin{itemize}
+\tightlist
+\item
+  Native C execution timing capture via compiler timing hooks.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:}
+\texttt{src/core/complexity/benchmarking/BenchmarkRunner.ts},
+\texttt{src/webview/pages/PerformanceLabPage.tsx}.
+
+\textbf{Unable to determine from repository:} formal performance
+baselines or load tests.
+
+\section{31 --- Scalability}\label{scalability}
+
+\subsection{Purpose}\label{purpose-30}
+
+To assess scalability characteristics and limits of the design.
+
+\subsection{Overview}\label{overview-30}
+
+The product is a local-first VS Code extension; scalability questions
+are mostly about content volume, retrieval index size and multi-user
+scenarios.
+
+\subsection{Detailed Sections}\label{detailed-sections-30}
+
+\subsubsection{31.1 Current architecture
+limits}\label{current-architecture-limits}
+
+\begin{itemize}
+\tightlist
+\item
+  Single-user, single-window model; local storage.
+\item
+  Retrieval: local embedding index (hashed word/character-trigram
+  vectors with IDF weighting, hybrid ranking) --- scales to bundled
+  corpus size.
+\end{itemize}
+
+\subsubsection{31.2 Growth considerations}\label{growth-considerations}
+
+\begin{itemize}
+\tightlist
+\item
+  Adding many algorithms increases trace-generation and benchmark cost.
+\item
+  Question banks and practicals grow over time; no server-side scaling
+  needed.
+\end{itemize}
+
+\subsubsection{31.3 Out of scope}\label{out-of-scope}
+
+\begin{itemize}
+\tightlist
+\item
+  Multi-tenant, multi-user server architecture (not present in
+  repository).
+\end{itemize}
+
+\subsection{Code References}\label{code-references-30}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/ai/AIRetrievalService.ts},
+  \texttt{src/core/storage/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-30}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./30-Performance.md}{30-Performance.md},
+  \href{./38-Monitoring.md}{38-Monitoring.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-30}
+
+\begin{itemize}
+\tightlist
+\item
+  Local compute.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-30}
+
+\begin{itemize}
+\tightlist
+\item
+  Revisit index strategy if corpus grows beyond bundled set.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-30}
+
+\begin{itemize}
+\tightlist
+\item
+  Server-assisted retrieval for very large corpora.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/ai/AIRetrievalService.ts},
+\texttt{src/core/storage/**}.
+
+\textbf{Unable to determine from repository:} capacity planning data.
+
+\section{32 --- Accessibility}\label{accessibility}
+
+\subsection{Purpose}\label{purpose-31}
+
+To document the accessibility posture of the webview UI.
+
+\subsection{Overview}\label{overview-31}
+
+The webview implements accessibility through VS Code theme tokens, ARIA
+landmarks and keyboard-operable controls.
+
+\subsection{Detailed Sections}\label{detailed-sections-31}
+
+\subsubsection{32.1 Design tokens and
+theming}\label{design-tokens-and-theming}
+
+\begin{itemize}
+\tightlist
+\item
+  Surfaces expressed via \texttt{-\/-vscode-*} CSS custom properties
+  with fallback palettes (\texttt{src/webview/components/Theme.ts}).
+\item
+  \texttt{color-scheme} meta set to \texttt{light\ dark} by the host
+  (\texttt{getWebviewContent}).
+\end{itemize}
+
+\subsubsection{32.2 Phase 8 accessibility
+remediation}\label{phase-8-accessibility-remediation}
+
+\begin{itemize}
+\tightlist
+\item
+  Navigation landmark (\texttt{role="navigation"}) and
+  \texttt{aria-current} on the active navigation entry
+  (\texttt{AppHeader}).
+\item
+  Explicit \texttt{aria-label} on the conversation-delete button.
+\end{itemize}
+
+\subsubsection{32.3 Areas requiring
+validation}\label{areas-requiring-validation}
+
+\begin{itemize}
+\tightlist
+\item
+  Color contrast ratios for custom fallback palettes.
+\item
+  Screen-reader announcements for playback state changes.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-31}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/components/Theme.ts},
+  \texttt{src/webview/components/AppHeader.tsx},
+  \texttt{src/extension/commands/index.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-31}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./32-Accessibility.md}{32-Accessibility.md} (this file),
+  \href{./10-Frontend-Architecture.md}{10-Frontend-Architecture.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-31}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code theme API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-31}
+
+\begin{itemize}
+\tightlist
+\item
+  Add automated axe-based checks to the test suite.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-31}
+
+\begin{itemize}
+\tightlist
+\item
+  Screen-reader live regions for AI streaming updates.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/webview/components/AppHeader.tsx},
+\texttt{src/webview/components/Theme.ts}, \texttt{CHANGELOG.md}.
+
+\textbf{Unable to determine from repository:} WCAG conformance audit
+results.
+
+\section{33 --- SEO}\label{seo}
+
+\subsection{Purpose}\label{purpose-32}
+
+To assess search engine optimization readiness of the product and its
+public-facing content.
+
+\subsection{Overview}\label{overview-32}
+
+The product is a Visual Studio Code extension; there is no owned public
+website in the repository.
+
+\subsection{Detailed Sections}\label{detailed-sections-32}
+
+\subsubsection{33.1 Marketplace metadata}\label{marketplace-metadata}
+
+\begin{itemize}
+\tightlist
+\item
+  Extension description, keywords and categories in
+  \texttt{package.json} contribute to marketplace discoverability.
+\end{itemize}
+
+\subsubsection{33.2 Content}\label{content}
+
+\begin{itemize}
+\tightlist
+\item
+  Algorithm reference content is bundled as markdown in the extension
+  and README.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-32}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{README.md}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-32}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./33-SEO.md}{33-SEO.md} (this file),
+  \href{./01-Project-Overview.md}{01-Project-Overview.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-32}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-32}
+
+\begin{itemize}
+\tightlist
+\item
+  Maintain keyword-rich marketplace metadata.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-32}
+
+\begin{itemize}
+\tightlist
+\item
+  Companion web content for broader organic reach.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json}, \texttt{README.md}.
+
+\textbf{Unable to determine from repository:} organic traffic analytics.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Unable to determine from repository:} any dedicated SEO strategy
+documentation.
+
+\section{34 --- AEO}\label{aeo}
+
+\subsection{Purpose}\label{purpose-33}
+
+To assess Answer Engine Optimization readiness of the product's content.
+
+\subsection{Overview}\label{overview-33}
+
+AEO concerns how content is structured for AI answer engines and LLMs.
+
+\subsection{Detailed Sections}\label{detailed-sections-33}
+
+\subsubsection{34.1 Content structure}\label{content-structure}
+
+\begin{itemize}
+\tightlist
+\item
+  Algorithm entries include theory, pseudocode, C code, complexity and
+  conclusion --- a structure well suited to extractive answering.
+\end{itemize}
+
+\subsubsection{34.2 Assistant integration}\label{assistant-integration}
+
+\begin{itemize}
+\tightlist
+\item
+  The AI assistant's local knowledge base is designed to ground answers
+  in bundled verified material.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-33}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/algorithms/**},
+  \texttt{src/core/ai/AIRetrievalService.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-33}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./34-AEO.md}{34-AEO.md} (this file),
+  \href{./13-API-Documentation.md}{13-API-Documentation.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-33}
+
+\begin{itemize}
+\tightlist
+\item
+  Retrieval service.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-33}
+
+\begin{itemize}
+\tightlist
+\item
+  Maintain clear, citable content blocks.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-33}
+
+\begin{itemize}
+\tightlist
+\item
+  Citation metadata for AI answers.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/core/algorithms/**},
+\texttt{src/core/ai/AIRetrievalService.ts}.
+
+\textbf{Unable to determine from repository:} AEO measurement
+methodology.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Unable to determine from repository:} third-party AEO tooling
+results.
+
+\section{35 --- GEO}\label{geo}
+
+\subsection{Purpose}\label{purpose-34}
+
+To assess Geographic Optimization considerations for the product.
+
+\subsection{Overview}\label{overview-34}
+
+The product is distributed globally via the VS Code Marketplace; content
+is language-agnostic (English algorithm references).
+
+\subsection{Detailed Sections}\label{detailed-sections-34}
+
+\subsubsection{35.1 Distribution}\label{distribution}
+
+\begin{itemize}
+\tightlist
+\item
+  Marketplace listing targets global audience; no locale-specific
+  content.
+\end{itemize}
+
+\subsubsection{35.2 Localization}\label{localization}
+
+\begin{itemize}
+\tightlist
+\item
+  No localization files detected in source.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-34}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{src/}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-34}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./35-GEO.md}{35-GEO.md} (this file),
+  \href{./01-Project-Overview.md}{01-Project-Overview.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-34}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-34}
+
+\begin{itemize}
+\tightlist
+\item
+  Plan localization roadmap.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-34}
+
+\begin{itemize}
+\tightlist
+\item
+  Translated algorithm content.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json}, source tree.
+
+\textbf{Unable to determine from repository:} localization requirements.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{36 --- Observability}\label{observability}
+
+\subsection{Purpose}\label{purpose-35}
+
+To document observability mechanisms implemented in the repository.
+
+\subsection{Overview}\label{overview-35}
+
+The product is a local-first desktop extension; observability is limited
+to extension-host diagnostics surfaces.
+
+\subsection{Detailed Sections}\label{detailed-sections-35}
+
+\subsubsection{36.1 Diagnostic surfaces}\label{diagnostic-surfaces}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{GET\_DEBUG\_STATE} / \texttt{DEBUG\_STATE\_CHANGED} messages
+  for debugger state.
+\item
+  Playground status via \texttt{GET\_COMPILER\_STATUS} and compiler
+  status messages.
+\end{itemize}
+
+\subsubsection{36.2 Limitations}\label{limitations}
+
+\begin{itemize}
+\tightlist
+\item
+  No centralized logging, metrics collection, tracing SDK or error
+  reporting service integrated in source.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-35}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/shared/constants/index.ts},
+  \texttt{src/core/debugging/**}, \texttt{src/core/compiler/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-35}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./36-Observability.md}{36-Observability.md} (this file),
+  \href{./37-Logging.md}{37-Logging.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-35}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-35}
+
+\begin{itemize}
+\tightlist
+\item
+  Integrate an error-reporting sink.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-35}
+
+\begin{itemize}
+\tightlist
+\item
+  Telemetry events for learning milestones.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/shared/constants/index.ts}.
+
+\textbf{Unable to determine from repository:} production telemetry
+pipeline.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{37 --- Logging}\label{logging}
+
+\subsection{Purpose}\label{purpose-36}
+
+To document logging behavior in the repository.
+
+\subsection{Overview}\label{overview-36}
+
+Logging is implemented through standard console/output mechanisms and VS
+Code output channels where present; no structured logging framework is
+used.
+
+\subsection{Detailed Sections}\label{detailed-sections-36}
+
+\subsubsection{37.1 Mechanisms}\label{mechanisms}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{console} usage permitted (\texttt{no-console} off in ESLint
+  config).
+\item
+  Potential \texttt{vscode.OutputChannel} usage for host diagnostics.
+\end{itemize}
+
+\subsubsection{37.2 Format}\label{format}
+
+\begin{itemize}
+\tightlist
+\item
+  Unable to determine from repository: no structured log format
+  specification found.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-36}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{eslint.config.mjs}, \texttt{src/}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-36}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./37-Logging.md}{37-Logging.md} (this file),
+  \href{./36-Observability.md}{36-Observability.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-36}
+
+\begin{itemize}
+\tightlist
+\item
+  VS Code API.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-36}
+
+\begin{itemize}
+\tightlist
+\item
+  Adopt structured logging format.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-36}
+
+\begin{itemize}
+\tightlist
+\item
+  Log redaction for AI payloads.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{eslint.config.mjs}, source scan.
+
+\textbf{Unable to determine from repository:} log retention or shipping
+strategy.
+
+\section{38 --- Monitoring}\label{monitoring}
+
+\subsection{Purpose}\label{purpose-37}
+
+To document monitoring approach in the repository.
+
+\subsection{Overview}\label{overview-37}
+
+Monitoring is limited to local test execution and in-product status
+surfaces; no external monitoring platform is integrated.
+
+\subsection{Detailed Sections}\label{detailed-sections-37}
+
+\subsubsection{38.1 In-product monitoring}\label{in-product-monitoring}
+
+\begin{itemize}
+\tightlist
+\item
+  Quiz/progress state persisted locally; no analytics events emitted in
+  source.
+\end{itemize}
+
+\subsubsection{38.2 Operational
+monitoring}\label{operational-monitoring}
+
+\begin{itemize}
+\tightlist
+\item
+  CI workflows (\texttt{ci.yml}, \texttt{test.yml}) act as build/test
+  monitoring.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-37}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{.github/workflows/*.yml}, \texttt{src/core/progress/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-37}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./38-Monitoring.md}{38-Monitoring.md} (this file),
+  \href{./28-CICD.md}{28-CICD.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-37}
+
+\begin{itemize}
+\tightlist
+\item
+  GitHub Actions.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-37}
+
+\begin{itemize}
+\tightlist
+\item
+  Add release health checks.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-37}
+
+\begin{itemize}
+\tightlist
+\item
+  Usage analytics (privacy-gated).
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{.github/workflows/*.yml}.
+
+\textbf{Unable to determine from repository:} APM integration.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{39 --- Testing Strategy}\label{testing-strategy}
+
+\subsection{Purpose}\label{purpose-38}
+
+To document the testing strategy of the repository.
+
+\subsection{Overview}\label{overview-38}
+
+Two test layers exist: a Vitest unit suite and a VS Code extension test
+harness.
+
+\subsection{Detailed Sections}\label{detailed-sections-38}
+
+\subsubsection{\texorpdfstring{39.1 Unit tests
+(\texttt{tests/unit/**})}{39.1 Unit tests (tests/unit/**)}}\label{unit-tests-testsunit}
+
+\begin{itemize}
+\tightlist
+\item
+  Framework: Vitest (\texttt{vitest.config.ts}, include
+  \texttt{tests/unit/**/*.test.ts(x)}).
+\item
+  Coverage areas: AI, algorithms, challenges, compiler, complexity,
+  debugging, execution, navigation, onboarding, playground, practicals,
+  practice, progress, questions, quizzes, testing, tracing,
+  visualization.
+\end{itemize}
+
+\subsubsection{\texorpdfstring{39.2 VS Code harness
+(\texttt{test/**})}{39.2 VS Code harness (test/**)}}\label{vs-code-harness-test}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{@vscode/test-cli} (\texttt{.vscode-test.mjs}, files
+  \texttt{test/**/*.test.js}).
+\end{itemize}
+
+\subsubsection{39.3 Quality gates}\label{quality-gates}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{npm\ run\ check-types} (tsc --noEmit, strict,
+  noUnusedLocals/Parameters).
+\item
+  \texttt{npm\ run\ lint} (ESLint, TS + legacy config).
+\item
+  CI runs type check, lint, compile, unit tests
+  (\texttt{.github/workflows/ci.yml}).
+\end{itemize}
+
+\subsection{Code References}\label{code-references-38}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{vitest.config.ts}, \texttt{.vscode-test.mjs},
+  \texttt{tests/unit/**}, \texttt{test/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-38}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./39-Testing-Strategy.md}{39-Testing-Strategy.md} (this file),
+  \href{./40-Manual-Test-Cases.md}{40-Manual-Test-Cases.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-38}
+
+\begin{itemize}
+\tightlist
+\item
+  Vitest, @vscode/test-cli, TypeScript, ESLint.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-38}
+
+\begin{itemize}
+\tightlist
+\item
+  Add mutation testing for counting engines.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-38}
+
+\begin{itemize}
+\tightlist
+\item
+  E2E tests via VS Code extension testing.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{vitest.config.ts},
+\texttt{.vscode-test.mjs}, \texttt{tests/unit/**},
+\texttt{.github/workflows/ci.yml}.
+
+\textbf{Unable to determine from repository:} coverage thresholds.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{40 --- Manual Test Cases}\label{manual-test-cases}
+
+\subsection{Purpose}\label{purpose-39}
+
+To list manual test cases for features without automated coverage.
+
+\subsection{Overview}\label{overview-39}
+
+Manual verification scenarios derived from source behaviour.
+
+\subsection{Detailed Sections}\label{detailed-sections-39}
+
+\subsubsection{40.1 Visualization}\label{visualization}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open sorting algorithm detail → Visualize → play, pause, step,
+  restart.
+\item
+  Input validation error paths (invalid array size).
+\end{enumerate}
+
+\subsubsection{40.2 Playground}\label{playground}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Compile C with error → diagnostics shown with source line.
+\item
+  Run with timeout → status transitions.
+\item
+  Debug session start/step.
+\end{enumerate}
+
+\subsubsection{40.3 Practice}\label{practice}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Quiz submission scoring.
+\item
+  Challenge hidden test acceptance.
+\end{enumerate}
+
+\subsubsection{40.4 AI assistant}\label{ai-assistant}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Local provider answer without key.
+\item
+  External provider consent flow.
+\end{enumerate}
+
+\subsection{Code References}\label{code-references-39}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/webview/pages/*}, \texttt{src/extension/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-39}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./40-Manual-Test-Cases.md}{40-Manual-Test-Cases.md} (this file),
+  \href{./39-Testing-Strategy.md}{39-Testing-Strategy.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-39}
+
+\begin{itemize}
+\tightlist
+\item
+  Local toolchain for execution tests.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-39}
+
+\begin{itemize}
+\tightlist
+\item
+  Convert high-value cases to automated tests.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-39}
+
+\begin{itemize}
+\tightlist
+\item
+  Automated visual regression tests.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{src/webview/pages/*},
+\texttt{src/extension/**}.
+
+\textbf{Unable to determine from repository:} formal manual test plan
+document.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{41 --- Risk Assessment}\label{risk-assessment}
+
+\subsection{Purpose}\label{purpose-40}
+
+To catalogue risks identified during repository analysis.
+
+\subsection{Overview}\label{overview-40}
+
+Risk categories: technical, security, operational, product.
+
+\subsection{Detailed Sections}\label{detailed-sections-40}
+
+\subsubsection{41.1 Technical risks}\label{technical-risks}
+
+\begin{itemize}
+\tightlist
+\item
+  Local toolchain dependency (GCC/GDB availability).
+\item
+  Stringly-typed message protocol fragility.
+\end{itemize}
+
+\subsubsection{41.2 Security risks}\label{security-risks}
+
+\begin{itemize}
+\tightlist
+\item
+  Consent bypass risk if settings change.
+\item
+  AI provider data handling.
+\end{itemize}
+
+\subsubsection{41.3 Operational risks}\label{operational-risks}
+
+\begin{itemize}
+\tightlist
+\item
+  Timeout ≠ sandbox (documented limitation).
+\end{itemize}
+
+\subsubsection{41.4 Product risks}\label{product-risks}
+
+\begin{itemize}
+\tightlist
+\item
+  Offline-first constraints limiting provider features.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-40}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/ai/AIContextBuilder.ts},
+  \texttt{src/core/compiler/**}, \texttt{src/core/execution/**}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-40}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./41-Risk-Assessment.md}{41-Risk-Assessment.md} (this file),
+  \href{./29-Security.md}{29-Security.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-40}
+
+\begin{itemize}
+\tightlist
+\item
+  Local toolchain.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-40}
+
+\begin{itemize}
+\tightlist
+\item
+  Maintain risk register.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-40}
+
+\begin{itemize}
+\tightlist
+\item
+  Formal threat model.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} source analysis.
+
+\textbf{Unable to determine from repository:} risk appetite or SLAs.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{42 --- Technical Debt}\label{technical-debt}
+
+\subsection{Purpose}\label{purpose-41}
+
+To catalogue technical debt in the repository.
+
+\subsection{Overview}\label{overview-41}
+
+Known debt items observed during analysis.
+
+\subsection{Detailed Sections}\label{detailed-sections-41}
+
+\subsubsection{42.1 Unused dependencies}\label{unused-dependencies}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{d3}, \texttt{recharts}, \texttt{lucide-react},
+  \texttt{tailwindcss} declared in \texttt{package.json} but not
+  referenced in source (usage verified by search).
+\end{itemize}
+
+\subsubsection{42.2 Duplicate
+implementations}\label{duplicate-implementations}
+
+\begin{itemize}
+\tightlist
+\item
+  Two Theme modules: \texttt{src/webview/Theme.ts} (re-export) and
+  \texttt{src/webview/components/Theme.ts} (tokens).
+\end{itemize}
+
+\subsubsection{42.3 Configuration
+duplication}\label{configuration-duplication}
+
+\begin{itemize}
+\tightlist
+\item
+  ESLint legacy \texttt{.eslintrc.json} and flat
+  \texttt{eslint.config.mjs}.
+\end{itemize}
+
+\subsubsection{42.4 Architecture debt}\label{architecture-debt}
+
+\begin{itemize}
+\tightlist
+\item
+  Stringly-typed webview message protocol.
+\item
+  Large files (e.g., \texttt{src/core/challenges/challenges.ts}
+  \textasciitilde1523 LOC, \texttt{src/core/practicals/practicals.ts}
+  \textasciitilde1170 LOC).
+\end{itemize}
+
+\subsection{Code References}\label{code-references-41}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{src/webview/Theme.ts},
+  \texttt{src/webview/components/Theme.ts}, \texttt{eslint.config.mjs},
+  \texttt{src/core/challenges/challenges.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-41}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./42-Technical-Debt.md}{42-Technical-Debt.md} (this file),
+  \href{./48-Coding-Standards.md}{48-Coding-Standards.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-41}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-41}
+
+\begin{itemize}
+\tightlist
+\item
+  Remove unused dependencies; consolidate configs; type the protocol.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-41}
+
+\begin{itemize}
+\tightlist
+\item
+  Refactor large content modules.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json},
+\texttt{src/webview/Theme.ts}, \texttt{src/webview/components/Theme.ts},
+\texttt{eslint.config.mjs}, source-size analysis.
+
+\textbf{Unable to determine from repository:} explicit debt backlog.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{43 --- Known Issues}\label{known-issues}
+
+\subsection{Purpose}\label{purpose-42}
+
+To list known issues and discrepancies identified during repository
+analysis.
+
+\subsection{Overview}\label{overview-42}
+
+Issues are evidence-based and derived from source inspection.
+
+\subsection{Detailed Sections}\label{detailed-sections-42}
+
+\subsubsection{43.1 Discrepancies}\label{discrepancies}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Issue
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Finding
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Evidence
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Repository identifier casing & \texttt{package.json} repository URL uses
+\texttt{ukown812/...}, git remote uses \texttt{unkown812/...} &
+\texttt{package.json}, \texttt{git\ remote\ -v} \\
+Stale documentation folder & \texttt{docs/documents/} contains a prior
+generated suite & \texttt{docs/documents/} \\
+\end{longtable}
+
+\subsubsection{43.2 Technical limitations}\label{technical-limitations}
+
+\begin{itemize}
+\tightlist
+\item
+  Timeout is not a sandbox for executed C programs (documented, Phase
+  5).
+\item
+  Benchmark timings describe instrumented TypeScript execution, not
+  native C output.
+\end{itemize}
+
+\subsubsection{43.3 Quality gaps}\label{quality-gaps}
+
+\begin{itemize}
+\tightlist
+\item
+  Unused declared dependencies (d3, recharts, lucide-react,
+  tailwindcss).
+\item
+  Duplicate Theme modules and ESLint configs.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-42}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{git\ remote\ -v},
+  \texttt{src/webview/Theme.ts},
+  \texttt{src/webview/components/Theme.ts}, \texttt{eslint.config.mjs}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-42}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./43-Known-Issues.md}{43-Known-Issues.md} (this file),
+  \href{./42-Technical-Debt.md}{42-Technical-Debt.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-42}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-42}
+
+\begin{itemize}
+\tightlist
+\item
+  Resolve identifier casing before marketplace publish of next release.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-42}
+
+\begin{itemize}
+\tightlist
+\item
+  Automated consistency checks.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json}, \texttt{git\ remote\ -v},
+\texttt{docs/documents/}, source scan.
+
+\textbf{Unable to determine from repository:} issue tracker contents.
+
+\section{44 --- Improvement Roadmap}\label{improvement-roadmap}
+
+\subsection{Purpose}\label{purpose-43}
+
+To propose a prioritized improvement roadmap.
+
+\subsection{Overview}\label{overview-43}
+
+Roadmap derived from technical debt, known issues and future feature
+directions.
+
+\subsection{Detailed Sections}\label{detailed-sections-43}
+
+\subsubsection{44.1 Immediate (P0)}\label{immediate-p0}
+
+\begin{itemize}
+\tightlist
+\item
+  Resolve repository identifier casing.
+\item
+  Remove unused dependencies.
+\end{itemize}
+
+\subsubsection{44.2 Short-term (P1)}\label{short-term-p1}
+
+\begin{itemize}
+\tightlist
+\item
+  Consolidate ESLint configuration.
+\item
+  Deduplicate Theme modules.
+\item
+  Type the webview message protocol.
+\end{itemize}
+
+\subsubsection{44.3 Medium-term (P2)}\label{medium-term-p2}
+
+\begin{itemize}
+\tightlist
+\item
+  Refactor large content modules.
+\item
+  Add coverage thresholds.
+\end{itemize}
+
+\subsubsection{44.4 Long-term (P3)}\label{long-term-p3}
+
+\begin{itemize}
+\tightlist
+\item
+  Server-assisted retrieval and scaling.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-43}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{eslint.config.mjs},
+  \texttt{src/webview/Theme.ts},
+  \texttt{src/webview/components/Theme.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-43}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./44-Improvement-Roadmap.md}{44-Improvement-Roadmap.md} (this
+  file), \href{./42-Technical-Debt.md}{42-Technical-Debt.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-43}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-43}
+
+\begin{itemize}
+\tightlist
+\item
+  Sequence per team capacity.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-43}
+
+\begin{itemize}
+\tightlist
+\item
+  Continuous backlog refinement.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} source analysis.
+
+\textbf{Unable to determine from repository:} formal roadmap planning
+process.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{45 --- Future Features}\label{future-features}
+
+\subsection{Purpose}\label{purpose-44}
+
+To catalogue potential future features.
+
+\subsection{Overview}\label{overview-44}
+
+Derived from roadmap and debt analysis.
+
+\subsection{Detailed Sections}\label{detailed-sections-44}
+
+\subsubsection{45.1 Planned}\label{planned}
+
+\begin{itemize}
+\tightlist
+\item
+  Additional algorithm visualizations (graphs, DP, greedy, string
+  matching).
+\item
+  Server-assisted retrieval.
+\item
+  Localization.
+\end{itemize}
+
+\subsubsection{45.2 Considered}\label{considered}
+
+\begin{itemize}
+\tightlist
+\item
+  Collaborative learning rooms.
+\item
+  Native C execution timing capture.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-44}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/algorithms/registry.ts},
+  \texttt{src/core/ai/AIRetrievalService.ts}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-44}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./45-Future-Features.md}{45-Future-Features.md} (this file),
+  \href{./44-Improvement-Roadmap.md}{44-Improvement-Roadmap.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-44}
+
+\begin{itemize}
+\tightlist
+\item
+  TBD.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-44}
+
+\begin{itemize}
+\tightlist
+\item
+  Gate on technical readiness.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-44}
+
+\begin{itemize}
+\tightlist
+\item
+  Continuous discovery.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} source analysis.
+
+\textbf{Unable to determine from repository:} product roadmap authority.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{46 --- Development Guidelines}\label{development-guidelines}
+
+\subsection{Purpose}\label{purpose-45}
+
+To summarise development guidelines for contributors.
+
+\subsection{Overview}\label{overview-45}
+
+Guidelines derived from code style, build and workflow.
+
+\subsection{Detailed Sections}\label{detailed-sections-45}
+
+\subsubsection{46.1 Workflow}\label{workflow}
+
+\begin{itemize}
+\tightlist
+\item
+  Branching: \texttt{master}, \texttt{phase-N} branches; releases via
+  GitHub releases.
+\item
+  Quality gates: type check, lint, compile, test before packaging.
+\end{itemize}
+
+\subsubsection{46.2 Environment}\label{environment}
+
+\begin{itemize}
+\tightlist
+\item
+  Node 22, VS Code engine \^{}1.85.0, npm scripts.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-45}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{.github/workflows/ci.yml},
+  \texttt{tsconfig.json}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-45}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./46-Development-Guidelines.md}{46-Development-Guidelines.md}
+  (this file),
+  \href{./47-Contribution-Guide.md}{47-Contribution-Guide.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-45}
+
+\begin{itemize}
+\tightlist
+\item
+  Node 22, npm.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-45}
+
+\begin{itemize}
+\tightlist
+\item
+  Document onboarding steps.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-45}
+
+\begin{itemize}
+\tightlist
+\item
+  Automated scaffolding for new modules.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json},
+\texttt{.github/workflows/ci.yml}, \texttt{tsconfig.json}.
+
+\textbf{Unable to determine from repository:} full contributor
+onboarding doc.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{47 --- Contribution Guide}\label{contribution-guide}
+
+\subsection{Purpose}\label{purpose-46}
+
+To describe how contributors should engage with the repository.
+
+\subsection{Overview}\label{overview-46}
+
+Contribution path: fork/branch, quality gates, PR expectations.
+
+\subsection{Detailed Sections}\label{detailed-sections-46}
+
+\subsubsection{47.1 Development setup}\label{development-setup}
+
+\begin{itemize}
+\tightlist
+\item
+  Node 22, npm install, \texttt{npm\ run\ compile},
+  \texttt{npm\ run\ test}.
+\end{itemize}
+
+\subsubsection{47.2 Definition of done}\label{definition-of-done}
+
+\begin{itemize}
+\tightlist
+\item
+  Type check, lint, compile, tests pass; VSIX packages.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-46}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{.github/workflows/ci.yml}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-46}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./47-Contribution-Guide.md}{47-Contribution-Guide.md} (this
+  file),
+  \href{./46-Development-Guidelines.md}{46-Development-Guidelines.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-46}
+
+\begin{itemize}
+\tightlist
+\item
+  Node 22, npm.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-46}
+
+\begin{itemize}
+\tightlist
+\item
+  Require checklist in PRs.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-46}
+
+\begin{itemize}
+\tightlist
+\item
+  CODEOWNERS automation.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{package.json},
+\texttt{.github/workflows/ci.yml}.
+
+\textbf{Unable to determine from repository:} contribution policy
+documents.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{48 --- Coding Standards}\label{coding-standards}
+
+\subsection{Purpose}\label{purpose-47}
+
+To document coding standards applied in the repository.
+
+\subsection{Overview}\label{overview-47}
+
+Standards from ESLint (legacy \texttt{.eslintrc.json} and flat
+\texttt{eslint.config.mjs}) and TypeScript strict configuration.
+
+\subsection{Detailed Sections}\label{detailed-sections-47}
+
+\subsubsection{48.1 TypeScript}\label{typescript}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{strict:\ true}, \texttt{noUnusedLocals},
+  \texttt{noUnusedParameters}, \texttt{noEmitOnError}.
+\end{itemize}
+
+\subsubsection{48.2 ESLint rules}\label{eslint-rules}
+
+\begin{itemize}
+\tightlist
+\item
+  Semi required, 2-space indent, double quotes (legacy) / single quotes
+  (flat), \texttt{eqeqeq:\ always}, curly braces, no fallthrough,
+  prefer-const, radix, etc.
+\end{itemize}
+
+\subsubsection{48.3 Formatting}\label{formatting}
+
+\begin{itemize}
+\tightlist
+\item
+  Prettier: singleQuote, printWidth 100, trailingComma es5, LF.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-47}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{tsconfig.json}, \texttt{.eslintrc.json},
+  \texttt{eslint.config.mjs}, \texttt{.prettierrc}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-47}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./48-Coding-Standards.md}{48-Coding-Standards.md} (this file),
+  \href{./42-Technical-Debt.md}{42-Technical-Debt.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-47}
+
+\begin{itemize}
+\tightlist
+\item
+  TypeScript, ESLint, Prettier.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-47}
+
+\begin{itemize}
+\tightlist
+\item
+  Unify ESLint flat config.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-47}
+
+\begin{itemize}
+\tightlist
+\item
+  Enforce Prettier as ESLint formatter.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{tsconfig.json}, \texttt{.eslintrc.json},
+\texttt{eslint.config.mjs}, \texttt{.prettierrc}.
+
+\textbf{Unable to determine from repository:} formal style guide
+document.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{49 --- Glossary}\label{glossary}
+
+\subsection{Purpose}\label{purpose-48}
+
+To define terms used across the documentation suite.
+
+\subsection{Overview}\label{overview-48}
+
+Definitions grounded in source and phase documents.
+
+\subsection{Detailed Sections}\label{detailed-sections-48}
+
+\subsubsection{49.1 Core terms}\label{core-terms}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Term
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Definition
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+DAA & Design and Analysis of Algorithms \\
+Algorithm trace & Deterministic sequence of \texttt{ExecutionStep}
+objects \\
+Operation counter & Counted operation (comparisons, swaps,
+iterations) \\
+THEORETICAL / INSTRUMENTED / ESTIMATED / MEASURED & Data classification
+classes \\
+Provider & AI provider implementation (\texttt{AIProvider}) \\
+\end{longtable}
+
+\subsubsection{49.2 Abbreviations}\label{abbreviations}
+
+\begin{itemize}
+\tightlist
+\item
+  LSP, CSP, CI, CD, PRD, BRD, TRD, AEO, SEO, GEO, KPI, MVP.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-48}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{src/core/visualization/types/*},
+  \texttt{src/core/complexity/types/*}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-48}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./49-Glossary.md}{49-Glossary.md} (this file),
+  \href{./01-Project-Overview.md}{01-Project-Overview.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-48}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-48}
+
+\begin{itemize}
+\tightlist
+\item
+  Maintain glossary with new terms.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-48}
+
+\begin{itemize}
+\tightlist
+\item
+  Internationalization of glossary.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} source and phase docs.
+
+\textbf{Unable to determine from repository:} formal terminology
+management process.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{50 --- Changelog Summary}\label{changelog-summary}
+
+\subsection{Purpose}\label{purpose-49}
+
+To summarise the changelog of the repository.
+
+\subsection{Overview}\label{overview-49}
+
+Versions and phases documented in \texttt{CHANGELOG.md}.
+
+\subsection{Detailed Sections}\label{detailed-sections-49}
+
+\subsubsection{50.1 Version history}\label{version-history}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Version
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Date
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Theme
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.1.0 & 2026-10-01 & Initial release \\
+0.2.0 & 2026-11-10 & Phase 4 --- complexity suite \\
+0.3.0 & 2026-11-10 & Phase 5 --- playground \\
+0.4.0 & 2026-11-10 & Phase 6 --- practice \\
+0.5.0 & 2026-11-11 & Phase 7 --- AI assistant \\
+0.6.0 & 2026-11-11 & Phase 7.1 --- streaming/retrieval/local models \\
+0.6.1 & 2026-11-22 & Phase 7.2 --- assistant completion \\
+0.6.2 & 2026-11-22 & Phase 8 --- release readiness \\
+0.6.3 & 2026-11-22 & Phase 8 --- onboarding \\
+0.6.4 & 2026-11-22 & Phase 8 --- unified
+navigation/CI/CD/accessibility/performance \\
+\end{longtable}
+
+\subsection{Code References}\label{code-references-49}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{CHANGELOG.md}, \texttt{package.json}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-49}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./50-Changelog-Summary.md}{50-Changelog-Summary.md} (this file),
+  \href{./01-Project-Overview.md}{01-Project-Overview.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-49}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-49}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep changelog updated per release.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-49}
+
+\begin{itemize}
+\tightlist
+\item
+  Keep-a-Changelog automation.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} \texttt{CHANGELOG.md}, \texttt{package.json}.
+
+\textbf{Unable to determine from repository:} release cadence beyond
+versions.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Final Report --- Hack The Algorithms (DAA Learning
+Companion)}\label{final-report-hack-the-algorithms-daa-learning-companion}
+
+\subsection{Purpose}\label{purpose-50}
+
+Consolidated final report of the comprehensive repository analysis and
+documentation generation for stakeholders, architects, engineers, QA,
+DevOps and product teams.
+
+\subsection{Overview}\label{overview-50}
+
+This report summarises the reverse-engineered state of the
+\texttt{hack-the-algorithms} repository at version \texttt{0.6.4} and
+catalogues the generated documentation suite in this folder.
+
+\subsection{Detailed Sections}\label{detailed-sections-50}
+
+\subsubsection{1. Repository overview}\label{repository-overview}
+
+\begin{itemize}
+\tightlist
+\item
+  Product: interactive algorithm learning and visualization VS Code
+  extension (\texttt{daa-companion}).
+\item
+  Stack: TypeScript 5.7, React 18.3, esbuild, VS Code API \^{}1.85.0,
+  Vitest.
+\item
+  Architecture: extension host + webview + core + shared.
+\end{itemize}
+
+\subsubsection{2. Technology stack}\label{technology-stack}
+
+\begin{itemize}
+\tightlist
+\item
+  Languages: TypeScript, TypeScript React, C (content), shell
+  (toolchains).
+\item
+  Frameworks/libraries: React, VS Code API, esbuild, Vitest;
+  declared-but-unused d3/recharts/lucide-react/tailwindcss (see
+  Technical Debt).
+\end{itemize}
+
+\subsubsection{3. Feature inventory}\label{feature-inventory}
+
+\begin{itemize}
+\tightlist
+\item
+  Dashboard/library/detail; visualization; complexity suite; C
+  playground/debugging; practice centre; AI assistant; onboarding.
+\end{itemize}
+
+\subsubsection{4. Architecture summary}\label{architecture-summary-1}
+
+\begin{itemize}
+\tightlist
+\item
+  Host/webview split; deterministic traces; local-first persistence;
+  privacy-first AI.
+\end{itemize}
+
+\subsubsection{5. Documentation
+generated}\label{documentation-generated}
+
+\begin{itemize}
+\tightlist
+\item
+  50 numbered documents plus this index (\texttt{documents/README.md}).
+\end{itemize}
+
+\subsubsection{6. Outstanding unknowns}\label{outstanding-unknowns}
+
+\begin{itemize}
+\tightlist
+\item
+  Quantified adoption/KPI data; formal threat model; full ER diagram;
+  production telemetry; localization needs; AEO/SEO measurement
+  baselines.
+\end{itemize}
+
+\subsubsection{7. Key recommendations}\label{key-recommendations}
+
+\begin{itemize}
+\tightlist
+\item
+  Type the webview message protocol; remove unused dependencies;
+  consolidate configs; unify Theme modules; add security scanning.
+\end{itemize}
+
+\subsubsection{8. Suggested next steps}\label{suggested-next-steps}
+
+\begin{itemize}
+\tightlist
+\item
+  Phase 8 backlog completion, provider ecosystem expansion,
+  localization.
+\end{itemize}
+
+\subsection{Code References}\label{code-references-50}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{package.json}, \texttt{src/}, \texttt{documents/README.md}.
+\end{itemize}
+
+\subsection{Related Files}\label{related-files-50}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{./FINAL-REPORT.md}{FINAL-REPORT.md} (this file),
+  \href{./README.md}{README.md}.
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies-50}
+
+\begin{itemize}
+\tightlist
+\item
+  None.
+\end{itemize}
+
+\subsection{Recommendations}\label{recommendations-50}
+
+\begin{itemize}
+\tightlist
+\item
+  Treat this report as living document.
+\end{itemize}
+
+\subsection{Future Improvements}\label{future-improvements-50}
+
+\begin{itemize}
+\tightlist
+\item
+  Continuous documentation regeneration.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Evidence used:} full repository analysis, \texttt{CHANGELOG.md},
+source tree.
+
+\textbf{Unable to determine from repository:} stakeholder-specific
+metrics beyond those recorded here.
+
+\section{Documentation Suite --- Hack The Algorithms (DAA Learning
+Companion)}\label{documentation-suite-hack-the-algorithms-daa-learning-companion}
+
+This folder contains the complete, generated documentation suite for the
+\textbf{Hack The Algorithms} Visual Studio Code extension (\textbf{DAA
+Learning Companion}, extension id \texttt{daa-companion}, publisher
+\texttt{ukown812}, version \texttt{0.6.4}).
+
+The suite is generated from a full reverse engineering of the repository
+and is evidence-based: every claim is traceable to source files,
+folders, classes, functions, APIs, components or workflows that were
+actually present during the analysis. Statements that could not be
+determined from the code are explicitly marked as such.
+
+\subsection{How to use this suite}\label{how-to-use-this-suite}
+
+\begin{itemize}
+\tightlist
+\item
+  Start with \href{./README.md}{README.md} (this index).
+\item
+  For a first-time reader:
+  \href{./01-Project-Overview.md}{01-Project-Overview.md}.
+\item
+  For decision makers:
+  \href{./02-Executive-Summary.md}{02-Executive-Summary.md}.
+\item
+  For product scope:
+  \href{./03-Project-Description.md}{03-Project-Description.md} and
+  \href{./04-Business-Requirements-Document-BRD.md}{04-Business-Requirements-Document-BRD.md}.
+\item
+  For the technical and product specification baseline:
+  \href{./05-Product-Requirements-Document-PRD.md}{05-Product-Requirements-Document-PRD.md},
+  \href{./06-Technical-Requirements-Document-TRD.md}{06-Technical-Requirements-Document-TRD.md}.
+\end{itemize}
+
+\subsection{Document map}\label{document-map}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1579}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5263}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3158}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Document
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Path
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+- & Documentation index & \texttt{./README.md} \\
+1 & Project Overview & \texttt{./01-Project-Overview.md} \\
+2 & Executive Summary & \texttt{./02-Executive-Summary.md} \\
+3 & Project Description & \texttt{./03-Project-Description.md} \\
+4 & Business Requirements Document (BRD) &
+\texttt{./04-Business-Requirements-Document-BRD.md} \\
+5 & Product Requirements Document (PRD) &
+\texttt{./05-Product-Requirements-Document-PRD.md} \\
+6 & Technical Requirements Document (TRD) &
+\texttt{./06-Technical-Requirements-Document-TRD.md} \\
+7 & Software Architecture & \texttt{./07-Software-Architecture.md} \\
+8 & System Architecture & \texttt{./08-System-Architecture.md} \\
+9 & Application Architecture &
+\texttt{./09-Application-Architecture.md} \\
+10 & Frontend Architecture & \texttt{./10-Frontend-Architecture.md} \\
+11 & Backend Architecture & \texttt{./11-Backend-Architecture.md} \\
+12 & Database Design & \texttt{./12-Database-Design.md} \\
+13 & API Documentation & \texttt{./13-API-Documentation.md} \\
+14 & Authentication & \texttt{./14-Authentication.md} \\
+15 & Authorization & \texttt{./15-Authorization.md} \\
+16 & User Flows & \texttt{./16-User-Flows.md} \\
+17 & Business Flows & \texttt{./17-Business-Flows.md} \\
+18 & Data Flows & \texttt{./18-Data-Flows.md} \\
+19 & System Design & \texttt{./19-System-Design.md} \\
+20 & Low-Level Design & \texttt{./20-Low-Level-Design.md} \\
+21 & High-Level Design & \texttt{./21-High-Level-Design.md} \\
+22 & Component Documentation &
+\texttt{./22-Component-Documentation.md} \\
+23 & Module Documentation & \texttt{./23-Module-Documentation.md} \\
+24 & Codebase Structure & \texttt{./24-Codebase-Structure.md} \\
+25 & Folder Structure & \texttt{./25-Folder-Structure.md} \\
+26 & Environment Configuration &
+\texttt{./26-Environment-Configuration.md} \\
+27 & Deployment Guide & \texttt{./27-Deployment-Guide.md} \\
+28 & CI/CD & \texttt{./28-CICD.md} \\
+29 & Security & \texttt{./29-Security.md} \\
+30 & Performance & \texttt{./30-Performance.md} \\
+31 & Scalability & \texttt{./31-Scalability.md} \\
+32 & Accessibility & \texttt{./32-Accessibility.md} \\
+33 & SEO & \texttt{./33-SEO.md} \\
+34 & AEO & \texttt{./34-AEO.md} \\
+35 & GEO & \texttt{./35-GEO.md} \\
+36 & Observability & \texttt{./36-Observability.md} \\
+37 & Logging & \texttt{./37-Logging.md} \\
+38 & Monitoring & \texttt{./38-Monitoring.md} \\
+39 & Testing Strategy & \texttt{./39-Testing-Strategy.md} \\
+40 & Manual Test Cases & \texttt{./40-Manual-Test-Cases.md} \\
+41 & Risk Assessment & \texttt{./41-Risk-Assessment.md} \\
+42 & Technical Debt & \texttt{./42-Technical-Debt.md} \\
+43 & Known Issues & \texttt{./43-Known-Issues.md} \\
+44 & Improvement Roadmap & \texttt{./44-Improvement-Roadmap.md} \\
+45 & Future Features & \texttt{./45-Future-Features.md} \\
+46 & Development Guidelines & \texttt{./46-Development-Guidelines.md} \\
+47 & Contribution Guide & \texttt{./47-Contribution-Guide.md} \\
+48 & Coding Standards & \texttt{./48-Coding-Standards.md} \\
+49 & Glossary & \texttt{./49-Glossary.md} \\
+50 & Changelog Summary & \texttt{./50-Changelog-Summary.md} \\
+\end{longtable}
+
+\subsection{Related repository documentation (source
+repository)}\label{related-repository-documentation-source-repository}
+
+The documentation suite in this folder was generated for the
+\texttt{hack-the-algorithms} repository. The repository itself already
+contains phase-level design documents that informed the analysis and
+should be kept in sync:
+
+\begin{itemize}
+\tightlist
+\item
+  \href{../docs/ARCHITECTURE.md}{\texttt{../docs/ARCHITECTURE.md}}
+\item
+  \href{../docs/VISUALIZATION_ENGINE.md}{\texttt{../docs/VISUALIZATION\_ENGINE.md}}
+\item
+  \href{../docs/PHASE4.md}{\texttt{../docs/PHASE4.md}}
+\item
+  \href{../docs/PHASE5.md}{\texttt{../docs/PHASE5.md}}
+\item
+  \href{../docs/PHASE6.md}{\texttt{../docs/PHASE6.md}}
+\item
+  \href{../docs/PHASE7.md}{\texttt{../docs/PHASE7.md}}
+\item
+  \href{../docs/PHASE7_REPORT.md}{\texttt{../docs/PHASE7\_REPORT.md}}
+\item
+  \href{../docs/PHASE_8_AUDIT_REPORT.md}{\texttt{../docs/PHASE\_8\_AUDIT\_REPORT.md}}
+\item
+  \href{../docs/PHASE8_REPORT.md}{\texttt{../docs/PHASE8\_REPORT.md}}
+\item
+  \href{../docs/PRD.md}{\texttt{../docs/PRD.md}}
+\item
+  \href{../docs/TRD.md}{\texttt{../docs/TRD.md}}
+\item
+  \href{../docs/ROADMAP.md}{\texttt{../docs/ROADMAP.md}}
+\item
+  \href{../docs/SECURITY.md}{\texttt{../docs/SECURITY.md}}
+\item
+  \href{../docs/TESTING.md}{\texttt{../docs/TESTING.md}}
+\item
+  \href{../docs/USER_GUIDE.md}{\texttt{../docs/USER\_GUIDE.md}}
+\item
+  \href{../docs/DEVELOPMENT.md}{\texttt{../docs/DEVELOPMENT.md}}
+\item
+  \href{../docs/INSTALLATION.md}{\texttt{../docs/INSTALLATION.md}}
+\item
+  \href{../docs/RELEASE_GUIDE.md}{\texttt{../docs/RELEASE\_GUIDE.md}}
+\item
+  \href{../docs/TROUBLESHOOTING.md}{\texttt{../docs/TROUBLESHOOTING.md}}
+\end{itemize}
+
+\subsection{Final summary report}\label{final-summary-report}
+
+A consolidated final report for stakeholders, architects and engineers
+is available in \href{./FINAL-REPORT.md}{FINAL-REPORT.md}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Quick navigation}\label{quick-navigation}
+
+\begin{itemize}
+\tightlist
+\item
+  New to the repository? Read:
+  \href{./01-Project-Overview.md}{01-Project-Overview.md},
+  \href{./07-Software-Architecture.md}{07-Software-Architecture.md}.
+\item
+  Setting up or shipping? Read:
+  \href{./26-Environment-Configuration.md}{26-Environment-Configuration.md},
+  \href{./27-Deployment-Guide.md}{27-Deployment-Guide.md},
+  \href{./28-CICD.md}{28-CICD.md}.
+\item
+  Evaluating the product? Read:
+  \href{./02-Executive-Summary.md}{02-Executive-Summary.md},
+  \href{./05-Product-Requirements-Document-PRD.md}{05-Product-Requirements-Document-PRD.md}.
+\item
+  Extending the platform? Read:
+  \href{./42-Technical-Debt.md}{42-Technical-Debt.md},
+  \href{./44-Improvement-Roadmap.md}{44-Improvement-Roadmap.md},
+  \href{./45-Future-Features.md}{45-Future-Features.md}.
+\item
+  Producing release artifacts? Read:
+  \href{./27-Deployment-Guide.md}{27-Deployment-Guide.md},
+  \href{./50-Changelog-Summary.md}{50-Changelog-Summary.md}.
+\end{itemize}
+
+\end{document}

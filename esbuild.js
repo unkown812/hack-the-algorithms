@@ -22,7 +22,7 @@ async function build() {
 
   const webviewCtx = await esbuild.context({
     entryPoints: {
-      webview: './src/webview/App.tsx',
+      webview: './src/webview/index.tsx',
     },
     bundle: true,
     platform: 'browser',

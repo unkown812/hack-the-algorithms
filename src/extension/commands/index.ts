@@ -300,10 +300,45 @@ function getWebviewContent(
 }
 
 export function registerCommands(context: vscode.ExtensionContext): void {
+  /**
+   * Named views that can be deep-linked directly from the sidebar tree items.
+   * When the argument matches one of these it is treated as a navigation
+   * target, not as an algorithm id.
+   */
+  const NAVIGABLE_VIEWS = new Set([
+    'dashboard',
+    'library',
+    'visualizer',
+    'analyzer',
+    'performance',
+    'comparison',
+    'playground',
+    'practice',
+    'quiz',
+    'challenges',
+    'practicals',
+    'progress',
+    'ai-assistant',
+    'onboarding',
+  ]);
+
   const openDashboardCommand = vscode.commands.registerCommand(
     COMMAND_OPEN_DASHBOARD,
-    async () => {
+    async (algorithmIdOrView?: string) => {
+      if (algorithmIdOrView && NAVIGABLE_VIEWS.has(algorithmIdOrView)) {
+        // The sidebar sent a named view — navigate directly to it.
+        await openDashboard(context, algorithmIdOrView);
+        return;
+      }
+
       await openDashboard(context);
+
+      if (algorithmIdOrView) {
+        const algo = getAlgorithmById(algorithmIdOrView);
+        if (algo) {
+          postDashboardMessage({ type: 'ALGORITHM_DETAIL', payload: algo });
+        }
+      }
     }
   );
 
@@ -311,6 +346,13 @@ export function registerCommands(context: vscode.ExtensionContext): void {
     COMMAND_OPEN_ALGORITHM_LIBRARY,
     async () => {
       await openDashboard(context, 'library');
+    }
+  );
+
+  const openCodePlaygroundCommand = vscode.commands.registerCommand(
+    'daa-companion.openCodePlayground',
+    async () => {
+      await openDashboard(context, 'playground');
     }
   );
 
@@ -325,6 +367,13 @@ export function registerCommands(context: vscode.ExtensionContext): void {
     COMMAND_OPEN_AI_ASSISTANT,
     async () => {
       await openDashboard(context, 'ai-assistant');
+    }
+  );
+
+  const openProgressCommand = vscode.commands.registerCommand(
+    'daa-companion.openProgress',
+    async () => {
+      await openDashboard(context, 'progress');
     }
   );
 
@@ -374,8 +423,10 @@ export function registerCommands(context: vscode.ExtensionContext): void {
   context.subscriptions.push(
     openDashboardCommand,
     openAlgorithmLibraryCommand,
+    openCodePlaygroundCommand,
     openPracticeCommand,
     openAIAssistantCommand,
+    openProgressCommand,
     openOnboardingCommand,
     ...editorCommands
   );

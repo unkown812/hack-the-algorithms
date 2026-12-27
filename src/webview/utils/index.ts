@@ -1,38 +1,41 @@
-declare var window: {
-  acquireVsCodeApi?: () => {
-    postMessage(message: { type: string; payload?: unknown }): void;
-    setState(state: unknown): void;
-    getState(): unknown;
-  };
-  addEventListener: (event: string, handler: (event: MessageEvent) => void) => void;
-  removeEventListener: (event: string, handler: (event: MessageEvent) => void) => void;
-};
+interface PostOffice {
+  postMessage(message: { type: string; payload?: unknown }): void;
+  setState(state: unknown): void;
+  getState(): unknown;
+}
+
+/**
+ * acquireVsCodeApi() may only be called ONCE per webview lifetime.
+ * Cache the result at module level so every call to postToExtension
+ * and onExtensionMessage shares the same instance.
+ */
+let _vscodeApi: PostOffice | undefined;
+
+function getVsCodeApi(): PostOffice | undefined {
+  if (_vscodeApi) {
+    return _vscodeApi;
+  }
+  const acquire = (window as unknown as { acquireVsCodeApi?: () => PostOffice }).acquireVsCodeApi;
+  if (acquire) {
+    _vscodeApi = acquire();
+  }
+  return _vscodeApi;
+}
 
 export function postToExtension(message: { type: string; payload?: unknown }): void {
-  const acquireVsCodeApi = (window as unknown as { acquireVsCodeApi?: () => PostOffice }).acquireVsCodeApi;
-  const vscodeApi = acquireVsCodeApi ? acquireVsCodeApi() : undefined;
-
-  if (vscodeApi) {
-    vscodeApi.postMessage(message);
+  const api = getVsCodeApi();
+  if (api) {
+    api.postMessage(message);
   }
 }
 
 export function onExtensionMessage(
   handler: (event: MessageEvent) => void
 ): () => void {
-  const acquireVsCodeApi = (window as unknown as { acquireVsCodeApi?: () => PostOffice }).acquireVsCodeApi;
-  const vscodeApi = acquireVsCodeApi ? acquireVsCodeApi() : undefined;
-
-  if (!vscodeApi) {
+  const api = getVsCodeApi();
+  if (!api) {
     return () => undefined;
   }
-
   window.addEventListener('message', handler);
   return () => window.removeEventListener('message', handler);
-}
-
-interface PostOffice {
-  postMessage(message: { type: string; payload?: unknown }): void;
-  setState(state: unknown): void;
-  getState(): unknown;
 }
