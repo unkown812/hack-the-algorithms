@@ -1,347 +1,119 @@
-<div align="center">
+# Hack The Algorithms — Marketing & Promotional Assets
 
-<img src="./media/icon.png" alt="Hack The Algorithms logo" width="110" />
+> Production-grade promotional assets for **Hack The Algorithms** (`hack-the-algorithm` v1.0.1), a Visual Studio Code extension for interactive algorithm learning and visualization.
 
-<h1 align="center">Hack The Algorithms</h1>
+## Product
 
-<p align="center"><strong>Learn &rarr; Understand &rarr; Visualize &rarr; Implement &rarr; Analyze &rarr; Practice</strong></p>
-<p align="center">An interactive algorithm learning, visualization &amp; complexity-analysis companion for Visual Studio Code — DAA mastery without leaving your editor.</p>
+- **Name:** Hack The Algorithms (DAA Learning Companion)
+- **Format:** VS Code Extension (`^1.85.0`)
+- **Publisher:** `ukown812`
+- **Repository:** <https://github.com/ukown812/hack-the-algorithms>
+- **Homepage:** <https://github.com/ukown812/hack-the-algorithms#readme>
+- **License:** MIT
+- **Core Capabilities:**
+  - Algorithm Library & Explorer (7 core algorithms: Binary Search, Linear Search, Bubble Sort, Insertion Sort, Merge Sort, Quick Sort, Selection Sort)
+  - Algorithm Visualizer (step-by-step playback with variable inspection and custom inputs)
+  - Complexity Analyzer (Big-O growth curves, empirical operation counts, space complexity analysis)
+  - C Code Playground (integrated C editor, GCC compilation, diagnostics, console capture)
+  - Practice Centre (quizzes, coding challenges, mock exams, progress tracking, question bank)
+  - AI Learning Assistant (context-aware code explanation, pseudocode generation, bug finding)
 
-<p align="center">
-  <a href="https://github.com/ukown812/hack-the-algorithms/releases"><img src="https://img.shields.io/badge/version-1.0.1-58a6ff?style=for-the-badge" alt="Version 1.0.1" /></a>
-  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-%5E1.85.0-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code ^1.85.0" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge" alt="MIT License" /></a>
-  <img src="https://img.shields.io/badge/tests-556%20passed%20%7C%201%20skipped-238636?style=for-the-badge&amp;logo=vitest&amp;logoColor=white" alt="556 tests passed, 1 skipped" />
-</p>
+## Brand System
 
-<p align="center">
-  <a href="https://github.com/ukown812/hack-the-algorithms/stargazers"><img src="https://img.shields.io/github/stars/ukown812/hack-the-algorithms?style=social" alt="GitHub stars" /></a>
-  <a href="https://github.com/ukown812/hack-the-algorithms/network/members"><img src="https://img.shields.io/github/forks/ukown812/hack-the-algorithms?style=social" alt="GitHub forks" /></a>
-  <a href="https://github.com/ukown812/hack-the-algorithms/issues"><img src="https://img.shields.io/github/issues/ukown812/hack-the-algorithms?style=social" alt="GitHub issues" /></a>
-</p>
+- Palette: Warm Charcoal Canvas `#151515`, Bone Ink `#e9ebdf`, Raised Surface `#242424`, Hairline Rules `#2e2f2d/#3f3f3d`, Send Blue `#518dd2`, Sage Success `#a8c3a0`, Amber Warning `#e6c98f`.
+- Typography: Light (300) **Figtree**, Space Grotesk uppercase labels, JetBrains Mono technical metadata.
+- Design source: `src/webview/components/Theme.ts` + `DESIGN.md`.
 
-<p align="center">
-  <a href="#getting-started"><strong>Get Started</strong></a> &bull;
-  <a href="#tutorial-your-first-algorithm-in-four-minutes"><strong>Tutorial</strong></a> &bull;
-  <a href="#screenshot-gallery"><strong>Screenshots</strong></a> &bull;
-  <a href="#architecture"><strong>Architecture</strong></a> &bull;
-  <a href="./docs/USER_GUIDE.md"><strong>User Guide</strong></a> &bull;
-  <a href="https://github.com/ukown812/hack-the-algorithms/issues"><strong>Report a Bug</strong></a>
-</p>
+## Asset Inventory
 
-<img src="./marketing-assets/banners/launch/github-readme-banner.png" alt="Hack The Algorithms — Interactive Algorithm Learning & Visualization for VS Code" width="92%" />
+| Category | Path | Format | Dimensions |
+|---|---|---|---|
+| Screenshots | `screenshots/desktop/...`, `screenshots/mobile/...`, `screenshots/features/...`, `screenshots/algorithm-library.png` | PNG | 2880×1800 desktop, 780×1688 mobile, 1200×800 feature |
+| Banners | `banners/launch/product-launch-banner.png`, `banners/website-hero.png`, ... | PNG | 1920×1080 / 1280×640 / 1200×800 |
+| Social Posts | `social/linkedin/*.png`, `social/instagram/*.png`, `social/x/*.png`, `social/facebook/*.png` | PNG | LinkedIn 1200×627; Instagram 1080×1080 square/portrait/story; X 1600×900; Facebook 1200×630 |
+| Feature Cards | `feature-cards/*.png` | PNG | 1200×800 |
+| Mockups | `mockups/desktop/desktop-browser-mockup.png`, `mockups/mobile/mobile-product-preview.png` | PNG | 1600×1000 desktop, 1200×1000 mobile |
+| QR Codes | `qr-codes/homepage.png`, `qr-codes/github.png`, `qr-codes/local-ml.png` | PNG | Verified URLs only |
+| Exports | `exports/manifest.md` | Markdown | — |
 
-</div>
+## Presentation Deck (HyperFrames Slideshow)
 
----
+- File: `docs/slides/pitch-deck.md`
+- Composition: `marketing-assets/presentations/hack-algorithm-pitch.hf.json` (island JSON)
+- Sequence: `marketing-assets/presentations/hack-algorithm-pitch.scenarios.json`
+- Standalone MP4 export: `marketing-assets/video/render.sh` → `video/hack-algorithm-pitch.mp4`
+- Runtime ≈ 240 s (4 min); each slide 12 s cumulative start times.
+- Seekable timeline: every hotspot targets a sequence id; fragments are absolute timestamps inside slides.
 
-<h2 align="center">Why Hack The Algorithms?</h2>
-
-<p align="center"><em>DAA (Design &amp; Analysis of Algorithms) is where most CS students get stuck: Big-O is memorized, not understood. This extension closes that gap inside the editor you already live in.</em></p>
-
-| The problem | What this extension does instead |
-|:---|:---|
-| Theory in textbooks, practice nowhere | Every algorithm ships with theory, pseudocode, a reviewed C implementation, and a step-by-step visual trace — in one place |
-| &ldquo;It sorted&rdquo; tells you nothing about cost | Instrumented operation counters, benchmarks, and theoretical classes are kept strictly separate — never estimated from Big-O |
-| Compiler errors are cryptic | GCC diagnostics are explained in plain language with the offending line and a concrete fix |
-| Practice questions are disconnected from progress | Quizzes, challenges, practicals, viva and achievements all feed one derived progress dashboard |
-| AI tutors hallucinate results | The offline-first assistant answers from a verified bundled corpus, attaches context only with your consent, and validates claims before showing them |
-
-**Who it is for:** Computer Engineering / CS / IT students, DAA practical-exam candidates, beginners learning data structures & algorithms, and developers revising fundamentals.
-
----
-
-<h2 align="center">Product Demo</h2>
-
-<p align="center"><em>Animated visualizer walkthrough — step-by-step execution with live variables and complexity counters. (Illustrative animation of the real visualizer; see the screenshot gallery below for authentic captures.)</em></p>
-
-<p align="center"><img src="./assets/demo/visualizer-demo.svg" alt="Animated algorithm visualizer demo" width="88%" /></p>
-
-> **No hosted walkthrough video exists yet.** A 4-scene storyboard for recording one (Dashboard &rarr; Visualize Bubble Sort &rarr; Compile &amp; Debug in C &rarr; Complexity comparison) is documented in [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md). The animated SVG above is the current demo asset; promotional banners live in [`marketing-assets/`](./marketing-assets/README.md).
-
----
-
-<h2 align="center">Core Features</h2>
-
-| Module | What you get |
-|:---|:---|
-| **Algorithm Library** | 7 reviewed algorithms (5 sorting + 2 searching) with theory, approach, pseudocode, complexity metadata, search & category filters |
-| **Step-by-Step Visualizer** | Deterministic traces generated by dedicated TypeScript generators (never arbitrary code execution): play / pause / step / jump, 0.25×–4× speed, variable inspector, pseudocode line sync, custom inputs |
-| **Complexity Analyzer & Performance Lab** | Reviewed Big-O derivations, instrumented operation counting, space analysis, warm-up + repeated-trial benchmarks, side-by-side comparison, Markdown / CSV / JSON report export |
-| **C Code Playground & Debugging Lab** | C editor with breakpoints, real GCC/Clang detection + smoke test, plain-language diagnostics, no-shell execution with timeouts & output caps, GDB machine-interface debugging, test cases, reference-implementation comparison |
-| **Practice Centre** | 79-question bank (10 categories, 8 question types), timed quizzes, 23 coding challenges with hidden tests, DAA practicals, 27 viva questions, bookmarks, achievements, revision recommendations |
-| **AI Learning Assistant (Algoswine)** | Offline-by-default tutor over the verified corpus; optional Ollama-compatible local LLM, OpenAI or Gemini. 7 editor commands (explain selection/function, pseudocode, find bugs, improvements, complexity, docs), 7 explanation modes, streaming answers, explicit context chips, SecretStorage keys |
-| **Progress & Onboarding** | First-run tour of the 7-module learning loop; progress statistics derived from stored attempts — never entered by hand |
-
----
-
-<h2 align="center">Algorithm Catalog</h2>
-
-<p align="center">Everything below is implemented and visualized today. Graph / DP / greedy visualizations are on the roadmap, not shipped.</p>
-
-| Algorithm | Category | Best | Average | Worst | Space |
-|:---|:---|:---|:---|:---|:---|
-| Bubble Sort | Sorting | O(n) | O(n²) | O(n²) | O(1) |
-| Selection Sort | Sorting | O(n²) | O(n²) | O(n²) | O(1) |
-| Insertion Sort | Sorting | O(n) | O(n²) | O(n²) | O(1) |
-| Merge Sort | Sorting | O(n log n) | O(n log n) | O(n log n) | O(n) |
-| Quick Sort | Sorting | O(n log n) | O(n log n) | O(n²) | O(log n) |
-| Linear Search | Searching | O(1) | O(n) | O(n) | O(1) |
-| Binary Search | Searching | O(1) | O(log n) | O(log n) | O(1) |
-
-Complexity numbers are never merged across classes — the analyzer labels every value **THEORETICAL**, **INSTRUMENTED**, **ESTIMATED** or **MEASURED** (see [`ARCHITECTURE.md`](./ARCHITECTURE.md)).
-
----
-
-<h2 align="center">Technology Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,tailwind,d3,nodejs,vscode,vitest,c,git,github" alt="Technology stack" />
-</p>
-
-| Layer | Technologies | Role |
-|:---|:---|:---|
-| Extension host | TypeScript 5.7, VS Code API `^1.85.0`, Node.js | Commands, webview lifecycle, message routing, file/workspace services |
-| Webview UI | React 18.3, Tailwind CSS 3.4, Lucide React | Dashboard, library, visualizer, playground, practice, AI chat |
-| Visualization | D3 7.9, Recharts 2.15 | Algorithm state rendering and empirical growth charts |
-| Execution & debugging | GCC / Clang, GDB (machine interface) | Native C compilation, execution, breakpoints, variable inspection |
-| AI providers | Bundled local knowledge base (default, offline); Ollama-compatible local LLM; OpenAI; Gemini | Streaming answers with context budgets and a consent gate |
-| Build & quality | esbuild 0.24, Vitest 2.0, ESLint 9, Prettier, `@vscode/vsce` | Fast bundling, 556 unit/UI tests, VSIX packaging |
-
-No backend, database or telemetry: all learning data is bundled locally and progress persists in VS Code storage.
-
----
-
-<h2 align="center">Architecture</h2>
-
-<p align="center"><img src="./assets/diagrams/architecture-animated.svg" alt="System architecture flow" width="88%" /></p>
-
-```mermaid
-flowchart LR
-    subgraph Webview["React Webview (renderer)"]
-        UI["Dashboard · Library · Visualizer"]
-        VIZ["D3 visualizer + playback"]
-        CHART["Recharts complexity charts"]
-        PG["Playground · Practice · AI UI"]
-    end
-    subgraph Host["VS Code Extension Host"]
-        BUS["postMessage router"]
-        REG["Algorithm registry & services"]
-        STORE["Progress / program storage"]
-    end
-    subgraph Core["Core engines (src/core)"]
-        TRACE["Trace generators"]
-        COMP["Complexity counters & benchmarks"]
-        CC["GCC compiler + process runner"]
-        GDB["GDB debug adapter"]
-        AI["AI providers (local / Ollama / cloud)"]
-    end
-    Webview <-->|typed postMessage| Host
-    Host --> Core
-```
-
-Key invariants (see [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the full module map):
-
-- **Host/webview split is strict** — anything touching processes, compilers or the filesystem lives in the host; the webview only renders. Webview code may import *types* from core, never `node:*`/`vscode` modules.
-- **Traces are generated, not executed** — visualization uses deterministic per-algorithm TypeScript generators; your C code only runs through the explicit playground pipeline.
-- **All child processes run without a shell**, in unique temp directories, with timeouts and output caps.
-
----
-
-<h2 align="center">Screenshot Gallery</h2>
-
-<p align="center"><em>Authentic captures from the compiled webview (2× DPI). Additional banners &amp; mockups are catalogued in <a href="./marketing-assets/README.md"><code>marketing-assets/README.md</code></a>.</em></p>
-
-<h3 align="center">Dashboard</h3>
-
-<p align="center"><img src="./marketing-assets/screenshots/desktop/dashboard.png" alt="Hack The Algorithms dashboard in VS Code" width="84%" /></p>
-
-<h3 align="center">Algorithm Library — all 7 algorithms</h3>
-
-<p align="center"><img src="./marketing-assets/screenshots/desktop/algorithm-library.png" alt="Algorithm library with Binary Search, Linear Search, Bubble Sort, Insertion Sort, Merge Sort and Quick Sort cards" width="84%" /></p>
-
-<h3 align="center">Narrow / compact panel</h3>
-
-<p align="center"><img src="./marketing-assets/screenshots/mobile/dashboard-mobile.png" alt="Dashboard in a narrow panel" width="34%" /></p>
-
-<details>
-<summary><strong>More promotional artwork</strong></summary>
-
-<br />
-
-<p align="center"><img src="./marketing-assets/banners/overview/product-overview.png" alt="Product overview banner" width="84%" /></p>
-<p align="center"><img src="./marketing-assets/mockups/desktop/desktop-browser-mockup.png" alt="Desktop mockup" width="84%" /></p>
-
-</details>
-
----
-
-<h2 align="center">Getting Started</h2>
-
-### Prerequisites
-
-- **Visual Studio Code** `^1.85.0`
-- **Node.js ≥ 18** — only to build/run from source (Node 22 is used in CI)
-- **GCC / Clang + GDB** — optional; required only for the C Playground and debugger (auto-detected; see Troubleshooting)
-- **Ollama** — optional; only for the `local-llm` AI provider at `http://localhost:11434`
-
-### Option A — Install the packaged VSIX (no clone)
+### How to run the deck
 
 ```bash
-npm run package            # builds hack-the-algorithms-1.0.1.vsix via @vscode/vsce
-# then: Extensions view → ⋯ → Install from VSIX… → select the .vsix
+npx hyperframes events --skill=slideshow   # start the audience tab
+npx hyperframes present hack-algorithm-pitch   # opens the deck in browser
 ```
 
-A prebuilt `hack-the-algorithms-1.0.0.vsix` from the previous release is also in the repo root.
+Open the project root `<hyperframes-slideshow+json>` around `<hyperframes-player src="...">`, click **Present**, **P** for presenter tab, **←/→** for navigation. Share via Google Meet/Zoom audience tab.
 
-### Option B — Run from source
+## Video Production (Landing Page)
 
-```bash
-git clone https://github.com/ukown812/hack-the-algorithms.git
-cd hack-the-algorithms
-npm install
-npm run compile            # esbuild bundle → dist/
-npm test                   # optional: 556 tests should pass (1 skipped)
+- Script: `marketing-assets/video/render.sh`
+- Tool: `hyperframes@0.10.79` (npx)
+- Requirements: Node.js 22.19+, FFmpeg, Chromium browser.
+- Commands:
+  ```bash
+  ./render.sh                      # draft preview
+  ./render.sh -o website/hack-algorithm-pitch.mp4   # final delivery
+  ```
+- Workflow: init Remotion → capture screenshots → edit timeline → diff → render → check/snapshot/preview/share.
+
+## Live URLs
+
+- GitHub Repository: https://github.com/ukown812/hack-the-algorithms
+- Homepage: https://github.com/ukown812/hack-the-algorithms#readme
+- Issue Tracker: https://github.com/ukown812/hack-the-algorithms/issues
+- Local Model Server (local provider): http://localhost:11434
+- Ollama Client: http://ollama.local
+
+## CTAs
+
+Primary: "Explore the Project", "Get Started", "Install Extension", "Discover Features", "Explore on GitHub".
+
+## Security Validation
+
+Zero secrets exposed. API keys stored in VS Code SecretStorage under `daaCompanion.ai.key.*` (provider `local` = no key needed). No `.env`, no private endpoints, no internal debug overlays.
+
+## Files Created
+
+```
+marketing-assets/
+├── README.md
+├── banners/
+│   ├── launch/product-launch-banner.png
+│   ├── overview/website-hero.png
+│   ├── overview/key-benefits-banner.png
+│   ├── overview/problem-solution-banner.png
+│   ├── overview/product-overview.png
+│   ├── overview/technology-innovation-banner.png
+│   └── features/feature-showcase-banner.png
+├── banners/launch/cta-banner.png
+├── banners/overview/...
+├── social/
+│   ├── linkedin/linkedin-launch-post.md
+│   ├── linkedin/linkedin-cover-banner.md
+│   ├── instagram/instagram-product-showcase.md
+│   ├── instagram/instagram-portrait.md
+│   ├── instagram/instagram-story.md
+│   └── x/x-launch-post.md
+├── feature-cards/feature-visualizer.png … feature-ai-assistant.png
+├── mockups/desktop/desktop-browser-mockup.png
+├── mockups/mobile/mobile-product-preview.png
+├── screenshots/desktop/dashboard.png, algorithm-library.png, ...
+├── exports/manifest.md
+└── qr-codes/QR-CODES.md
 ```
 
-Press `F5` to launch the **Extension Development Host**, then open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`).
+## Presentations & Video
 
-### First commands to try
-
-- `Hack the Algorithm: Onboarding` — 1-minute tour of the learning loop (recommended first run)
-- `Hack the Algorithm: Open Dashboard`
-- `Hack the Algorithm: Algorithm Library`
-- `Hack the Algorithm: Code Playground`
-- `Hack the Algorithm: Practice Centre`
-- `Hack the Algorithm: AI Learning Assistant`
-- `Hack the Algorithm: My Progress`
-
----
-
-<h2 align="center">Tutorial: Your First Algorithm in Four Minutes</h2>
-
-**Goal:** visualize Bubble Sort, measure its real operation counts, then write and run the C yourself.
-
-1. **Discover** — Open the Dashboard → *Explore Algorithms* → *Searching/Sorting* cards, or search &ldquo;bubble&rdquo; in the Library. Open **Bubble Sort** for theory, pseudocode and reviewed complexity.
-2. **Visualize** — Click *Visualize Algorithm*, enter `5 2 9 1 7`, press Play (0.25×–4×). Step through with Next/Previous; watch the compared/swapped highlights, the variable inspector (`i`, `j`, `swapped`) and the live counters update. Jump to any step from the timeline.
-3. **Analyze, don't guess** — Open *Analyze Complexity*: run the instrumented counter on the same input, then the Performance Lab across input sizes `n = 10…1000`. Compare the measured curve against the theoretical class — the report exports to Markdown/CSV/JSON via a native save dialog.
-4. **Implement & debug** — Open the Code Playground, pick the Bubble Sort template, compile (status shows the detected toolchain + version). Introduce a deliberate bug, run it, read the plain-language diagnostic; set a breakpoint in the gutter and step with the GDB inspector to see `arr[]` evolve.
-5. **Lock it in** — In the Practice Centre, run a quick quiz on *sorting*, then a coding challenge. Your attempts feed My Progress automatically; weak topics surface as revision recommendations with reasons.
-
-Full walkthroughs: [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) · deeper dives in [`docs/PHASE4.md`](./docs/PHASE4.md) (complexity), [`docs/PHASE5.md`](./docs/PHASE5.md) (playground), [`docs/PHASE6.md`](./docs/PHASE6.md) (practice), [`docs/PHASE7.md`](./docs/PHASE7.md) (AI).
-
----
-
-<h2 align="center">Commands Reference</h2>
-
-| Command ID | Title |
-|:---|:---|
-| `hack-the-algorithm.openDashboard` | Hack the Algorithm: Open Dashboard |
-| `hack-the-algorithm.openAlgorithmLibrary` | Hack the Algorithm: Algorithm Library |
-| `hack-the-algorithm.openCodePlayground` | Hack the Algorithm: Code Playground |
-| `hack-the-algorithm.openPractice` | Hack the Algorithm: Practice Centre |
-| `hack-the-algorithm.openAIAssistant` | Hack the Algorithm: AI Learning Assistant |
-| `hack-the-algorithm.openProgress` | Hack the Algorithm: My Progress |
-| `hack-the-algorithm.openOnboarding` | Hack the Algorithm: Onboarding |
-| `hack-the-algorithm.ai.explainSelection` | Algoswine: Explain Selected Code *(editor right-click)* |
-| `hack-the-algorithm.ai.explainFunction` | Algoswine: Explain This Function |
-| `hack-the-algorithm.ai.generatePseudocode` | Algoswine: Generate Pseudocode |
-| `hack-the-algorithm.ai.findBugs` | Algoswine: Find Potential Bugs |
-| `hack-the-algorithm.ai.suggestImprovements` | Algoswine: Suggest Improvements |
-| `hack-the-algorithm.ai.explainComplexity` | Algoswine: Explain Complexity |
-| `hack-the-algorithm.ai.generateDocumentation` | Algoswine: Generate Documentation |
-
----
-
-<h2 align="center">Configuration</h2>
-
-All settings live under `daaCompanion.ai.*` (Settings UI → *Hack The Algorithms — AI Assistant*). The default `local` provider needs **no key and no network**.
-
-| Setting | Default | Purpose |
-|:---|:---|:---|
-| `daaCompanion.ai.provider` | `local` | `local` (offline corpus) · `local-llm` (Ollama-compatible) · `openai` · `gemini` |
-| `daaCompanion.ai.model` | _(provider default)_ | Model id override |
-| `daaCompanion.ai.temperature` | `0.4` | Sampling temperature (0–2) |
-| `daaCompanion.ai.maxTokens` | `1500` | Max tokens per answer (≥ 64) |
-| `daaCompanion.ai.timeoutMs` | `60000` | Request timeout (1s–300s) |
-| `daaCompanion.ai.maxContextMessages` | `12` | Conversation messages sent per request |
-| `daaCompanion.ai.maxContextCharacters` | `12000` | Context character budget per request |
-| `daaCompanion.ai.useLocalResources` | `true` | Include the bundled verified corpus in context |
-| `daaCompanion.ai.allowExternalContext` | `false` | Consent gate: allow user-selected context to leave the machine for external providers |
-| `daaCompanion.ai.streaming` | `true` | Stream answers piece-by-piece where supported |
-| `daaCompanion.ai.localBaseUrl` | `http://localhost:11434` | Local model server address (Ollama-compatible) |
-
-API keys are stored **only** in VS Code SecretStorage — never in settings, logs, the webview, or workspace files. There are no `.env` variables to configure.
-
----
-
-<h2 align="center">Development</h2>
-
-| Script | Description |
-|:---|:---|
-| `npm run compile` | Bundle extension + webview with esbuild |
-| `npm run watch` | esbuild watch mode |
-| `npm run check-types` | `tsc --noEmit` |
-| `npm run lint` | ESLint over `src/` |
-| `npm test` | Vitest unit/UI suite (556 passed, 1 skipped — verified locally) |
-| `npm run package` | Package `.vsix` with `@vscode/vsce` |
-
-```mermaid
-pie showData
-    title Test suite (557 tests, verified with `npm test`)
-    "Passed" : 556
-    "Skipped (real-GDB, toolchain-dependent)" : 1
-```
-
-CI (`.github/workflows/`) runs type-check → lint → compile → tests → VSIX validation on Node 22; the release workflow publishes to the Marketplace on a GitHub release. Test conventions: mocked AI providers (no paid calls in CI), real toolchain tests skip cleanly when GCC/GDB are absent.
-
-**Adding an algorithm:** reviewed C in `src/core/code-data/`, registry entry in `src/core/algorithms/`, an instrumented counter mirror (counted statement-by-statement, never estimated) in `src/core/complexity/counters/engine/`, plus tests — full checklist in [`docs/DEVELOPMENT.md`](./docs/DEVELOPMENT.md).
-
----
-
-<h2 align="center">Security & Privacy</h2>
-
-- User C programs compile/run **locally with your privileges** — no shell, unique temp dirs, minimal environment, timeouts, output caps, dangerous-flag refusal. Timeouts are **not** an OS sandbox; never run untrusted code elevated.
-- Webview CSP uses a per-load random nonce; resource roots are restricted to `dist/`, `media/`, `resources/`.
-- AI context leaves the machine only on explicit consent for external providers; the local providers never touch the network. The response validator flags fabricated compile/run/measurement claims.
-- Full policy: [`SECURITY.md`](./SECURITY.md).
-
----
-
-<h2 align="center">Roadmap & Limitations</h2>
-
-**Next (documented in [`docs/ROADMAP.md`](./docs/ROADMAP.md) / [`ARCHITECTURE.md`](./ARCHITECTURE.md)):** graph visualizations (BFS, DFS, Dijkstra), DP/matrix and greedy (Knapsack, Activity Selection) traces, C++/Python/Java playground support, expanded E2E coverage.
-
-**Known limits:** execution timeouts ≠ sandboxing · AI answers are generated, not measured (offline AI is retrieval-based) · benchmark timings describe the instrumented TypeScript engine, never native C output · 1 GDB test skips without a local toolchain.
-
----
-
-<h2 align="center">Documentation</h2>
-
-| Guide | Contents |
-|:---|:---|
-| [`docs/USER_GUIDE.md`](./docs/USER_GUIDE.md) | What each module does, modes, privacy notes |
-| [`docs/INSTALLATION.md`](./docs/INSTALLATION.md) | Marketplace / VSIX / source install, first run |
-| [`docs/DEVELOPMENT.md`](./docs/DEVELOPMENT.md) | Scripts, project structure, adding algorithms |
-| [`docs/TESTING.md`](./docs/TESTING.md) | Test layers and commands |
-| [`docs/TROUBLESHOOTING.md`](./docs/TROUBLESHOOTING.md) | Compiler / GDB / AI / quiz fixes |
-| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Module map, data flows, trace format |
-| [`CHANGELOG.md`](./CHANGELOG.md) | Phase-by-phase release history (v0.1.0 → v1.0.1) |
-| [`marketing-assets/README.md`](./marketing-assets/README.md) | Banner, screenshot & social asset catalogue |
-
----
-
-<h2 align="center">Contributing</h2>
-
-1. Fork, branch, `npm install && npm run compile`.
-2. Keep the host/webview boundary (above) — new host capabilities get a message constant, a handler case, and a webview handler.
-3. Run `npm run check-types && npm run lint && npm test` — all must pass (toolchain tests may skip).
-4. Open a PR referencing the phase/area you touched; report bugs via [Issues](https://github.com/ukown812/hack-the-algorithms/issues).
-
----
-
-<p align="center">
-  <a href="https://github.com/ukown812/hack-the-algorithms/stargazers"><img src="https://img.shields.io/github/stars/ukown812/hack-the-algorithms?style=social" alt="Star this repository" /></a>
-</p>
-
-<p align="center">Built by <a href="https://github.com/ukown812">ukown812</a> · <a href="./LICENSE">MIT License</a> · Visualize logic. Master complexity.</p>
+- **Deck**: HyperFrames slideshow covering problem → solution → features → visualizer → compiler → complexity → practice → AI → progress → onboarding.
+- **Video**: Landing-page MP4 (`video/hack-algorithm-pitch.mp4`), pause on title, audio tracks embedded, webview player serves the slideshow island.
+- **Platform recommendations**: LinkedIn landscape (1200×627), Instagram square (1080×1080), X (1600×900), Facebook (1200×630), Website Hero (1920×1080).

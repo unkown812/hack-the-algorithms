@@ -1,41 +1,51 @@
-# DAA Learning Companion — Installation Guide
+# Installation
 
-## Requirements
+1. Clone:
 
-- Visual Studio Code `^1.85.0` or newer.
-- Node.js 18+ for development builds (bundled by the extension host).
-- GCC toolchain for the Code Playground and debugger (optional for the rest of the extension).
+   ```bash
+   git clone https://github.com/ukown812/hack-the-algorithms.git
+   cd hack-the-algorithms
+   ```
 
-## Install from the Marketplace
+2. Install dependencies:
 
-1. Open the VS Code Extensions view.
-2. Search for **DAA Learning Companion**.
-3. Install the published version.
+   ```bash
+   npm install
+   ```
 
-## Install from a VSIX
+3. Build the extension (preLaunchTask):
 
-1. Build the package: `npm run package` (requires `@vscode/vsce`).
-2. Install the generated `.vsix` through the Extensions view or the command
-   `Extensions: Install from VSIX…`.
+   ```bash
+   npm run compile   # → dist/extension.js
+   ```
 
-## First run
+4. Enable in **Extensions** → *Hack The Algorithms*.  
+   - Host mode + webview panel.
+   - Launch task runs `npm:compile` automatically.
 
-1. Open the dashboard via the Activity Bar or the command palette.
-2. Use the onboarding entry point or the dashboard quick actions.
-3. Configure the compiler when using the playground (GCC detection runs automatically).
+No `.env` files or secrets are stored locally. API keys live only in **VS Code SecretStorage** under `daaCompanion.ai.key.*` and require a user-selected consent gate.
 
-## Optional configuration
+## Configuration
 
-- AI provider: `daaCompanion.ai.provider` (`local`, `local-llm`, `openai`, `gemini`), model, temperature, token limit, timeout, context budget, streaming, local base URL.
-- Keys: stored in VS Code SecretStorage only.
+Edit `src/webview/components/Theme.ts` or VS Code settings:
 
-See the README and the assistant settings for the full option list.
+```json
+{
+  "daaCompanion.ai.provider": "local" | "local-llm" | "openai" | "gemini",
+  "daaCompanion.ai.model": "",
+  "daaCompanion.ai.temperature": 0.4,
+  "daaCompanion.ai.maxTokens": 1500,
+  "daaCompanion.ai.timeoutMs": 60000,
+  "daaCompanion.ai.maxContextMessages": 12,
+  "daaCompanion.ai.maxContextCharacters": 12000,
+  "daaCompanion.ai.useLocalResources": true,
+  "daaCompanion.ai.allowExternalContext": false,
+  "daaCompanion.ai.streaming": true,
+  "daaCompanion.ai.localBaseUrl": "http://localhost:11434"
+}
+```
 
-## Uninstall / upgrade
-
-- Uninstall through the Extensions view; user data (global state) is kept by VS Code
-  unless you reset it in the practice/progress screens.
-
-## Troubleshooting
-
-See [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md).
+- **`local`** — bundled verified resources, offline.
+- **`local-llm`** — Ollama-compatible model server at `http://localhost:11434`.
+- `streaming: true` delivers answers piece‑by‑piece when supported.
+- `useLocalResources: true` loads the corpus into context automatically.

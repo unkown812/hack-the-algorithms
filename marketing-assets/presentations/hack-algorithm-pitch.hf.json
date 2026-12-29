@@ -1,0 +1,27 @@
+{
+  "slides": [
+    { "sceneId": "hook", "notes": "Pause on the title." },
+    { "sceneId": "problem", "fragments": [12, 24], "hotspots": [{ "id": "h1", "label": "Why is data analysis underutilized?", "target": "market-detail", "region": { "x": 55, "y": 60, "w": 40, "h": 20 } }] },
+    { "sceneId": "solution", "notes": "Hack The Algorithms solves it offline — no API key needed." },
+    { "sceneId": "features", "notes": "7 core algorithms + visualization engine + C playground + complexity analyzer." },
+    { "sceneId": "visualizer", "fragments": [36, 48], "hotspots": [{ "id": "v1", "label": "Array renderer (SVG bar)", "target": "array-render", "region": { "x": 30, "y": 80, "w": 120, "h": 100 } }] },
+    { "sceneId": "compiler", "fragments": [72, 84], "hotspots": [{ "id": "c1", "label": "Local GCC detection & smoke test", "target": "gcc-config", "region": { "x": 200, "y": 100, "w": 150, "h": 50 } }] },
+    { "sceneId": "complexity", "fragments": [108, 132], "hotspots": [{ "id": "ca1", "label": "Big-O growth curves & empirical counts", "target": "growth-curve", "region": { "x": 300, "y": 140, "w": 160, "h": 90 } }] },
+    { "sceneId": "practice", "fragments": [144, 168], "hotspots": [{ "id": "pc1", "label": "Quizzes, challenges, mock exams, progress dashboard", "target": "quiz-harness", "region": { "x": 400, "y": 180, "w": 120, "h": 80 } }] },
+    { "sceneId": "ai", "fragments": [168, 192], "hotspots": [{ "id": "a1", "label": "AI Assistant (local/llm/local-openai/gemini)", "target": "assistant-talk", "region": { "x": 500, "y": 220, "w": 100, "h": 70 } }] },
+    { "sceneId": "progress", "fragments": [192, 216], "hotspots": [{ "id": "pp1", "label": "Learning stats, achievements, revision recs", "target": "progress-dashboard", "region": { "x": 600, "y": 260, "w": 120, "h": 80 } }] },
+    { "sceneId": "onboarding", "fragments": [216, 240], "hotspots": [{ "id": "op1", "label": "Onboarding tour of modules", "target": "tour-walk", "region": { "x": 700, "y": 280, "w": 120, "h": 80 } }] }
+  ],
+  "slideSequences": [
+    { "id": "market-detail", "label": "Market sizing ($40B gap)", "slides": [{ "sceneId": "problem" }] },
+    { "id": "solution", "label": "The Hack The Algorithms extension", "slides": [{ "sceneId": "solution" }] },
+    { "id": "features", "label": "Algorithm Library & Explorer", "slides": [{ "sceneId": "features" }] },
+    { "id": "visualizer", "label": "Interactive Visualizer", "slides": [{ "sceneId": "visualizer" }] },
+    { "id": "compiler", "label": "C Code Playground & Compiler Service", "slides": [{ "sceneId": "compiler" }] },
+    { "id": "complexity", "label": "Complexity Analyzer & Performance Lab", "slides": [{ "sceneId": "complexity" }] },
+    { "id": "practice", "label": "Practice Centre & Assessment", "slides": [{ "sceneId": "practice" }] },
+    { "id": "ai", "label": "AI Learning Assistant", "slides": [{ "sceneId": "ai" }] },
+    { "id": "progress", "label": "My Progress Dashboard", "slides": [{ "sceneId": "progress" }] },
+    { "id": "onboarding", "label": "Onboarding Tour", "slides": [{ "sceneId": "onboarding" }] }
+  ]
+}

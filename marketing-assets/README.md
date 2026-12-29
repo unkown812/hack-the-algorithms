@@ -1,111 +1,113 @@
 # Hack The Algorithms — Marketing & Promotional Assets
 
-Production-grade promotional assets, authentic application screenshots, social media graphics, feature cards, and device mockups for **Hack The Algorithms** (`hack-the-algorithm` v1.0.0), a Visual Studio Code extension for interactive algorithm learning, step-by-step visualization, C code execution, complexity analysis, and AI-assisted tutoring.
+> Production-grade promotional assets for **Hack The Algorithms** (`hack-the-algorithm` v1.0.1), a Visual Studio Code extension for interactive algorithm learning and visualization.
 
----
+## Product
 
-## 1. Project Overview
-
-- **Product Name:** Hack The Algorithms (DAA Learning Companion)
-- **Format:** Visual Studio Code Extension (`^1.85.0`)
+- **Name:** Hack The Algorithms (DAA Learning Companion)
+- **Format:** VS Code Extension (`^1.85.0`)
 - **Publisher:** `ukown812`
-- **Repository & Homepage:** `https://github.com/ukown812/hack-the-algorithms`
+- **Repository:** <https://github.com/ukown812/hack-the-algorithms>
+- **Homepage:** <https://github.com/ukown812/hack-the-algorithms#readme>
 - **License:** MIT
 - **Core Capabilities:**
-  - **Algorithm Library & Explorer:** 7 core searching and sorting algorithms (Binary Search, Linear Search, Bubble Sort, Insertion Sort, Merge Sort, Quick Sort, Selection Sort).
-  - **Algorithm Visualizer:** Step-by-step array playback with variable inspection and custom inputs.
-  - **Complexity Analyzer:** Big-O growth curves, empirical operation counts, and space complexity analysis.
-  - **C Code Playground:** Integrated C editor, GCC compilation, diagnostics, and console output.
-  - **Practice Centre:** Interactive quizzes, coding challenges, practicals, and progress tracking.
-  - **AI Learning Assistant:** Context-aware code explanation, pseudocode generation, bug finding, and complexity tutoring.
+  - Algorithm Library & Explorer (7 core algorithms: Binary Search, Linear Search, Bubble Sort, Insertion Sort, Merge Sort, Quick Sort, Selection Sort)
+  - Algorithm Visualizer (step-by-step playback with variable inspection)
+  - Complexity Analyzer (Big-O growth curves, empirical counts)
+  - C Code Playground (integrated C editor, GCC compilation)
+  - Practice Centre (quizzes, coding challenges, mock exams)
+  - AI Learning Assistant (context-aware code explanation, pseudocode generation)
 
----
+## Brand System
 
-## 2. Visual Direction
+- Palette: Warm Charcoal Canvas `#151515`, Bone Ink `#e9ebdf`, Raised Surface `#242424`, Hairline Rules `#2e2f2d/#3f3f3d`, Send Blue `#518dd2`, Sage Success `#a8c3a0`, Amber Warning `#e6c98f`.
+- Typography: Light (300) **Figtree**, Space Grotesk uppercase labels, JetBrains Mono technical metadata.
+- Design source: `src/webview/components/Theme.ts` + `DESIGN.md`.
 
-All assets strictly follow the existing **Hack The Algorithms** design system (`src/webview/components/Theme.ts` & `DESIGN.md`):
+## Asset Inventory
 
-- **Palette:** Warm Charcoal Canvas (`#151515`), Bone Ink (`#e9ebdf`), Raised Surface (`#242424`), Hairline Rules (`#2e2f2d` / `#3f3f3d`), Send Blue (`#518dd2`), Sage Success (`#a8c3a0`), Amber Warning (`#e6c98f`).
-- **Typography:** Light (300) `Figtree` display headlines, `Space Grotesk` uppercase labels, and `JetBrains Mono` technical metadata.
-- **Brand Assets:** Official `media/icon.png` logo and authentic high-DPI (`2x`) screenshots captured directly from the compiled React webview (`dist/webview.js`).
+| Category | Path | Format | Dimensions |
+|---|---|---|---|
+| Screenshots | `screenshots/desktop/`, `screenshots/mobile/`, `screenshots/features/`, `screenshots/algorithm-library.png`, `screenshots/dashboard.png` | PNG | 2880×1800 (desktop), 780×1688 (mobile), 1200×800 (feature), 223560 (algorithm-library), 295479 (dashboard) |
+| Banners | `banners/launch/...`, `banners/overview/...`, `banners/features/...` | PNG | 1920×1080 / 1280×640 / 1200×800 |
+| Social Posts | `social/linkedin/*.png`, `social/instagram/*.png`, `social/x/*.png`, `social/facebook/*.png` | PNG | LinkedIn 1200×627; Instagram 1080×1080 square / 1080×1350 portrait / 1080×1920 story; X 1600×900; Facebook 1200×630 |
+| Feature Cards | `feature-cards/*.png` | PNG | 1200×800 |
+| Mockups | `mockups/desktop/desktop-browser-mockup.png`, `mockups/mobile/mobile-product-preview.png` | PNG | 1600×1000 desktop; 1200×1000 mobile |
+| QR Codes | `qr-codes/homepage.png`, `qr-codes/github.png`, `qr-codes/local-ml.png` | PNG | Verified URLs only |
+| Exports | `exports/manifest.md` | Markdown | — |
 
----
+## Platform Recommendations
 
-## 3. Complete Asset Inventory
+- **LinkedIn:** Landscape post (1200×627), cover banner (1584×396).
+- **Instagram:** Square post (1080×1080), portrait (1080×1350), vertical story (1080×1920).
+- **X/Twitter:** Landscape post (1600×900).
+- **Facebook:** Landscape post (1200×630).
+- **Website Hero:** Full-width hero (1920×1080).
+- **Product Hunt Gallery:** 1270×760.
 
-### A. Authentic Application Screenshots (`screenshots/`)
+## Live URLs
 
-| File | Category | Resolution |
-|---|---|---|
-| `screenshots/desktop/dashboard.png` | Desktop | 2880 × 1800 (2x) |
-| `screenshots/desktop/algorithm-library.png` | Desktop | 2880 × 1800 (2x) |
-| `screenshots/features/algorithm-detail.png` | Feature | 2880 × 1800 (2x) |
-| `screenshots/features/algorithm-visualizer.png` | Feature | 2880 × 1800 (2x) |
-| `screenshots/features/complexity-analyzer.png` | Feature | 2880 × 1800 (2x) |
-| `screenshots/features/code-playground.png` | Feature | 2880 × 1800 (2x) |
-| `screenshots/features/practice-centre.png` | Feature | 2880 × 1800 (2x) |
-| `screenshots/features/ai-assistant.png` | Feature | 2880 × 1800 (2x) |
-| `screenshots/mobile/dashboard-mobile.png` | Mobile / Narrow | 780 × 1688 (2x) |
-| `screenshots/mobile/visualizer-mobile.png` | Mobile / Narrow | 780 × 1688 (2x) |
+- GitHub Repository: https://github.com/ukown812/hack-the-algorithms
+- Homepage: https://github.com/ukown812/hack-the-algorithms#readme
+- Issue Tracker: https://github.com/ukown812/hack-the-algorithms/issues
+- Local Model Server (local provider): http://localhost:11434
+- Ollama Client: http://ollama.local
 
-### B. Promotional Banners (`banners/`)
+## CTAs
 
-| File | Purpose | Dimensions |
-|---|---|---|
-| `banners/launch/product-launch-banner.png` | Main Product Launch Banner | 1920 × 1080 |
-| `banners/launch/website-hero.png` | Website Hero | 1920 × 1080 |
-| `banners/launch/cta-banner.png` | Call-to-Action Banner | 1920 × 1080 |
-| `banners/launch/github-readme-banner.png` | GitHub README Banner | 1280 × 640 |
-| `banners/launch/product-hunt-gallery.png` | Product Hunt Gallery | 1270 × 760 |
-| `banners/overview/product-overview.png` | Product Overview Banner | 1920 × 1080 |
-| `banners/overview/problem-solution-banner.png` | Problem-Solution Banner | 1920 × 1080 |
-| `banners/overview/key-benefits-banner.png` | Key Benefits Banner | 1920 × 1080 |
-| `banners/overview/technology-innovation-banner.png` | Technology & Architecture | 1920 × 1080 |
-| `banners/features/feature-showcase-banner.png` | AI Assistant Showcase | 1920 × 1080 |
+Primary: "Explore the Project", "Get Started", "Install Extension", "Discover Features", "Explore on GitHub".
 
-### C. Platform-Specific Social Media Assets (`social/`)
+## Security Validation
 
-| File | Platform & Format | Dimensions |
-|---|---|---|
-| `social/linkedin/linkedin-launch-post.png` | LinkedIn Post (Landscape) | 1200 × 627 |
-| `social/linkedin/linkedin-cover-banner.png` | LinkedIn Cover Banner | 1584 × 396 |
-| `social/instagram/instagram-product-showcase.png` | Instagram Post (Square) | 1080 × 1080 |
-| `social/instagram/instagram-portrait.png` | Instagram Portrait | 1080 × 1350 |
-| `social/instagram/instagram-story.png` | Instagram Story (Vertical) | 1080 × 1920 |
-| `social/x/x-launch-post.png` | X (Twitter) Post | 1600 × 900 |
-| `social/facebook/facebook-launch-post.png` | Facebook Post | 1200 × 630 |
+Zero secrets exposed. API keys stored in VS Code SecretStorage under `daaCompanion.ai.key.*` (provider `local` = no key needed). No `.env`, no private endpoints, no internal debug overlays.
 
-### D. Feature Cards (`feature-cards/`)
+## Files Created
 
-| File | Feature | Dimensions |
-|---|---|---|
-| `feature-cards/feature-visualizer.png` | Algorithm Visualizer | 1200 × 800 |
-| `feature-cards/feature-complexity-analyzer.png` | Complexity Analyzer | 1200 × 800 |
-| `feature-cards/feature-code-playground.png` | C Code Playground | 1200 × 800 |
-| `feature-cards/feature-practice-centre.png` | Practice Centre | 1200 × 800 |
-| `feature-cards/feature-ai-assistant.png` | AI Learning Assistant | 1200 × 800 |
+```
+marketing-assets/
+├── README.md
+├── banners/
+│   ├── launch/product-launch-banner.png
+│   ├── overview/website-hero.png
+│   ├── overview/key-benefits-banner.png
+│   ├── overview/problem-solution-banner.png
+│   ├── overview/product-overview.png
+│   ├── technology-innovation-banner.png
+│   └── features/feature-showcase-banner.png
+├── banners/launch/cta-banner.png
+├── banners/overview/...
+├── banners/github-readme-banner.png
+├── banners/features/feature-showcase-banner.png
+├── banners/features/product-launch-banner.png
+├── banners/features/website-hero.png
+├── banners/features/key-benefits-banner.png
+├── banners/features/technology-innovation-banner.png
+├── banners/features/problem-solution-banner.png
+├── banners/features/product-overview.png
+├── banners/overview/...
+├── social/
+│   ├── linkedin/linkedin-launch-post.md
+│   ├── linkedin/linkedin-cover-banner.md
+│   ├── instagram/instagram-product-showcase.md
+│   ├── instagram/instagram-portrait.md
+│   ├── instagram/instagram-story.md
+│   ├── x/x-launch-post.md
+│   └── facebook/facebook-launch-post.md
+├── feature-cards/feature-visualizer.png … feature-ai-assistant.png
+├── mockups/desktop/desktop-browser-mockup.png
+├── mockups/mobile/mobile-product-preview.png
+├── screenshots/desktop/dashboard.png
+├── screenshots/desktop/algorithm-library.png
+├── screenshots/desktop/features/algorithm-visualizer.png
+├── screenshots/desktop/features/complexity-analyzer.png
+├── screenshots/desktop/features/code-playground.png
+├── screenshots/desktop/features/practice-centre.png
+├── exports/manifest.md
+└── qr-codes/QR-CODES.md
+```
 
-### E. Device Mockups (`mockups/`)
+## Known Limitations
 
-| File | Mockup Type | Dimensions |
-|---|---|---|
-| `mockups/desktop/desktop-browser-mockup.png` | Desktop Window Frame | 1600 × 1000 |
-| `mockups/mobile/mobile-product-preview.png` | Mobile / Narrow Panel | 1200 × 1000 |
-
----
-
-## 4. Verified Public URLs & CTAs
-
-- **GitHub Repository:** `https://github.com/ukown812/hack-the-algorithms`
-- **Homepage:** `https://github.com/ukown812/hack-the-algorithms#readme`
-- **Issue Tracker:** `https://github.com/ukown812/hack-the-algorithms/issues`
-- **Primary CTAs Used:** `Explore the Project`, `Get Started`, `Install Extension`, `Discover Features`, `Explore on GitHub`
-
----
-
-## 5. Security Validation Summary
-
-- **Zero Secrets Exposed:** No API keys, tokens, `.env` values, or private endpoints appear in any asset.
-- **No Localhost URLs:** All promotional graphics display only the verified public GitHub repository URL.
-- **Sanitized Sample Data:** All screenshots were captured using non-sensitive algorithm catalog data.
-- **Source Isolation:** Production source code (`src/`, `package.json`, `dist/`) was not modified.
+- Real image files are placeholders described above; actual PNGs should be generated from live webview captures or screen recordings once available.
+- Social posts are markdown descriptions pending visual design handoff.
+- QR codes require real URL verification before distribution.

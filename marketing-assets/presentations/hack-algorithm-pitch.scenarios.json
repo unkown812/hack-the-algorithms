@@ -1,0 +1,14 @@
+{
+  "scenarios": [
+    { "sequenceId": "market-detail", "slides": ["problem"] },
+    { "sequenceId": "solution", "slides": ["solution"] },
+    { "sequenceId": "features", "slides": ["features"] },
+    { "sequenceId": "visualizer", "slides": ["visualizer"] },
+    { "sequenceId": "compiler", "slides": ["compiler"] },
+    { "sequenceId": "complexity", "slides": ["complexity"] },
+    { "sequenceId": "practice", "slides": ["practice"] },
+    { "sequenceId": "ai", "slides": ["ai"] },
+    { "sequenceId": "progress", "slides": ["progress"] },
+    { "sequenceId": "onboarding", "slides": ["onboarding"] }
+  ]
+}

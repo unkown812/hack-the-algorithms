@@ -275,7 +275,7 @@ export const App: FunctionComponent = () => {
             fontFamily: '"Saans", "Figtree", "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
           }}
         >
-          <div>Loading DAA Learning Companion...</div>
+          <div>Loading Hack The Algorithms...</div>
         </div>
       </Layout>
     );
