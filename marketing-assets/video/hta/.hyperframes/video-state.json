@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "historyId": "2e93b599-a0dd-4988-b23f-03b55aa67023",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "compositions/main-graphics.html": {
+      "hash": "150e9f173117f39562862b05b5b6bafb888c8a1bdaea308a23837d77811b9148",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\15\\150e9f173117f39562862b05b5b6bafb888c8a1bdaea308a23837d77811b9148"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "hyperframes.lock.json": {
+      "hash": "7cda741692fc9aa42f2f03900daa577563b3ec8c40a9859377e643f8e3d88d54",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\7c\\7cda741692fc9aa42f2f03900daa577563b3ec8c40a9859377e643f8e3d88d54"
+    },
+    "index.html": {
+      "hash": "c1d9470a955e8a701d06427117c58c5307e18a7ba55276337c3e9a599a2ea88a",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\c1\\c1d9470a955e8a701d06427117c58c5307e18a7ba55276337c3e9a599a2ea88a"
+    },
+    "meta.json": {
+      "hash": "c70dccf619232dd78421f1ca8bb1211831c9c69c5c054d3918d7a308a6d2e42c",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\c7\\c70dccf619232dd78421f1ca8bb1211831c9c69c5c054d3918d7a308a6d2e42c"
+    },
+    "package.json": {
+      "hash": "12dc4e27713fbc2d4d60ee471974a8d516c2e4af758b3de70562d33f0b01f2b1",
+      "content": "C:\\Users\\Jay\\.cache\\hyperframes\\history\\2e93b599-a0dd-4988-b23f-03b55aa67023\\blobs\\12\\12dc4e27713fbc2d4d60ee471974a8d516c2e4af758b3de70562d33f0b01f2b1"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}
